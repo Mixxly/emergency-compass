@@ -1,0 +1,15 @@
+NOODKOMPAS 1.1.0 - DIRECT OFFLINE GEBRUIKEN
+
+1. Pak de hele ZIP uit naar een map op een USB-stick.
+2. Dubbelklik op START.html (op Windows kan START.cmd ook).
+3. Bewaar Noodkompas.pdf ook in de lokale opslag van je telefoon.
+   Android/iPhone: open de PDF in Bestanden/Downloads, niet alleen in een
+   online voorbeeld. Test in vliegtuigstand. USB-C/Lightning-opslag is
+   afhankelijk van toestel en adapter.
+4. De interactieve HTML en de PDF werken zonder PowerShell, account of internet.
+5. Extra gidsen, kaarten en Wikipedia: start VOORBEREIDEN.cmd op Windows
+   terwijl je internet hebt. Lees README.md voor handmatige alternatieven
+   als Windows het script blokkeert. Schakel beveiliging niet uit.
+6. Test voor een noodsituatie alles op je eigen apparaten.
+
+Bij direct levensgevaar: 112. Volg altijd de actuele hulpdiensten.

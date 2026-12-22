@@ -13,5 +13,14 @@ items[0].checked=true;items[0].listeners.input();assert.equal(make('progress').t
 make('query').value='brand';make('query').listeners.input();assert.equal(cards[0].hidden,true);assert.equal(cards[1].hidden,false);assert.equal(make('searchstatus').textContent,'1 onderdeel gevonden');
 make('export').listeners.click();assert.equal(exported,true);
 make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 15');
-assert.ok(!/<script[^>]+src=|<link[^>]+href=|fetch\(|XMLHttpRequest/.test(h));
+assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|fetch\(|XMLHttpRequest/.test(h));
+assert.ok(h.includes('href="Noodkompas.pdf"'));
+assert.ok(h.includes("location.protocol!=='https:'"));
+assert.ok(h.includes("noodkompas-offline-1.1.0"));
+assert.ok(fs.existsSync(new URL('../START.cmd',import.meta.url)));
+assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
+const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
+assert.ok(worker.includes("cache.addAll(urls)"));
+assert.ok(worker.includes("permitted.has(event.request.url)"));
+assert.ok(!fs.readFileSync(new URL('../VOORBEREIDEN.cmd',import.meta.url),'utf8').includes('-ExecutionPolicy'));
 console.log('All dashboard tests passed.');
