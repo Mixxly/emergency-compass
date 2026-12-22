@@ -1,0 +1,14 @@
+# Third-party assets and local private data
+/Gidsen/
+/Kaarten/
+/Bibliotheek/
+/Kluis/
+*.zim
+*.part
+*.pdf
+*.zip
+*.kdbx
+.env
+*.key
+*.pem
+/Noodpakket-checklist.txt

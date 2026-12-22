@@ -1,0 +1,17 @@
+import fs from 'node:fs'; import vm from 'node:vm'; import assert from 'node:assert/strict';
+const h=fs.readFileSync(new URL('../START.html',import.meta.url),'utf8');
+const els={};const make=id=>els[id]??={value:id==='adults'?'1':id==='kids'?'0':'',textContent:'',style:{},listeners:{},checked:false,hidden:false,setAttribute(k,v){this[k]=v},addEventListener(k,v){this.listeners[k]=v},parentElement:{textContent:'test'}};
+const keys=['adults','kids','water','cash','progress','pct','fill','bar','query','searchstatus','reset','print','export'];keys.forEach(make);
+const items=Array.from({length:15},(_,i)=>make('c'+i));assert.equal((h.match(/type="checkbox"/g)||[]).length,15);
+const cards=[{textContent:'stroomuitval',hidden:false},{textContent:'brand',hidden:false}];
+const state={};let exported=false;
+const context={document:{getElementById:make,querySelectorAll:s=>s==='[data-search]'?cards:s==='#list input'?items:[...items,make('adults'),make('kids')],createElement(){return {click(){exported=true}}}},localStorage:{getItem:k=>state[k],setItem:(k,v)=>state[k]=v},window:{print(){}},confirm:()=>true,Blob,URL,setTimeout:()=>0};
+vm.runInNewContext(h.match(/<script>([\s\S]+?)<\/script>/)[1],context);
+assert.equal(make('water').textContent,'9 liter');assert.equal(make('cash').textContent,'€70');assert.equal(make('progress').textContent,'0 / 15');
+make('kids').value='2';make('kids').listeners.input();assert.equal(make('water').textContent,'27 liter');assert.equal(make('cash').textContent,'€130');
+items[0].checked=true;items[0].listeners.input();assert.equal(make('progress').textContent,'1 / 15');assert.equal(make('bar')['aria-valuenow'],7);
+make('query').value='brand';make('query').listeners.input();assert.equal(cards[0].hidden,true);assert.equal(cards[1].hidden,false);assert.equal(make('searchstatus').textContent,'1 onderdeel gevonden');
+make('export').listeners.click();assert.equal(exported,true);
+make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 15');
+assert.ok(!/<script[^>]+src=|<link[^>]+href=|fetch\(|XMLHttpRequest/.test(h));
+console.log('All dashboard tests passed.');
