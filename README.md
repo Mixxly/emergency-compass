@@ -1,5 +1,7 @@
 # Noodkompas 🧭
 
+**Nederlands** · [English](readme/README.en.md) · [Deutsch](readme/README.de.md) · [Français](readme/README.fr.md) · [Español](readme/README.es.md) · [Polski](readme/README.pl.md) · [Українська](readme/README.uk.md) · [Türkçe](readme/README.tr.md)
+
 Een Nederlandstalig, lokaal te gebruiken noodpakket. De kern is één HTML-bestand zonder netwerkafhankelijkheden, accounts of trackers. Het is een zelfstandig open-source project, niet verbonden aan SOSStick, de Nederlandse overheid, het Rode Kruis of Kiwix.
 
 ## Wat kun je ermee?
