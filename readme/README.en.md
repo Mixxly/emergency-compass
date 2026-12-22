@@ -7,15 +7,15 @@ An offline emergency guide for the Netherlands. It runs from a USB stick or phon
 ## What is in it
 
 - Emergency cards for power cuts, carbon monoxide, water, fire, flooding, and what to do when 112 cannot be reached.
-- First-aid reminders, a 72-hour supply calculator, a checklist and an emergency plan (in Dutch).
+- First-aid reminders, a 72-hour supply calculator, a checklist and an emergency plan.
 - Short emergency information in 32 other languages: `TALEN.html` and `Noodkompas-talen.pdf`.
 - A map of the Netherlands that works without internet.
 
 ## Getting started
 
 1. [Download the ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip) and extract it completely, for example to a USB stick.
-2. Open `TALEN.html` for your language, or `START.html` for the full Dutch guide.
-3. On a phone: save [Noodkompas-talen.pdf](../Noodkompas-talen.pdf) and test it in flight mode.
+2. Open `START.en.html`. You can switch languages at the top. 24 more languages are in `TALEN.html`.
+3. On a phone: save [Noodkompas.en.pdf](../Noodkompas.en.pdf) and test it in flight mode.
 
 ## Safety
 
@@ -23,7 +23,7 @@ This is a preparation aid, not an official warning system or certified medical a
 
 ## Translations
 
-The translations were made automatically and have not been checked by native speakers. The Dutch version is leading. Corrections to `talen.txt` or this page are welcome.
+The translations were made automatically and have not been checked by native speakers. The Dutch version is leading. Corrections to `vertaling/en.json` or this page are welcome.
 
 ## Licence
 

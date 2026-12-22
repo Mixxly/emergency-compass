@@ -2,18 +2,18 @@
 
 Noodkompas blijft een kleine, betrouwbare noodgids voor Nederland. Liever weinig dat altijd klopt, dan veel dat niemand kan controleren.
 
-## Klaar in 1.2
+## Klaar in 1.3
 
 - Acht noodkaarten, EHBO-kaarten, checklist, noodplan en mobiele PDF.
 - Offline kaart van Nederland en uitleg voor offline navigatie met [Organic Maps](https://organicmaps.app/). De kaarten blijven een vast onderdeel.
-- Korte noodinformatie in 32 andere talen.
+- De hele gids in 8 talen en korte noodinformatie in 24 extra talen.
 - Optionele Wikipedia-bibliotheek via Kiwix.
 
 ## Eerst doen
 
 1. Testen op echte apparaten: Windows, Android en iPhone, ook in vliegtuigstand.
 2. EHBO-kaarten laten nakijken door iemand met een geldig EHBO-diploma of een instructeur.
-3. Vertalingen laten nakijken door moedertaalsprekers (`talen.txt`).
+3. Vertalingen laten nakijken door moedertaalsprekers (map `vertaling` en `talen.txt`).
 4. GitHub Pages aanzetten, zodat de gids met een gewone link te openen is.
 
 ## Daarna

@@ -17,7 +17,7 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|fetch\(|XMLHttpRequest/.test(h));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.2.0"));
+assert.ok(h.includes("noodkompas-offline-1.3.0"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls)"));
@@ -28,4 +28,10 @@ for(const m of h.matchAll(/href="([^"#:]+)"/g))assert.ok(fs.existsSync(new URL('
 for(const t of ['Koolmonoxide','112 is niet bereikbaar','Verslikking (baby','Reanimatie kind','Reanimatie baby','Onderkoeling'])assert.ok(h.includes(t),t);
 const talen=lees('TALEN.html');assert.equal((talen.match(/<details /g)||[]).length,32);assert.equal((talen.match(/href="tel:112"/g)||[]).length,32);
 for(const f of ['./TALEN.html','./Noodkompas-talen.pdf','./Kaarten/Nederland.png'])assert.ok(worker.includes(f));
+for(const c of ['en','de','fr','es','pl','uk','tr']){const x=lees('START.'+c+'.html');const tel=(re,s)=>(s.match(re)||[]).length;
+assert.ok(x.includes('<html lang="'+c+'"'));for(const re of [/<article/g,/<li>/g,/type="checkbox"/g,/data-plan maxlength/g,/href="https:/g])assert.equal(tel(re,x),tel(re,h),c+re);
+for(const m of x.matchAll(/<script>([\s\S]+?)<\/script>/g))new vm.Script(m[1]);
+for(const w of ['Bel 112','Koolmonoxide zie','beademingen','Noodpakket ·'])assert.ok(!x.includes(w),c+w);
+for(const m of x.matchAll(/href="([^"#:]+)"/g))assert.ok(fs.existsSync(new URL('../'+m[1],import.meta.url)),m[1]);
+assert.ok(worker.includes('./START.'+c+'.html')&&worker.includes('./Noodkompas.'+c+'.pdf'))}
 console.log('All dashboard tests passed.');

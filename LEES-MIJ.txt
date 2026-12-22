@@ -1,4 +1,4 @@
-NOODKOMPAS 1.2.0 - DIRECT OFFLINE GEBRUIKEN
+NOODKOMPAS 1.3.0 - DIRECT OFFLINE GEBRUIKEN
 
 1. Pak de hele ZIP uit naar een map op een USB-stick.
 2. Dubbelklik op START.html.
@@ -10,7 +10,7 @@ NOODKOMPAS 1.2.0 - DIRECT OFFLINE GEBRUIKEN
 5. De kaart van Nederland staat in de map Kaarten.
    Extra gidsen en Wikipedia: zie de downloadlinks in START.html,
    bij Bibliotheek. Doe dit vooraf, met internet.
-6. Other languages: open TALEN.html or Noodkompas-talen.pdf.
+6. Other languages: choose your language at the top of START.html.
 7. Test voor een noodsituatie alles op je eigen apparaten.
 
 Bij direct levensgevaar: 112. Volg altijd de actuele hulpdiensten.

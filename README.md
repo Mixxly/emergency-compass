@@ -10,7 +10,9 @@ Een Nederlandstalig, lokaal te gebruiken noodpakket. De kern is één HTML-besta
 - Zoekfunctie, 72-uursvoorraadcalculator en 15-puntenchecklist met export/print.
 - EHBO-geheugensteun, ook voor verslikking, onderkoeling en reanimatie van kinderen en baby's.
 - Noodplan met invulvelden, onder andere voor het noodsteunpunt in je gemeente.
-- Korte noodinformatie in 32 andere talen: `TALEN.html` en `Noodkompas-talen.pdf`. Dit zijn automatische vertalingen die nog niet door moedertaalsprekers zijn gecontroleerd; verbeteringen kunnen in `talen.txt`.
+- De hele gids, met PDF, in 8 talen: Nederlands, Engels, Duits, Frans, Spaans, Pools, Oekraïens en Turks. Kies je taal bovenaan de pagina.
+- Korte noodinformatie in 24 extra talen: `TALEN.html` en `Noodkompas-talen.pdf`.
+- De vertalingen zijn automatisch gemaakt en nog niet door moedertaalsprekers gecontroleerd. Verbeteringen kunnen in de map `vertaling` en in `talen.txt`.
 - Kaart van Nederland die zonder internet werkt.
 - Optioneel via gewone downloadlinks: twee officiële noodgidsen en een selectie van de Nederlandse Wikipedia.
 
@@ -60,8 +62,10 @@ Alleen de eigen code en documentatie vallen onder de MIT-licentie. De kaart van 
 
 `node tests/test.mjs` voert de lokale dashboardtests uit (Node.js 18+, geen packages nodig). De tests controleren de rekenhulp, filter, checklist en exportlogica met een nagebootst DOM. Nog niet gedaan: een praktijktest op echte Windows-, Android- en iPhone-toestellen, een controle van de EHBO-kaarten door een deskundige en een controle van de vertalingen door moedertaalsprekers.
 
-PDF's opnieuw maken: `python3 scripts/build_mobile_pdf.py` en `python3 scripts/build_talen.py`.
+Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scripts/build_paginas.py` en `python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr`.
 
 ## Versie
+
+1.3.0 — 22 december 2026. De hele pagina en de PDF in 8 talen, met taalkeuze.
 
 1.2.0 — 22 december 2026. Nieuwe noodkaarten (koolmonoxide, 112 onbereikbaar), meer EHBO, invulbaar noodplan, 32 talen en de kaart van Nederland standaard erbij. Alle cmd- en PowerShell-bestanden zijn vervangen door gewone downloadlinks.

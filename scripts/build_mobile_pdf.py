@@ -2,6 +2,7 @@
 Dependencies: reportlab, lxml, DejaVu Sans font family. Run from any path.
 """
 from pathlib import Path
+import sys
 from xml.sax.saxutils import escape, quoteattr
 import re
 from lxml import html
@@ -18,7 +19,16 @@ FONT_DIR = Path('/usr/share/fonts/truetype/dejavu')
 for name, filename in [('DV', 'DejaVuSans.ttf'),('DVB','DejaVuSans-Bold.ttf')]:
     pdfmetrics.registerFont(TTFont(name, str(FONT_DIR / filename)))
 pdfmetrics.registerFontFamily('DV',normal='DV',bold='DVB')
-doc = html.fromstring((ROOT/'START.html').read_text(encoding='utf-8'))
+# Gebruik: build_mobile_pdf.py [taalcode ...]; zonder taalcode alleen Nederlands.
+if len(sys.argv) > 2:
+    import subprocess
+    for c in sys.argv[1:]: subprocess.run([sys.executable, __file__, c], check=True)
+    sys.exit()
+TAAL = sys.argv[1] if len(sys.argv) > 1 else 'nl'
+NL = TAAL == 'nl'
+doc = html.fromstring((ROOT/('START.html' if NL else f'START.{TAAL}.html')).read_text(encoding='utf-8'))
+kop = lambda id: doc.get_element_by_id(id).text_content()
+menu = [a.text_content() for a in doc.xpath('//nav[not(@class)]/a')]
 ink = colors.HexColor('#172a2c')
 brand = colors.HexColor('#126b66')
 styles = {
@@ -64,35 +74,38 @@ def card(el):
 def after(id):
     return doc.get_element_by_id(id).getnext()
 p('NOODKOMPAS','title')
-p('Offline noodgids • Nederland • 1.2.0','source')
-p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
+p('Offline noodgids • Nederland • 1.3.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.3.0','source')
+if NL: p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
+else:
+    p('<b>'+safe(doc.xpath('//*[contains(@class,"vertaalnoot")]')[0].text_content())+'</b>')
+    p(safe(doc.get_element_by_id('offline-status').text_content()))
 p(rich(doc.xpath('//main/div[@class="alert"]')[0]),'alert')
 for metric in doc.xpath('//main/div[@class="metrics"]/div'):
     p(rich(metric.xpath('./span')[0]),'source')
     p(safe(metric.xpath('./b')[0].text_content()),'card')
     p(safe(metric.xpath('./b')[0].tail or ''))
-p('Inhoud','card')
-p('Noodsituaties • Noodpakket • EHBO • Bibliotheek • Taalhulp • Noodplan • Bronnen.')
-p('Deze mobiele PDF is een leesbare, statische reservekopie. Zoekfunctie, rekenhulp en vinkjes staan in START.html.','source')
+p(' • '.join(safe(m) for m in menu))
+if NL: p('Deze mobiele PDF is een leesbare, statische reservekopie. Zoekfunctie, rekenhulp en vinkjes staan in START.html.','source')
 page()
-title('Noodsituaties')
+title(menu[0])
 for el in after('situaties').xpath('./article'):
     start=len(story);card(el);story[start:]=[KeepTogether(story[start:])]
 page()
-title('Noodpakket · 72 uur')
-p('Water: 9 liter per persoon. Contant geld: €70 per volwassene en €30 per kind. Pas dit aan je eigen situatie aan.')
+title(kop('voorraad'))
+if NL: p('Water: 9 liter per persoon. Contant geld: €70 per volwassene en €30 per kind. Pas dit aan je eigen situatie aan.')
+else: p(safe(doc.get_element_by_id('water').getparent().text_content().replace(doc.get_element_by_id('water').text_content(), ': ', 1))+' • '+safe(doc.xpath('//article')[7].xpath('./p')[0].text_content()))
 for label in doc.xpath('//*[@id="list"]/label'):
     p('[  ] '+safe(label.text_content()))
-p('Extra water, voeding en medicijnen voor huisdieren of bijzondere behoeften zijn niet meegerekend. Controleer voorraad elk halfjaar.','source')
+if NL: p('Extra water, voeding en medicijnen voor huisdieren of bijzondere behoeften zijn niet meegerekend. Controleer voorraad elk halfjaar.','source')
 page()
-title('Eerste hulp')
+title(menu[2])
 p(rich(after('ehbo')))
 for el in after('ehbo').getnext().xpath('./article'):
     start=len(story);card(el);story[start:]=[KeepTogether(story[start:])]
-title('Offline bibliotheek')
+title(kop('bibliotheek'))
 for el in after('bibliotheek').xpath('./article'):
     start=len(story);card(el);story[start:]=[KeepTogether(story[start:])]
-title('Taalhulp')
+title(menu[4])
 for el in after('taal'):
     if el.tag=='p': p(rich(el))
     elif el.tag=='h4': p(safe(el.text_content()),'card')
@@ -101,14 +114,14 @@ for el in after('taal'):
         for i in range(0,len(cols),2):
             p('<b>'+safe(cols[i].text_content())+'</b><br/>'+safe(cols[i+1].text_content()))
 page()
-title('Noodplan')
+title(menu[5])
 for lab in after('plan').xpath('.//label'):
     p(safe(lab.text_content())+':')
     p('_'*44)
 for li in after('plan').xpath('./ul/li'): p('• '+rich(li))
 for el in after('plan').xpath('./p[not(@data-hideprint)]'): p(rich(el),'source')
 page()
-title('Bronnen en onderhoud')
+title(kop('bronnen'))
 for el in after('bronnen'):
     if el.tag=='p': p(rich(el))
     elif el.tag=='ul':
@@ -121,4 +134,4 @@ def footer(c,d):
     c.setFillColor(brand)
     c.drawString(12*mm,8*mm,'Noodkompas · offline')
     c.drawRightString(w-12*mm,8*mm,str(d.page))
-SimpleDocTemplate(str(ROOT/'Noodkompas.pdf'),pagesize=A5,rightMargin=12*mm,leftMargin=12*mm,topMargin=10*mm,bottomMargin=16*mm,title='Noodkompas - mobiele offline noodgids',author='Noodkompas contributors').build(story,onFirstPage=footer,onLaterPages=footer)
+SimpleDocTemplate(str(ROOT/('Noodkompas.pdf' if NL else f'Noodkompas.{TAAL}.pdf')),pagesize=A5,rightMargin=12*mm,leftMargin=12*mm,topMargin=10*mm,bottomMargin=16*mm,title='Noodkompas - '+menu[0], lang=TAAL,author='Noodkompas contributors').build(story,onFirstPage=footer,onLaterPages=footer)

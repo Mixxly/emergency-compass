@@ -7,15 +7,15 @@ Una guía de emergencia sin conexión para los Países Bajos. Funciona desde una
 ## Contenido
 
 - Fichas de emergencia: corte de luz, monóxido de carbono, agua, incendio, inundación y qué hacer si no se puede contactar con el 112.
-- Recordatorio de primeros auxilios, calculadora de reservas para 72 horas, lista de comprobación y plan de emergencia (en neerlandés).
+- Recordatorio de primeros auxilios, calculadora de reservas para 72 horas, lista de comprobación y plan de emergencia.
 - Información breve de emergencia en otros 32 idiomas: `TALEN.html` y `Noodkompas-talen.pdf`.
 - Un mapa de los Países Bajos que funciona sin internet.
 
 ## Primeros pasos
 
 1. [Descargue el ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip) y descomprímalo por completo, por ejemplo en una memoria USB.
-2. Abra `TALEN.html` para su idioma o `START.html` para la guía completa en neerlandés.
-3. En el teléfono: guarde [Noodkompas-talen.pdf](../Noodkompas-talen.pdf) y pruébelo en modo avión.
+2. Abra `START.es.html`. Puede cambiar de idioma arriba. Hay otros 24 idiomas en `TALEN.html`.
+3. En el teléfono: guarde [Noodkompas.es.pdf](../Noodkompas.es.pdf) y pruébelo en modo avión.
 
 ## Seguridad
 
@@ -23,7 +23,7 @@ Es una ayuda para prepararse, no un sistema oficial de alerta ni un consejo méd
 
 ## Traducciones
 
-Las traducciones son automáticas y no han sido revisadas por hablantes nativos. Prevalece la versión neerlandesa. Se agradecen correcciones de `talen.txt` o de esta página.
+Las traducciones son automáticas y no han sido revisadas por hablantes nativos. Prevalece la versión neerlandesa. Se agradecen correcciones de `vertaling/es.json` o de esta página.
 
 ## Licencia
 

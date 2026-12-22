@@ -7,9 +7,11 @@
 *.pdf
 !Noodkompas.pdf
 !Noodkompas-talen.pdf
+!Noodkompas.??.pdf
 *.zip
 *.kdbx
 .env
 *.key
 *.pem
 /Noodpakket-checklist.txt
+__pycache__/

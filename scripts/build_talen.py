@@ -3,6 +3,7 @@ from html import escape
 from pathlib import Path
 import re
 ROOT = Path(__file__).resolve().parents[1]
+VOLLEDIG = {'en': 'Full guide in English', 'de': 'Vollständiger Ratgeber auf Deutsch', 'fr': 'Guide complet en français', 'es': 'Guía completa en español', 'pl': 'Pełny poradnik po polsku', 'uk': 'Повний посібник українською', 'tr': 'Türkçe tam rehber'}
 NL = ('Ik heb hulp nodig.', 'Bel een ambulance.', 'Ik spreek geen Nederlands.')
 
 def lees():
@@ -29,7 +30,8 @@ def html(talen):
             blok += f'<h3>{escape(kop)}</h3><p>{escape(tekst)}</p>'
         for eigen, nl in zip(x[11:14], NL):
             blok += f'<div class="zin">{escape(eigen)}<br><b lang="nl">{nl}</b></div>'
-        d.append(f'<details id="{code}" lang="{code}"><summary>{escape(naam)}</summary><h2>{escape(x[0])}</h2>{blok}<p class="small">{escape(x[14])}</p></details>')
+        vol = f'<p><a class="button primary" href="START.{code}.html">{VOLLEDIG[code]}</a></p>' if code in VOLLEDIG else ''
+        d.append(f'<details id="{code}" lang="{code}"><summary>{escape(naam)}</summary>{vol}<h2>{escape(x[0])}</h2>{blok}<p class="small">{escape(x[14])}</p></details>')
     (ROOT/'TALEN.html').write_text(f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Noodkompas · Languages</title>
 {css}</head><body>
 <header><div class="tag">NOODKOMPAS • 112</div><h1>Languages</h1><p>Emergency information for the Netherlands. Choose your language.</p></header>
@@ -53,7 +55,7 @@ def pdf(talen):
     b = S('b', fontName='DV', fontSize=10, leading=13, spaceAfter=5)
     a = S('a', parent=b, fontName='DVB', textColor=rood, backColor=colors.HexColor('#ffeded'), borderPadding=6, spaceBefore=4, spaceAfter=11)
     k = S('k', parent=b, fontSize=8.5, leading=11, textColor=groen)
-    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.2.0', b)]
+    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.3.0', b)]
     st += [Paragraph(f'<a href="#{c}" color="#126b66">{escape(n)}</a>', S('i', parent=b, leading=14, spaceAfter=0)) for c, n, _ in talen]
     for c, n, x in talen:
         st += [PageBreak(), Paragraph(f'<a name="{c}"/>{escape(n)}', k), Paragraph(escape(x[0]), t), Paragraph(escape(x[1]), a), Paragraph(escape(x[2]), b), Paragraph(escape(x[3]), b)]

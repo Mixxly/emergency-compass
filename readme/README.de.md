@@ -7,15 +7,15 @@ Ein Offline-Notfallratgeber für die Niederlande. Er läuft von einem USB-Stick 
 ## Inhalt
 
 - Notfallkarten für Stromausfall, Kohlenmonoxid, Wasser, Feuer, Überschwemmung und für den Fall, dass 112 nicht erreichbar ist.
-- Erste-Hilfe-Gedächtnisstützen, Vorratsrechner für 72 Stunden, Checkliste und Notfallplan (auf Niederländisch).
+- Erste-Hilfe-Gedächtnisstützen, Vorratsrechner für 72 Stunden, Checkliste und Notfallplan.
 - Kurze Notfallinformationen in 32 weiteren Sprachen: `TALEN.html` und `Noodkompas-talen.pdf`.
 - Eine Karte der Niederlande, die ohne Internet funktioniert.
 
 ## Erste Schritte
 
 1. [ZIP herunterladen](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip) und vollständig entpacken, zum Beispiel auf einen USB-Stick.
-2. `TALEN.html` für Ihre Sprache öffnen oder `START.html` für den vollständigen niederländischen Ratgeber.
-3. Auf dem Handy: [Noodkompas-talen.pdf](../Noodkompas-talen.pdf) speichern und im Flugmodus testen.
+2. `START.de.html` öffnen. Oben können Sie die Sprache wechseln. 24 weitere Sprachen stehen in `TALEN.html`.
+3. Auf dem Handy: [Noodkompas.de.pdf](../Noodkompas.de.pdf) speichern und im Flugmodus testen.
 
 ## Sicherheit
 
@@ -23,7 +23,7 @@ Dies ist eine Hilfe zur Vorbereitung, kein amtliches Warnsystem und keine zertif
 
 ## Übersetzungen
 
-Die Übersetzungen wurden automatisch erstellt und nicht von Muttersprachlern geprüft. Maßgeblich ist die niederländische Fassung. Korrekturen an `talen.txt` oder dieser Seite sind willkommen.
+Die Übersetzungen wurden automatisch erstellt und nicht von Muttersprachlern geprüft. Maßgeblich ist die niederländische Fassung. Korrekturen an `vertaling/de.json` oder dieser Seite sind willkommen.
 
 ## Lizenz
 

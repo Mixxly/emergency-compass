@@ -1,0 +1,70 @@
+"""Maak START.<taal>.html uit START.html en vertaling/<taal>.json, en zet de taalkeuze erin.
+Pas je Nederlandse tekst aan, dan meldt dit script welke vertaling ontbreekt."""
+import json, re
+from pathlib import Path
+from pagina import BLOK, pak_in, pak_uit
+ROOT = Path(__file__).resolve().parents[1]
+TALEN = {'nl':'Nederlands','en':'English','de':'Deutsch','fr':'Français','es':'Español','pl':'Polski','uk':'Українська','tr':'Türkçe'}
+ZINNEN = ['Ik heb hulp nodig.', 'Bel een ambulance.', 'Waar is het ziekenhuis?', 'Waar kan ik drinkwater krijgen?', 'Ik spreek geen Nederlands.']
+# Namen van (Nederlandse) bronnen en vaste namen blijven zoals ze zijn.
+VAST = re.compile(r'^(NOODKOMPAS /|Noodkompas$|Kaart: CC-BY|\[1\](Denk vooruit|Rode Kruis|Kiwix Reader|Organic Maps /))')
+
+def bestand(c): return 'START.html' if c == 'nl' else f'START.{c}.html'
+def balk(cur):
+    x = ''.join(f'<b lang="{c}">{n}</b>' if c == cur else f'<a href="{bestand(c)}" lang="{c}" hreflang="{c}">{n}</a>' for c, n in TALEN.items())
+    return f'<!--talen--><nav class="talen" aria-label="Language">{x}<a href="TALEN.html">+ 24</a></nav><!--/talen-->'
+def noot(c):
+    t = (ROOT/'talen.txt').read_text(encoding='utf-8').split(f'## {c}|')[1].split('\n## ')[0].strip().splitlines()
+    return t[15]
+
+def bouw(nl, c):
+    d = json.loads((ROOT/f'vertaling/{c}.json').read_text(encoding='utf-8'))
+    s = re.sub(r'<!--talen-->.*?<!--/talen-->', '@@BALK@@', nl, flags=re.S)
+    zin = ''.join(f'<div>{d[z]}</div><div lang="nl">{z}</div>' for z in ZINNEN)
+    s, n = re.subn(r'<h4>Nederlands / Duits</h4>.*?</section>', f'@@ZIN@@</section>', s, flags=re.S); assert n == 1
+    i = s.index('<script>'); kop, js = s[:i], s[i:]
+    mist = []
+    def f(m):
+        t, tags = pak_in(m[4])
+        if not re.search(r'[A-Za-z]{2}', t) or '@@' in t or VAST.match(t): return m[0]
+        b = re.match(r'(Bron|Bronnen): ', t)
+        if b:
+            woord = d['Bron'] if b[1] == 'Bron' else d['Bronnen (bij kaart)']
+            return m[1]+pak_uit(woord+': '+t[b.end():].replace('] en [', '] · ['), tags)+m[5]
+        if t not in d: mist.append(t); return m[0]
+        return m[1]+pak_uit(d[t], tags)+m[5]
+    kop = BLOK.sub(f, kop)
+    def lab(m):
+        t = m[2].strip()
+        if not t or t.startswith('<'): return m[0]
+        if t not in d: mist.append(t); return m[0]
+        return m[1]+d[t]+m[3]
+    kop = re.sub(r'(<label><input type="checkbox"[^>]*>\s*)([^<]+)(</label>)', lab, kop)
+    kop = re.sub(r'(<label>)([^<]+)(<input )', lab, kop)
+    ph = 'Zoek bijvoorbeeld stroom, koolmonoxide, verslikking…'
+    assert ph in kop; kop = kop.replace(ph, d[ph])
+    kop = kop.replace('aria-label="Openen en bewaren"', f'aria-label="{d["Neem Noodkompas mee"]}"').replace('aria-label="Onderdelen"', 'aria-label="Menu"')
+    assert not mist, (c, mist)
+    ehbo = d['Niet medisch gecertificeerd en geen vervanging voor een EHBO-cursus of actuele instructies van de meldkamer. Zorg eerst dat je zelf veilig bent. Gebruik de vooraf geïnstalleerde Rode Kruis-app voor de volledige richtlijnen, ook offline.']
+    assert ehbo in kop; kop = kop.replace(ehbo, ehbo+' <b>'+noot(c)+'</b>')
+    kop = kop.replace('@@ZIN@@', f'<div class="phrase">{zin}</div>')
+    kop = kop.replace('<div class="metrics">', f'<p class="small vertaalnoot">{noot(c)}</p><div class="metrics">', 1)
+    geld = re.match(r'\[1\](.*?)\[2\]', d['[1]Contant geld[2][3]€70[4]Richtbedrag'])[1]
+    q = lambda t: json.dumps(t, ensure_ascii=False)
+    for a, b in {"' liter'":' '+d['liter'], "' onderdeel gevonden'":' '+d['onderdeel gevonden'], "' onderdelen gevonden'":' '+d['onderdelen gevonden'],
+                 "'Alle vinkjes wissen?'":d['Alle vinkjes wissen?'], "'Noodkompas - noodpakket 72 uur'":'Noodkompas - '+d['Noodpakket · 72 uur'], "'nl-NL'":c,
+                 "'Water: '":d['Water']+': ', "'Contant geld: '":geld+': ', "'Noodplan'":d['Noodplan']}.items():
+        assert js.count(a) == 1, (a, js.count(a)); js = js.replace(a, q(b))
+    for a in [k for k in d if k.startswith(('Offline kopie wordt', 'De online versie', 'Offline opslag'))]:
+        assert f"'{a}'" in js, a; js = js.replace(f"'{a}'", q(d[a]))
+    s = (kop+js).replace('@@BALK@@', balk(c)).replace('<html lang="nl"', f'<html lang="{c}"')
+    for x in ("href=\"Noodkompas.pdf\"", "'Noodkompas.pdf'", "'START.html','"):
+        assert x in s, x
+    return s.replace('href="Noodkompas.pdf"', f'href="Noodkompas.{c}.pdf"').replace("'Noodkompas.pdf'", f"'Noodkompas.{c}.pdf'").replace("'START.html','", f"'START.{c}.html','")
+
+if __name__ == '__main__':
+    p = ROOT/'START.html'; nl = p.read_text(encoding='utf-8')
+    nl = re.sub(r'<!--talen-->.*?<!--/talen-->', balk('nl'), nl, flags=re.S); p.write_text(nl, encoding='utf-8')
+    for c in TALEN:
+        if c != 'nl': (ROOT/bestand(c)).write_text(bouw(nl, c), encoding='utf-8')
+    print(len(TALEN), 'paginas')
