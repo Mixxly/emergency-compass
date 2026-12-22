@@ -64,7 +64,7 @@ def card(el):
 def after(id):
     return doc.get_element_by_id(id).getnext()
 p('NOODKOMPAS','title')
-p('Offline noodgids • Nederland • 1.1.0','source')
+p('Offline noodgids • Nederland • 1.2.0','source')
 p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
 p(rich(doc.xpath('//main/div[@class="alert"]')[0]),'alert')
 for metric in doc.xpath('//main/div[@class="metrics"]/div'):
@@ -102,8 +102,12 @@ for el in after('taal'):
             p('<b>'+safe(cols[i].text_content())+'</b><br/>'+safe(cols[i+1].text_content()))
 page()
 title('Noodplan')
+for lab in after('plan').xpath('.//label'):
+    p(safe(lab.text_content())+':')
+    p('_'*44)
 for li in after('plan').xpath('./ul/li'): p('• '+rich(li))
-for el in after('plan').xpath('./p'): p(rich(el),'source')
+for el in after('plan').xpath('./p[not(@data-hideprint)]'): p(rich(el),'source')
+page()
 title('Bronnen en onderhoud')
 for el in after('bronnen'):
     if el.tag=='p': p(rich(el))

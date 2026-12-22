@@ -1,11 +1,12 @@
 # Third-party assets and local private data
 /Gidsen/
-/Kaarten/
 /Bibliotheek/
 /Kluis/
 *.zim
 *.part
 *.pdf
+!Noodkompas.pdf
+!Noodkompas-talen.pdf
 *.zip
 *.kdbx
 .env

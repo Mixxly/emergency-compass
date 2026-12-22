@@ -1,0 +1,514 @@
+# Bron voor TALEN.html en Noodkompas-talen.pdf. Na een wijziging: python3 scripts/build_talen.py
+# Per taal: "## code|naam" en daarna 15 regels in vaste volgorde. "Kop | tekst" hoort bij elkaar.
+## en|English
+Emergency guide
+Danger to life, fire or a serious accident: call 112. Say where you are, what has happened and what help is needed.
+112 not working? Try another phone. Ask people nearby to help. Go to the nearest fire station, police station, hospital or municipal emergency support point.
+Listen to the regional emergency station on a battery radio and follow NL-Alert.
+Power cut | Save your phone battery. Keep the fridge and freezer closed. Check whether neighbours need help.
+Water | Drink your stored water. If boiling is officially advised, boil for 3 minutes. Boiling does not remove chemicals.
+Fire | Leave the building at once. Do not use the lift. Call 112 once outside. Do not go back in.
+Smell of gas | Do not touch switches and make no flames. Open windows if it is safe. Go outside and call 0800-9009. In acute danger: 112.
+Carbon monoxide | You cannot see or smell it. Headache, dizziness or nausea? Go outside immediately and call 112. Never use a barbecue or generator indoors.
+Flood | Go to a higher, dry place. Do not walk or drive through floodwater.
+72-hour kit | 9 litres of water per person, food that keeps, torch, battery radio, power bank, first-aid kit, medicines, warm clothes, cash.
+I need help.
+Call an ambulance.
+I do not speak Dutch.
+Automatic translation, not checked by a native speaker. If in doubt, follow the official information.
+## de|Deutsch
+Notfallhilfe
+Lebensgefahr, Feuer oder schwerer Unfall: Rufen Sie 112 an. Sagen Sie, wo Sie sind, was passiert ist und welche Hilfe nötig ist.
+112 nicht erreichbar? Versuchen Sie es mit einem anderen Telefon. Bitten Sie Menschen in der Nähe um Hilfe. Gehen Sie zur nächsten Feuerwache, Polizeiwache, zum Krankenhaus oder zur Notfall-Anlaufstelle der Gemeinde.
+Hören Sie den regionalen Notfallsender mit einem Batterieradio und beachten Sie NL-Alert.
+Stromausfall | Schonen Sie den Handyakku. Lassen Sie Kühl- und Gefrierschrank geschlossen. Schauen Sie, ob Nachbarn Hilfe brauchen.
+Wasser | Trinken Sie Ihren Wasservorrat. Wird Abkochen amtlich empfohlen, 3 Minuten kochen lassen. Abkochen entfernt keine Chemikalien.
+Feuer | Verlassen Sie sofort das Gebäude. Benutzen Sie nicht den Aufzug. Rufen Sie draußen 112 an. Gehen Sie nicht zurück.
+Gasgeruch | Keine Schalter betätigen, kein offenes Feuer. Fenster öffnen, wenn es sicher ist. Gehen Sie nach draußen und rufen Sie 0800-9009 an. Bei akuter Gefahr: 112.
+Kohlenmonoxid | Man sieht und riecht es nicht. Kopfschmerzen, Schwindel oder Übelkeit? Sofort nach draußen gehen und 112 anrufen. Niemals Grill oder Stromgenerator in Innenräumen benutzen.
+Überschwemmung | Gehen Sie an einen höheren, trockenen Ort. Nicht durch Hochwasser gehen oder fahren.
+Vorrat für 72 Stunden | 9 Liter Wasser pro Person, haltbare Lebensmittel, Taschenlampe, Batterieradio, Powerbank, Verbandskasten, Medikamente, warme Kleidung, Bargeld.
+Ich brauche Hilfe.
+Rufen Sie einen Krankenwagen.
+Ich spreche kein Niederländisch.
+Automatische Übersetzung, nicht von Muttersprachlern geprüft. Im Zweifel gelten die amtlichen Informationen.
+## fr|Français
+Guide d'urgence
+Danger de mort, incendie ou accident grave : appelez le 112. Dites où vous êtes, ce qui s'est passé et quelle aide est nécessaire.
+Le 112 ne répond pas ? Essayez un autre téléphone. Demandez de l'aide autour de vous. Allez à la caserne de pompiers, au poste de police, à l'hôpital ou au point d'aide d'urgence communal le plus proche.
+Écoutez la radio d'urgence régionale sur une radio à piles et suivez NL-Alert.
+Panne de courant | Économisez la batterie du téléphone. Gardez le réfrigérateur et le congélateur fermés. Vérifiez si vos voisins ont besoin d'aide.
+Eau | Buvez votre eau stockée. Si les autorités conseillent de faire bouillir l'eau, faites-la bouillir 3 minutes. L'ébullition n'élimine pas les produits chimiques.
+Incendie | Quittez immédiatement le bâtiment. N'utilisez pas l'ascenseur. Appelez le 112 une fois dehors. Ne retournez pas à l'intérieur.
+Odeur de gaz | Ne touchez pas aux interrupteurs, pas de flamme. Ouvrez les fenêtres si c'est sans danger. Sortez et appelez le 0800-9009. En cas de danger immédiat : 112.
+Monoxyde de carbone | Il est invisible et inodore. Mal de tête, vertiges ou nausées ? Sortez immédiatement et appelez le 112. N'utilisez jamais de barbecue ni de groupe électrogène à l'intérieur.
+Inondation | Allez dans un endroit sec et plus élevé. Ne traversez pas l'eau à pied ni en voiture.
+Réserve pour 72 heures | 9 litres d'eau par personne, aliments de longue conservation, lampe de poche, radio à piles, batterie externe, trousse de secours, médicaments, vêtements chauds, argent liquide.
+J'ai besoin d'aide.
+Appelez une ambulance.
+Je ne parle pas néerlandais.
+Traduction automatique, non vérifiée par un locuteur natif. En cas de doute, suivez les informations officielles.
+## it|Italiano
+Guida di emergenza
+Pericolo di vita, incendio o incidente grave: chiamate il 112. Dite dove siete, che cosa è successo e quale aiuto serve.
+Il 112 non risponde? Provate con un altro telefono. Chiedete aiuto a chi è vicino. Andate alla caserma dei vigili del fuoco, alla stazione di polizia, all'ospedale o al punto di emergenza comunale più vicino.
+Ascoltate la radio di emergenza regionale con una radio a batterie e seguite NL-Alert.
+Blackout | Risparmiate la batteria del telefono. Tenete chiusi frigorifero e congelatore. Controllate se i vicini hanno bisogno di aiuto.
+Acqua | Bevete l'acqua di scorta. Se le autorità consigliano di bollirla, fatela bollire per 3 minuti. La bollitura non elimina le sostanze chimiche.
+Incendio | Uscite subito dall'edificio. Non usate l'ascensore. Chiamate il 112 una volta fuori. Non rientrate.
+Odore di gas | Non toccate interruttori e non accendete fiamme. Aprite le finestre se è sicuro. Uscite e chiamate lo 0800-9009. In caso di pericolo immediato: 112.
+Monossido di carbonio | Non si vede e non si sente. Mal di testa, vertigini o nausea? Uscite subito e chiamate il 112. Non usate mai barbecue o generatori al chiuso.
+Alluvione | Andate in un luogo più alto e asciutto. Non attraversate l'acqua a piedi o in auto.
+Scorta per 72 ore | 9 litri d'acqua a persona, cibo a lunga conservazione, torcia, radio a batterie, power bank, kit di primo soccorso, medicinali, vestiti caldi, contanti.
+Ho bisogno di aiuto.
+Chiamate un'ambulanza.
+Non parlo olandese.
+Traduzione automatica, non verificata da un madrelingua. In caso di dubbio seguite le informazioni ufficiali.
+## es|Español
+Guía de emergencia
+Peligro de muerte, incendio o accidente grave: llame al 112. Diga dónde está, qué ha pasado y qué ayuda se necesita.
+¿No funciona el 112? Pruebe con otro teléfono. Pida ayuda a las personas cercanas. Vaya al parque de bomberos, la comisaría, el hospital o el punto municipal de apoyo de emergencia más cercano.
+Escuche la emisora regional de emergencia en una radio a pilas y siga NL-Alert.
+Corte de luz | Ahorre batería del teléfono. Mantenga cerrados el frigorífico y el congelador. Compruebe si sus vecinos necesitan ayuda.
+Agua | Beba el agua almacenada. Si las autoridades aconsejan hervirla, hiérvala 3 minutos. Hervir no elimina las sustancias químicas.
+Incendio | Salga del edificio de inmediato. No use el ascensor. Llame al 112 cuando esté fuera. No vuelva a entrar.
+Olor a gas | No toque interruptores ni encienda llamas. Abra las ventanas si es seguro. Salga y llame al 0800-9009. En peligro inmediato: 112.
+Monóxido de carbono | No se ve ni se huele. ¿Dolor de cabeza, mareo o náuseas? Salga de inmediato y llame al 112. Nunca use una barbacoa ni un generador en interiores.
+Inundación | Vaya a un lugar más alto y seco. No cruce el agua a pie ni en coche.
+Reserva para 72 horas | 9 litros de agua por persona, alimentos no perecederos, linterna, radio a pilas, batería externa, botiquín, medicamentos, ropa de abrigo, dinero en efectivo.
+Necesito ayuda.
+Llame a una ambulancia.
+No hablo neerlandés.
+Traducción automática, no revisada por un hablante nativo. En caso de duda, siga la información oficial.
+## pt|Português
+Guia de emergência
+Perigo de vida, incêndio ou acidente grave: ligue 112. Diga onde está, o que aconteceu e que ajuda é necessária.
+O 112 não funciona? Tente outro telefone. Peça ajuda às pessoas próximas. Vá ao quartel de bombeiros, à esquadra de polícia, ao hospital ou ao ponto municipal de apoio de emergência mais próximo.
+Ouça a rádio regional de emergência num rádio a pilhas e siga o NL-Alert.
+Falha de energia | Poupe a bateria do telemóvel. Mantenha o frigorífico e o congelador fechados. Veja se os vizinhos precisam de ajuda.
+Água | Beba a água armazenada. Se as autoridades aconselharem ferver, ferva durante 3 minutos. Ferver não elimina produtos químicos.
+Incêndio | Saia imediatamente do edifício. Não use o elevador. Ligue 112 quando estiver lá fora. Não volte a entrar.
+Cheiro a gás | Não toque em interruptores nem faça chamas. Abra as janelas se for seguro. Saia e ligue 0800-9009. Em perigo imediato: 112.
+Monóxido de carbono | Não se vê nem se cheira. Dor de cabeça, tonturas ou náuseas? Saia imediatamente e ligue 112. Nunca use churrasqueira ou gerador dentro de casa.
+Inundação | Vá para um local mais alto e seco. Não atravesse a água a pé nem de carro.
+Reserva para 72 horas | 9 litros de água por pessoa, alimentos não perecíveis, lanterna, rádio a pilhas, bateria externa, estojo de primeiros socorros, medicamentos, roupa quente, dinheiro.
+Preciso de ajuda.
+Chame uma ambulância.
+Não falo neerlandês.
+Tradução automática, não revista por um falante nativo. Em caso de dúvida, siga as informações oficiais.
+## pl|Polski
+Poradnik na wypadek zagrożenia
+Zagrożenie życia, pożar lub poważny wypadek: zadzwoń pod 112. Powiedz, gdzie jesteś, co się stało i jakiej pomocy potrzeba.
+112 nie działa? Spróbuj z innego telefonu. Poproś o pomoc osoby w pobliżu. Idź do najbliższej straży pożarnej, na policję, do szpitala lub do gminnego punktu pomocy kryzysowej.
+Słuchaj regionalnej stacji alarmowej w radiu na baterie i śledź NL-Alert.
+Brak prądu | Oszczędzaj baterię telefonu. Nie otwieraj lodówki ani zamrażarki. Sprawdź, czy sąsiedzi potrzebują pomocy.
+Woda | Pij wodę z zapasów. Jeśli władze zalecają gotowanie, gotuj przez 3 minuty. Gotowanie nie usuwa chemikaliów.
+Pożar | Natychmiast opuść budynek. Nie używaj windy. Na zewnątrz zadzwoń pod 112. Nie wracaj do środka.
+Zapach gazu | Nie dotykaj włączników i nie używaj ognia. Otwórz okna, jeśli to bezpieczne. Wyjdź na zewnątrz i zadzwoń pod 0800-9009. W nagłym niebezpieczeństwie: 112.
+Tlenek węgla (czad) | Nie widać go i nie czuć. Ból głowy, zawroty głowy lub nudności? Natychmiast wyjdź na zewnątrz i zadzwoń pod 112. Nigdy nie używaj grilla ani agregatu w pomieszczeniach.
+Powódź | Przejdź w wyższe, suche miejsce. Nie idź ani nie jedź przez wodę.
+Zapas na 72 godziny | 9 litrów wody na osobę, trwała żywność, latarka, radio na baterie, powerbank, apteczka, leki, ciepłe ubrania, gotówka.
+Potrzebuję pomocy.
+Proszę wezwać karetkę.
+Nie mówię po niderlandzku.
+Tłumaczenie automatyczne, niesprawdzone przez rodzimego użytkownika języka. W razie wątpliwości kieruj się oficjalnymi informacjami.
+## cs|Čeština
+Nouzová příručka
+Ohrožení života, požár nebo vážná nehoda: volejte 112. Řekněte, kde jste, co se stalo a jakou pomoc potřebujete.
+112 nefunguje? Zkuste jiný telefon. Požádejte o pomoc lidi v okolí. Jděte na nejbližší hasičskou stanici, policii, do nemocnice nebo na obecní krizové místo pomoci.
+Poslouchejte regionální krizovou stanici na rádiu na baterie a sledujte NL-Alert.
+Výpadek proudu | Šetřete baterii telefonu. Nechte lednici a mrazák zavřené. Zjistěte, zda sousedé nepotřebují pomoc.
+Voda | Pijte vodu ze zásob. Pokud úřady doporučí převaření, vařte vodu 3 minuty. Převaření neodstraní chemikálie.
+Požár | Okamžitě opusťte budovu. Nepoužívejte výtah. Venku volejte 112. Nevracejte se dovnitř.
+Zápach plynu | Nesahejte na vypínače a nepoužívejte oheň. Otevřete okna, pokud je to bezpečné. Jděte ven a volejte 0800-9009. Při bezprostředním nebezpečí: 112.
+Oxid uhelnatý | Není vidět ani cítit. Bolest hlavy, závratě nebo nevolnost? Okamžitě jděte ven a volejte 112. Nikdy nepoužívejte gril ani generátor uvnitř.
+Povodeň | Jděte na vyšší, suché místo. Nechoďte ani nejezděte zatopeným územím.
+Zásoby na 72 hodin | 9 litrů vody na osobu, trvanlivé potraviny, svítilna, rádio na baterie, powerbanka, lékárnička, léky, teplé oblečení, hotovost.
+Potřebuji pomoc.
+Zavolejte sanitku.
+Nemluvím nizozemsky.
+Automatický překlad, nezkontrolovaný rodilým mluvčím. V případě pochybností se řiďte oficiálními informacemi.
+## sk|Slovenčina
+Núdzová príručka
+Ohrozenie života, požiar alebo vážna nehoda: volajte 112. Povedzte, kde ste, čo sa stalo a akú pomoc potrebujete.
+112 nefunguje? Skúste iný telefón. Požiadajte o pomoc ľudí v okolí. Choďte na najbližšiu hasičskú stanicu, políciu, do nemocnice alebo na obecné miesto núdzovej pomoci.
+Počúvajte regionálnu krízovú stanicu na rádiu na batérie a sledujte NL-Alert.
+Výpadok prúdu | Šetrite batériu telefónu. Nechajte chladničku a mrazničku zatvorené. Zistite, či susedia nepotrebujú pomoc.
+Voda | Pite vodu zo zásob. Ak úrady odporučia prevarenie, varte vodu 3 minúty. Prevarenie neodstráni chemikálie.
+Požiar | Okamžite opustite budovu. Nepoužívajte výťah. Vonku volajte 112. Nevracajte sa dovnútra.
+Zápach plynu | Nedotýkajte sa vypínačov a nepoužívajte oheň. Otvorte okná, ak je to bezpečné. Choďte von a volajte 0800-9009. Pri bezprostrednom nebezpečenstve: 112.
+Oxid uhoľnatý | Nevidno ho ani necítiť. Bolesť hlavy, závraty alebo nevoľnosť? Okamžite choďte von a volajte 112. Nikdy nepoužívajte gril ani generátor vo vnútri.
+Povodeň | Choďte na vyššie, suché miesto. Nechoďte ani nejazdite cez zaplavené územie.
+Zásoby na 72 hodín | 9 litrov vody na osobu, trvanlivé potraviny, baterka, rádio na batérie, powerbanka, lekárnička, lieky, teplé oblečenie, hotovosť.
+Potrebujem pomoc.
+Zavolajte sanitku.
+Nehovorím po holandsky.
+Automatický preklad, neskontrolovaný rodeným hovoriacim. V prípade pochybností sa riaďte oficiálnymi informáciami.
+## sl|Slovenščina
+Vodnik za nujne primere
+Življenjska nevarnost, požar ali huda nesreča: pokličite 112. Povejte, kje ste, kaj se je zgodilo in kakšno pomoč potrebujete.
+112 ne deluje? Poskusite z drugim telefonom. Prosite za pomoč ljudi v bližini. Pojdite na najbližjo gasilsko postajo, policijsko postajo, v bolnišnico ali na občinsko točko za pomoč v sili.
+Poslušajte regionalno krizno postajo na radiu na baterije in spremljajte NL-Alert.
+Izpad elektrike | Varčujte z baterijo telefona. Hladilnik in zamrzovalnik naj ostaneta zaprta. Preverite, ali sosedje potrebujejo pomoč.
+Voda | Pijte shranjeno vodo. Če oblasti svetujejo prekuhavanje, naj voda vre 3 minute. Prekuhavanje ne odstrani kemikalij.
+Požar | Takoj zapustite stavbo. Ne uporabljajte dvigala. Zunaj pokličite 112. Ne vračajte se noter.
+Vonj po plinu | Ne dotikajte se stikal in ne prižigajte ognja. Odprite okna, če je varno. Pojdite ven in pokličite 0800-9009. Ob neposredni nevarnosti: 112.
+Ogljikov monoksid | Ne vidi se in nima vonja. Glavobol, omotica ali slabost? Takoj pojdite ven in pokličite 112. V zaprtih prostorih nikoli ne uporabljajte žara ali agregata.
+Poplava | Pojdite na višje, suho mesto. Ne hodite in ne vozite skozi poplavno vodo.
+Zaloga za 72 ur | 9 litrov vode na osebo, trajna živila, svetilka, radio na baterije, prenosna baterija, komplet prve pomoči, zdravila, topla oblačila, gotovina.
+Potrebujem pomoč.
+Pokličite rešilca.
+Ne govorim nizozemsko.
+Samodejni prevod, ki ga ni preveril naravni govorec. V dvomu upoštevajte uradne informacije.
+## hr|Hrvatski
+Vodič za hitne slučajeve
+Životna opasnost, požar ili teška nesreća: nazovite 112. Recite gdje ste, što se dogodilo i kakva je pomoć potrebna.
+112 ne radi? Pokušajte s drugim telefonom. Zamolite ljude u blizini za pomoć. Idite do najbliže vatrogasne postaje, policijske postaje, bolnice ili općinske točke za hitnu pomoć građanima.
+Slušajte regionalnu kriznu postaju na radiju na baterije i pratite NL-Alert.
+Nestanak struje | Štedite bateriju telefona. Držite hladnjak i zamrzivač zatvorenima. Provjerite trebaju li susjedi pomoć.
+Voda | Pijte pohranjenu vodu. Ako vlasti savjetuju prokuhavanje, neka voda vrije 3 minute. Prokuhavanje ne uklanja kemikalije.
+Požar | Odmah napustite zgradu. Ne koristite dizalo. Vani nazovite 112. Ne vraćajte se unutra.
+Miris plina | Ne dirajte prekidače i ne palite vatru. Otvorite prozore ako je sigurno. Izađite i nazovite 0800-9009. U neposrednoj opasnosti: 112.
+Ugljikov monoksid | Ne vidi se i nema mirisa. Glavobolja, vrtoglavica ili mučnina? Odmah izađite i nazovite 112. Nikada ne koristite roštilj ili agregat u zatvorenom prostoru.
+Poplava | Idite na više, suho mjesto. Ne hodajte i ne vozite kroz poplavnu vodu.
+Zaliha za 72 sata | 9 litara vode po osobi, trajna hrana, svjetiljka, radio na baterije, prijenosna baterija, pribor za prvu pomoć, lijekovi, topla odjeća, gotovina.
+Trebam pomoć.
+Pozovite hitnu pomoć.
+Ne govorim nizozemski.
+Automatski prijevod koji nije provjerio izvorni govornik. U slučaju sumnje slijedite službene informacije.
+## hu|Magyar
+Vészhelyzeti útmutató
+Életveszély, tűz vagy súlyos baleset esetén hívja a 112-t. Mondja el, hol van, mi történt, és milyen segítségre van szükség.
+Nem működik a 112? Próbálja másik telefonról. Kérjen segítséget a közelben lévőktől. Menjen a legközelebbi tűzoltóságra, rendőrségre, kórházba vagy az önkormányzat vészhelyzeti segítőpontjára.
+Hallgassa a regionális vészhelyzeti adót elemes rádión, és kövesse az NL-Alert üzeneteit.
+Áramszünet | Kímélje a telefon akkumulátorát. Tartsa zárva a hűtőt és a fagyasztót. Nézze meg, hogy a szomszédoknak kell-e segítség.
+Víz | Igya a tartalékolt vizet. Ha a hatóságok forralást javasolnak, forralja 3 percig. A forralás nem távolítja el a vegyi anyagokat.
+Tűz | Azonnal hagyja el az épületet. Ne használja a liftet. Kint hívja a 112-t. Ne menjen vissza.
+Gázszag | Ne nyúljon kapcsolóhoz, és ne használjon nyílt lángot. Nyisson ablakot, ha biztonságos. Menjen ki, és hívja a 0800-9009 számot. Közvetlen veszélyben: 112.
+Szén-monoxid | Nem látható és szagtalan. Fejfájás, szédülés vagy hányinger? Azonnal menjen ki, és hívja a 112-t. Soha ne használjon grillt vagy áramfejlesztőt zárt térben.
+Árvíz | Menjen magasabb, száraz helyre. Ne gyalogoljon és ne vezessen át az árvízen.
+72 órás készlet | Személyenként 9 liter víz, tartós élelmiszer, zseblámpa, elemes rádió, külső akkumulátor, elsősegélycsomag, gyógyszerek, meleg ruha, készpénz.
+Segítségre van szükségem.
+Hívjon mentőt.
+Nem beszélek hollandul.
+Automatikus fordítás, anyanyelvi beszélő nem ellenőrizte. Kétség esetén kövesse a hivatalos tájékoztatást.
+## ro|Română
+Ghid de urgență
+Pericol de moarte, incendiu sau accident grav: sunați la 112. Spuneți unde sunteți, ce s-a întâmplat și ce ajutor este necesar.
+112 nu funcționează? Încercați alt telefon. Cereți ajutor celor din apropiere. Mergeți la cea mai apropiată stație de pompieri, secție de poliție, la spital sau la punctul municipal de sprijin în situații de urgență.
+Ascultați postul regional de urgență la un radio cu baterii și urmăriți NL-Alert.
+Pană de curent | Economisiți bateria telefonului. Țineți frigiderul și congelatorul închise. Verificați dacă vecinii au nevoie de ajutor.
+Apă | Beți apa din rezervă. Dacă autoritățile recomandă fierberea, fierbeți apa 3 minute. Fierberea nu elimină substanțele chimice.
+Incendiu | Părăsiți imediat clădirea. Nu folosiți liftul. Sunați la 112 după ce ați ieșit. Nu vă întoarceți înăuntru.
+Miros de gaz | Nu atingeți întrerupătoarele și nu aprindeți focul. Deschideți ferestrele dacă este sigur. Ieșiți și sunați la 0800-9009. În pericol imediat: 112.
+Monoxid de carbon | Nu se vede și nu are miros. Durere de cap, amețeală sau greață? Ieșiți imediat și sunați la 112. Nu folosiți niciodată un grătar sau un generator în interior.
+Inundație | Mergeți într-un loc mai înalt și uscat. Nu treceți prin apă pe jos sau cu mașina.
+Rezervă pentru 72 de ore | 9 litri de apă de persoană, alimente neperisabile, lanternă, radio cu baterii, baterie externă, trusă de prim ajutor, medicamente, haine călduroase, bani numerar.
+Am nevoie de ajutor.
+Chemați o ambulanță.
+Nu vorbesc olandeză.
+Traducere automată, neverificată de un vorbitor nativ. În caz de îndoială, urmați informațiile oficiale.
+## bg|Български
+Наръчник при извънредни ситуации
+Опасност за живота, пожар или тежка злополука: обадете се на 112. Кажете къде сте, какво се е случило и каква помощ е нужна.
+112 не работи? Опитайте с друг телефон. Помолете хората наблизо за помощ. Отидете до най-близката пожарна, полиция, болница или общински пункт за помощ при кризи.
+Слушайте регионалната аварийна станция на радио с батерии и следете NL-Alert.
+Спиране на тока | Пестете батерията на телефона. Дръжте хладилника и фризера затворени. Проверете дали съседите имат нужда от помощ.
+Вода | Пийте вода от запасите си. Ако властите препоръчат преваряване, оставете водата да ври 3 минути. Преваряването не премахва химикали.
+Пожар | Незабавно напуснете сградата. Не използвайте асансьора. Обадете се на 112, когато сте навън. Не се връщайте вътре.
+Мирис на газ | Не пипайте ключове за осветление и не палете огън. Отворете прозорците, ако е безопасно. Излезте и се обадете на 0800-9009. При непосредствена опасност: 112.
+Въглероден оксид | Не се вижда и няма мирис. Главоболие, замаяност или гадене? Веднага излезте навън и се обадете на 112. Никога не използвайте барбекю или генератор на закрито.
+Наводнение | Отидете на по-високо и сухо място. Не преминавайте през вода пеша или с кола.
+Запас за 72 часа | 9 литра вода на човек, трайна храна, фенерче, радио с батерии, външна батерия, аптечка, лекарства, топли дрехи, пари в брой.
+Имам нужда от помощ.
+Повикайте линейка.
+Не говоря нидерландски.
+Автоматичен превод, непроверен от носител на езика. При съмнение следвайте официалната информация.
+## el|Ελληνικά
+Οδηγός έκτακτης ανάγκης
+Κίνδυνος ζωής, φωτιά ή σοβαρό ατύχημα: καλέστε το 112. Πείτε πού είστε, τι συνέβη και τι βοήθεια χρειάζεται.
+Δεν λειτουργεί το 112; Δοκιμάστε άλλο τηλέφωνο. Ζητήστε βοήθεια από όσους είναι κοντά. Πηγαίνετε στον πλησιέστερο πυροσβεστικό σταθμό, αστυνομικό τμήμα, νοσοκομείο ή δημοτικό σημείο υποστήριξης έκτακτης ανάγκης.
+Ακούστε τον περιφερειακό σταθμό έκτακτης ανάγκης σε ραδιόφωνο με μπαταρίες και ακολουθήστε το NL-Alert.
+Διακοπή ρεύματος | Εξοικονομήστε την μπαταρία του τηλεφώνου. Κρατήστε κλειστά το ψυγείο και τον καταψύκτη. Δείτε αν οι γείτονες χρειάζονται βοήθεια.
+Νερό | Πιείτε το αποθηκευμένο νερό. Αν οι αρχές συστήσουν βράσιμο, βράστε το για 3 λεπτά. Το βράσιμο δεν απομακρύνει τα χημικά.
+Φωτιά | Βγείτε αμέσως από το κτίριο. Μη χρησιμοποιήσετε το ασανσέρ. Καλέστε το 112 όταν βγείτε έξω. Μην ξαναμπείτε μέσα.
+Μυρωδιά αερίου | Μην αγγίζετε διακόπτες και μην ανάβετε φλόγα. Ανοίξτε τα παράθυρα αν είναι ασφαλές. Βγείτε έξω και καλέστε το 0800-9009. Σε άμεσο κίνδυνο: 112.
+Μονοξείδιο του άνθρακα | Δεν φαίνεται και δεν μυρίζει. Πονοκέφαλος, ζάλη ή ναυτία; Βγείτε αμέσως έξω και καλέστε το 112. Ποτέ μη χρησιμοποιείτε ψησταριά ή γεννήτρια σε κλειστό χώρο.
+Πλημμύρα | Πηγαίνετε σε ψηλότερο και στεγνό μέρος. Μην περνάτε μέσα από το νερό με τα πόδια ή με αυτοκίνητο.
+Εφόδια για 72 ώρες | 9 λίτρα νερό ανά άτομο, τρόφιμα μακράς διάρκειας, φακός, ραδιόφωνο με μπαταρίες, φορητή μπαταρία, κουτί πρώτων βοηθειών, φάρμακα, ζεστά ρούχα, μετρητά.
+Χρειάζομαι βοήθεια.
+Καλέστε ασθενοφόρο.
+Δεν μιλάω ολλανδικά.
+Αυτόματη μετάφραση, δεν έχει ελεγχθεί από φυσικό ομιλητή. Σε περίπτωση αμφιβολίας ακολουθήστε τις επίσημες πληροφορίες.
+## da|Dansk
+Nødguide
+Livsfare, brand eller alvorlig ulykke: ring 112. Sig, hvor du er, hvad der er sket, og hvilken hjælp der er brug for.
+Virker 112 ikke? Prøv en anden telefon. Bed folk i nærheden om hjælp. Gå til nærmeste brandstation, politistation, hospital eller kommunens nødhjælpspunkt.
+Lyt til den regionale nødkanal på en batteriradio, og følg NL-Alert.
+Strømsvigt | Spar på telefonens batteri. Hold køleskab og fryser lukket. Se, om naboerne har brug for hjælp.
+Vand | Drik af dit vandlager. Hvis myndighederne anbefaler kogning, skal vandet koge i 3 minutter. Kogning fjerner ikke kemikalier.
+Brand | Forlad straks bygningen. Brug ikke elevatoren. Ring 112, når du er ude. Gå ikke ind igen.
+Gaslugt | Rør ikke kontakter, og brug ikke ild. Åbn vinduer, hvis det er sikkert. Gå ud, og ring 0800-9009. Ved akut fare: 112.
+Kulilte | Den kan hverken ses eller lugtes. Hovedpine, svimmelhed eller kvalme? Gå straks ud, og ring 112. Brug aldrig grill eller generator indendørs.
+Oversvømmelse | Gå til et højere, tørt sted. Gå eller kør ikke gennem vandet.
+Lager til 72 timer | 9 liter vand pr. person, holdbar mad, lommelygte, batteriradio, powerbank, førstehjælpskasse, medicin, varmt tøj, kontanter.
+Jeg har brug for hjælp.
+Ring efter en ambulance.
+Jeg taler ikke nederlandsk.
+Automatisk oversættelse, ikke kontrolleret af en modersmålstalende. Følg de officielle oplysninger, hvis du er i tvivl.
+## sv|Svenska
+Nödguide
+Livsfara, brand eller allvarlig olycka: ring 112. Säg var du är, vad som har hänt och vilken hjälp som behövs.
+Fungerar inte 112? Prova en annan telefon. Be människor i närheten om hjälp. Gå till närmaste brandstation, polisstation, sjukhus eller kommunens nödstödspunkt.
+Lyssna på den regionala nödkanalen på en batteriradio och följ NL-Alert.
+Strömavbrott | Spara på telefonens batteri. Håll kyl och frys stängda. Se om grannar behöver hjälp.
+Vatten | Drick ditt lagrade vatten. Om myndigheterna rekommenderar kokning ska vattnet koka i 3 minuter. Kokning tar inte bort kemikalier.
+Brand | Lämna byggnaden genast. Använd inte hissen. Ring 112 när du är ute. Gå inte in igen.
+Gaslukt | Rör inga strömbrytare och använd ingen eld. Öppna fönster om det är säkert. Gå ut och ring 0800-9009. Vid akut fara: 112.
+Kolmonoxid | Den varken syns eller luktar. Huvudvärk, yrsel eller illamående? Gå ut genast och ring 112. Använd aldrig grill eller elverk inomhus.
+Översvämning | Gå till en högre, torr plats. Gå eller kör inte genom vattnet.
+Förråd för 72 timmar | 9 liter vatten per person, hållbar mat, ficklampa, batteriradio, powerbank, förbandslåda, mediciner, varma kläder, kontanter.
+Jag behöver hjälp.
+Ring efter en ambulans.
+Jag talar inte nederländska.
+Automatisk översättning, inte granskad av en modersmålstalare. Följ den officiella informationen vid tveksamhet.
+## fi|Suomi
+Hätäopas
+Hengenvaara, tulipalo tai vakava onnettomuus: soita 112. Kerro, missä olet, mitä on tapahtunut ja mitä apua tarvitaan.
+Eikö 112 toimi? Kokeile toista puhelinta. Pyydä apua lähellä olevilta. Mene lähimmälle paloasemalle, poliisiasemalle, sairaalaan tai kunnan hätätukipisteeseen.
+Kuuntele alueellista hätäkanavaa paristoradiolla ja seuraa NL-Alert-viestejä.
+Sähkökatko | Säästä puhelimen akkua. Pidä jääkaappi ja pakastin kiinni. Tarkista, tarvitsevatko naapurit apua.
+Vesi | Juo varastoimaasi vettä. Jos viranomaiset kehottavat keittämään veden, keitä sitä 3 minuuttia. Keittäminen ei poista kemikaaleja.
+Tulipalo | Poistu rakennuksesta heti. Älä käytä hissiä. Soita ulkona 112. Älä palaa sisälle.
+Kaasun haju | Älä koske katkaisijoihin äläkä käytä avotulta. Avaa ikkunat, jos se on turvallista. Mene ulos ja soita 0800-9009. Välittömässä vaarassa: 112.
+Häkä | Sitä ei näe eikä haista. Päänsärkyä, huimausta tai pahoinvointia? Mene heti ulos ja soita 112. Älä koskaan käytä grilliä tai aggregaattia sisällä.
+Tulva | Mene korkeammalle, kuivaan paikkaan. Älä kävele tai aja tulvaveden läpi.
+72 tunnin varasto | 9 litraa vettä henkilöä kohden, säilyvää ruokaa, taskulamppu, paristoradio, varavirtalähde, ensiapupakkaus, lääkkeet, lämpimiä vaatteita, käteistä.
+Tarvitsen apua.
+Soittakaa ambulanssi.
+En puhu hollantia.
+Konekäännös, jota äidinkielinen puhuja ei ole tarkistanut. Jos olet epävarma, noudata virallisia ohjeita.
+## et|Eesti
+Hädaolukorra juhend
+Eluoht, tulekahju või raske õnnetus: helista 112. Ütle, kus sa oled, mis juhtus ja millist abi on vaja.
+112 ei tööta? Proovi teist telefoni. Palu abi läheduses olevatelt inimestelt. Mine lähimasse päästekomandosse, politseijaoskonda, haiglasse või omavalitsuse kriisiabipunkti.
+Kuula piirkondlikku hädaolukorra raadiojaama patareiraadiost ja jälgi NL-Alerti teateid.
+Elektrikatkestus | Säästa telefoni akut. Hoia külmik ja sügavkülmik suletuna. Vaata, kas naabrid vajavad abi.
+Vesi | Joo varutud vett. Kui ametiasutused soovitavad vett keeta, keeda seda 3 minutit. Keetmine ei eemalda kemikaale.
+Tulekahju | Lahku hoonest kohe. Ära kasuta lifti. Väljas olles helista 112. Ära mine tagasi sisse.
+Gaasilõhn | Ära puuduta lüliteid ega kasuta lahtist tuld. Ava aknad, kui see on ohutu. Mine õue ja helista 0800-9009. Vahetu ohu korral: 112.
+Vingugaas | Seda ei ole näha ega tunda. Peavalu, pearinglus või iiveldus? Mine kohe õue ja helista 112. Ära kunagi kasuta grilli ega generaatorit siseruumis.
+Üleujutus | Mine kõrgemasse kuiva kohta. Ära kõnni ega sõida läbi üleujutusvee.
+72 tunni varu | 9 liitrit vett inimese kohta, säiliv toit, taskulamp, patareiraadio, akupank, esmaabikomplekt, ravimid, soojad riided, sularaha.
+Ma vajan abi.
+Kutsuge kiirabi.
+Ma ei räägi hollandi keelt.
+Automaattõlge, mida emakeelne kõneleja ei ole kontrollinud. Kahtluse korral järgi ametlikku teavet.
+## lv|Latviešu
+Rīcība ārkārtas situācijā
+Briesmas dzīvībai, ugunsgrēks vai smags negadījums: zvaniet 112. Pasakiet, kur atrodaties, kas noticis un kāda palīdzība vajadzīga.
+112 nedarbojas? Mēģiniet no cita tālruņa. Lūdziet palīdzību tuvumā esošajiem. Dodieties uz tuvāko ugunsdzēsēju depo, policijas iecirkni, slimnīcu vai pašvaldības krīzes atbalsta punktu.
+Klausieties reģionālo ārkārtas radiostaciju radio ar baterijām un sekojiet NL-Alert.
+Elektrības padeves pārtraukums | Taupiet tālruņa akumulatoru. Turiet ledusskapi un saldētavu aizvērtu. Pārbaudiet, vai kaimiņiem vajadzīga palīdzība.
+Ūdens | Dzeriet uzkrāto ūdeni. Ja iestādes iesaka ūdeni vārīt, vāriet to 3 minūtes. Vārīšana neattīra no ķimikālijām.
+Ugunsgrēks | Nekavējoties atstājiet ēku. Neizmantojiet liftu. Zvaniet 112, kad esat ārā. Neatgriezieties iekšā.
+Gāzes smaka | Neaiztieciet slēdžus un neizmantojiet atklātu uguni. Atveriet logus, ja tas ir droši. Izejiet ārā un zvaniet 0800-9009. Tūlītēju briesmu gadījumā: 112.
+Tvana gāze | To nevar redzēt vai saost. Galvassāpes, reibonis vai slikta dūša? Nekavējoties izejiet ārā un zvaniet 112. Nekad nelietojiet grilu vai ģeneratoru telpās.
+Plūdi | Dodieties uz augstāku, sausu vietu. Neejiet un nebrauciet cauri plūdu ūdenim.
+Krājumi 72 stundām | 9 litri ūdens vienam cilvēkam, ilgi glabājama pārtika, lukturītis, radio ar baterijām, ārējais akumulators, aptieciņa, zāles, silts apģērbs, skaidra nauda.
+Man vajadzīga palīdzība.
+Izsauciet ātro palīdzību.
+Es nerunāju holandiešu valodā.
+Automātisks tulkojums, ko nav pārbaudījis dzimtās valodas runātājs. Šaubu gadījumā ievērojiet oficiālo informāciju.
+## lt|Lietuvių
+Pagalbos atmintinė
+Pavojus gyvybei, gaisras ar sunki nelaimė: skambinkite 112. Pasakykite, kur esate, kas atsitiko ir kokios pagalbos reikia.
+112 neveikia? Bandykite kitu telefonu. Paprašykite netoliese esančių žmonių pagalbos. Eikite į artimiausią gaisrinę, policijos komisariatą, ligoninę arba savivaldybės pagalbos punktą.
+Klausykitės regioninės avarinės radijo stoties per baterinį radiją ir sekite NL-Alert.
+Dingo elektra | Taupykite telefono bateriją. Laikykite šaldytuvą ir šaldiklį uždarytus. Pažiūrėkite, ar kaimynams nereikia pagalbos.
+Vanduo | Gerkite sukauptą vandenį. Jei institucijos pataria vandenį virinti, virinkite 3 minutes. Virinimas nepašalina cheminių medžiagų.
+Gaisras | Nedelsdami palikite pastatą. Nesinaudokite liftu. Išėję į lauką skambinkite 112. Negrįžkite į vidų.
+Dujų kvapas | Nelieskite jungiklių ir nenaudokite ugnies. Atidarykite langus, jei tai saugu. Išeikite į lauką ir skambinkite 0800-9009. Esant tiesioginiam pavojui: 112.
+Smalkės | Jų nesimato ir jos neturi kvapo. Skauda galvą, svaigsta ar pykina? Nedelsdami išeikite į lauką ir skambinkite 112. Niekada nenaudokite kepsninės ar generatoriaus patalpose.
+Potvynis | Eikite į aukštesnę, sausą vietą. Neikite ir nevažiuokite per vandenį.
+Atsargos 72 valandoms | 9 litrai vandens žmogui, ilgai negendantis maistas, žibintuvėlis, baterinis radijas, išorinė baterija, vaistinėlė, vaistai, šilti drabužiai, grynieji pinigai.
+Man reikia pagalbos.
+Iškvieskite greitąją pagalbą.
+Aš nekalbu olandiškai.
+Automatinis vertimas, nepatikrintas gimtakalbio. Jei abejojate, vadovaukitės oficialia informacija.
+## ga|Gaeilge
+Treoir éigeandála
+Baol báis, dóiteán nó timpiste thromchúiseach: glaoigh ar 112. Abair cá bhfuil tú, cad a tharla agus cén cabhair atá ag teastáil.
+Nach bhfuil 112 ag obair? Bain triail as fón eile. Iarr cabhair ar dhaoine in aice leat. Téigh chuig an stáisiún dóiteáin, an stáisiún póilíní, an t-ospidéal nó an pointe tacaíochta éigeandála bardasach is gaire duit.
+Éist leis an stáisiún éigeandála réigiúnach ar raidió ceallraí agus lean NL-Alert.
+Gearradh cumhachta | Sábháil ceallra an fhóin. Coinnigh an cuisneoir agus an reoiteoir dúnta. Féach an bhfuil cabhair ag teastáil ó na comharsana.
+Uisce | Ól an t-uisce atá stóráilte agat. Má mholann na húdaráis é a bheiriú, beirigh é ar feadh 3 nóiméad. Ní bhaineann beiriú ceimiceáin amach.
+Dóiteán | Fág an foirgneamh láithreach. Ná húsáid an t-ardaitheoir. Glaoigh ar 112 nuair atá tú amuigh. Ná téigh ar ais isteach.
+Boladh gáis | Ná bain le lasca agus ná húsáid lasair. Oscail fuinneoga má tá sé sábháilte. Téigh amach agus glaoigh ar 0800-9009. Má tá baol láithreach ann: 112.
+Aonocsaíd charbóin | Ní féidir í a fheiceáil ná a bholadh. Tinneas cinn, meadhrán nó masmas? Téigh amach láithreach agus glaoigh ar 112. Ná húsáid barbaiciú ná gineadóir istigh riamh.
+Tuile | Téigh go háit níos airde atá tirim. Ná siúil agus ná tiomáin trí uisce tuile.
+Soláthar 72 uair an chloig | 9 lítear uisce an duine, bia a choinníonn, tóirse, raidió ceallraí, banc cumhachta, fearas garchabhrach, cógais, éadaí teo, airgead tirim.
+Tá cabhair ag teastáil uaim.
+Cuir glaoch ar otharcharr.
+Níl Ollainnis agam.
+Aistriúchán uathoibríoch, gan seiceáil ag cainteoir dúchais. Má tá amhras ort, lean an t-eolas oifigiúil.
+## mt|Malti
+Gwida ta' emerġenza
+Periklu għall-ħajja, nar jew inċident serju: ċempel 112. Għid fejn qiegħed, x'ġara u x'għajnuna hemm bżonn.
+Il-112 mhux jaħdem? Ipprova telefown ieħor. Itlob l-għajnuna lin-nies fil-qrib. Mur fl-eqreb stazzjon tat-tifi tan-nar, għassa tal-pulizija, sptar jew punt muniċipali ta' appoġġ f'emerġenza.
+Isma' l-istazzjon reġjonali ta' emerġenza fuq radju bil-batteriji u segwi NL-Alert.
+Qtugħ tad-dawl | Iffranka l-batterija tat-telefown. Żomm il-friġġ u l-friża magħluqin. Ara jekk il-ġirien għandhomx bżonn l-għajnuna.
+Ilma | Ixrob l-ilma li ħżint. Jekk l-awtoritajiet jagħtu parir li tgħallih, għallih għal 3 minuti. It-tgħollija ma tneħħix il-kimiċi.
+Nar | Oħroġ mill-bini minnufih. Tużax il-lift. Ċempel 112 meta tkun barra. Terġax tidħol ġewwa.
+Riħa ta' gass | Tmissx swiċċijiet u tużax fjammi. Iftaħ it-twieqi jekk ikun sigur. Oħroġ barra u ċempel 0800-9009. F'periklu immedjat: 112.
+Monossidu tal-karbonju | Ma jidhirx u ma jinxtammx. Uġigħ ta' ras, sturdament jew dardir? Oħroġ barra minnufih u ċempel 112. Qatt tuża barbecue jew ġeneratur ġewwa.
+Għargħar | Mur f'post ogħla u niexef. Timxix u ssuqx minn ġol-ilma tal-għargħar.
+Provvista għal 72 siegħa | 9 litri ilma kull persuna, ikel li jżomm, torċ, radju bil-batteriji, power bank, kaxxa tal-ewwel għajnuna, mediċini, ħwejjeġ sħan, flus kontanti.
+Għandi bżonn l-għajnuna.
+Ċempel għal ambulanza.
+Ma nitkellimx bl-Olandiż.
+Traduzzjoni awtomatika, mhux iċċekkjata minn kelliem nattiv. Jekk għandek dubju, segwi l-informazzjoni uffiċjali.
+## uk|Українська
+Посібник на випадок надзвичайної ситуації
+Загроза життю, пожежа або серйозна аварія: телефонуйте 112. Скажіть, де ви, що сталося і яка допомога потрібна.
+112 не працює? Спробуйте інший телефон. Попросіть допомоги в людей поруч. Ідіть до найближчої пожежної частини, поліції, лікарні або муніципального пункту екстреної підтримки.
+Слухайте регіональну аварійну радіостанцію на радіо з батарейками та стежте за NL-Alert.
+Немає електрики | Бережіть заряд телефону. Не відкривайте холодильник і морозильник. Перевірте, чи потрібна допомога сусідам.
+Вода | Пийте воду із запасів. Якщо влада радить кип'ятити воду, кип'ятіть 3 хвилини. Кип'ятіння не усуває хімічних речовин.
+Пожежа | Негайно залиште будівлю. Не користуйтеся ліфтом. Надворі зателефонуйте 112. Не повертайтеся всередину.
+Запах газу | Не торкайтеся вимикачів і не запалюйте вогню. Відчиніть вікна, якщо це безпечно. Вийдіть надвір і зателефонуйте 0800-9009. У разі безпосередньої небезпеки: 112.
+Чадний газ | Його не видно і він не має запаху. Головний біль, запаморочення або нудота? Негайно вийдіть надвір і зателефонуйте 112. Ніколи не користуйтеся мангалом чи генератором у приміщенні.
+Повінь | Ідіть у вище, сухе місце. Не йдіть і не їдьте через воду.
+Запас на 72 години | 9 літрів води на людину, продукти тривалого зберігання, ліхтарик, радіо з батарейками, павербанк, аптечка, ліки, теплий одяг, готівка.
+Мені потрібна допомога.
+Викличте швидку допомогу.
+Я не розмовляю нідерландською.
+Автоматичний переклад, не перевірений носієм мови. Якщо маєте сумніви, дотримуйтеся офіційної інформації.
+## ru|Русский
+Руководство на случай чрезвычайной ситуации
+Угроза жизни, пожар или серьёзная авария: звоните 112. Скажите, где вы, что случилось и какая помощь нужна.
+112 не работает? Попробуйте другой телефон. Попросите помощи у людей рядом. Идите в ближайшую пожарную часть, полицию, больницу или муниципальный пункт экстренной поддержки.
+Слушайте региональную аварийную радиостанцию по радио на батарейках и следите за NL-Alert.
+Нет электричества | Берегите заряд телефона. Не открывайте холодильник и морозильник. Проверьте, нужна ли помощь соседям.
+Вода | Пейте воду из запасов. Если власти советуют кипятить воду, кипятите 3 минуты. Кипячение не удаляет химические вещества.
+Пожар | Немедленно покиньте здание. Не пользуйтесь лифтом. На улице позвоните 112. Не возвращайтесь внутрь.
+Запах газа | Не трогайте выключатели и не зажигайте огонь. Откройте окна, если это безопасно. Выйдите на улицу и позвоните 0800-9009. При непосредственной опасности: 112.
+Угарный газ | Его не видно, и он не имеет запаха. Головная боль, головокружение или тошнота? Немедленно выйдите на улицу и позвоните 112. Никогда не используйте мангал или генератор в помещении.
+Наводнение | Идите в более высокое, сухое место. Не идите и не езжайте через воду.
+Запас на 72 часа | 9 литров воды на человека, продукты длительного хранения, фонарик, радио на батарейках, внешний аккумулятор, аптечка, лекарства, тёплая одежда, наличные.
+Мне нужна помощь.
+Вызовите скорую помощь.
+Я не говорю по-нидерландски.
+Автоматический перевод, не проверенный носителем языка. Если сомневаетесь, следуйте официальной информации.
+## tr|Türkçe
+Acil durum rehberi
+Hayati tehlike, yangın veya ciddi kaza: 112'yi arayın. Nerede olduğunuzu, ne olduğunu ve hangi yardımın gerektiğini söyleyin.
+112 çalışmıyor mu? Başka bir telefon deneyin. Yakındaki insanlardan yardım isteyin. En yakın itfaiyeye, polis karakoluna, hastaneye veya belediyenin acil destek noktasına gidin.
+Bölgesel acil durum radyosunu pilli radyodan dinleyin ve NL-Alert'i takip edin.
+Elektrik kesintisi | Telefonun pilini idareli kullanın. Buzdolabını ve dondurucuyu kapalı tutun. Komşuların yardıma ihtiyacı olup olmadığına bakın.
+Su | Depoladığınız suyu için. Yetkililer kaynatmayı önerirse suyu 3 dakika kaynatın. Kaynatmak kimyasalları yok etmez.
+Yangın | Binayı hemen terk edin. Asansörü kullanmayın. Dışarı çıkınca 112'yi arayın. Tekrar içeri girmeyin.
+Gaz kokusu | Elektrik düğmelerine dokunmayın, ateş yakmayın. Güvenliyse pencereleri açın. Dışarı çıkın ve 0800-9009'u arayın. Acil tehlikede: 112.
+Karbonmonoksit | Görünmez ve kokusuzdur. Baş ağrısı, baş dönmesi veya mide bulantısı mı var? Hemen dışarı çıkın ve 112'yi arayın. Kapalı alanda asla mangal veya jeneratör kullanmayın.
+Sel | Daha yüksek ve kuru bir yere gidin. Sel suyunun içinden yürümeyin veya araç kullanmayın.
+72 saatlik hazırlık | Kişi başı 9 litre su, dayanıklı gıda, el feneri, pilli radyo, taşınabilir şarj cihazı, ilk yardım çantası, ilaçlar, sıcak tutan giysiler, nakit para.
+Yardıma ihtiyacım var.
+Ambulans çağırın.
+Felemenkçe bilmiyorum.
+Otomatik çeviridir, ana dili konuşuru tarafından kontrol edilmemiştir. Şüphe durumunda resmî bilgileri izleyin.
+## no|Norsk
+Nødguide
+Livsfare, brann eller alvorlig ulykke: ring 112. Si hvor du er, hva som har skjedd og hvilken hjelp som trengs.
+Virker ikke 112? Prøv en annen telefon. Be folk i nærheten om hjelp. Gå til nærmeste brannstasjon, politistasjon, sykehus eller kommunens nødhjelpspunkt.
+Lytt til den regionale nødkanalen på en batteriradio, og følg NL-Alert.
+Strømbrudd | Spar på telefonbatteriet. Hold kjøleskap og fryser lukket. Se om naboene trenger hjelp.
+Vann | Drikk av vannlageret ditt. Hvis myndighetene anbefaler koking, skal vannet koke i 3 minutter. Koking fjerner ikke kjemikalier.
+Brann | Forlat bygningen med en gang. Ikke bruk heisen. Ring 112 når du er ute. Ikke gå inn igjen.
+Gasslukt | Ikke rør brytere, og ikke bruk åpen ild. Åpne vinduer hvis det er trygt. Gå ut og ring 0800-9009. Ved akutt fare: 112.
+Karbonmonoksid | Det verken synes eller lukter. Hodepine, svimmelhet eller kvalme? Gå ut med en gang og ring 112. Bruk aldri grill eller aggregat innendørs.
+Flom | Gå til et høyere, tørt sted. Ikke gå eller kjør gjennom flomvann.
+Lager for 72 timer | 9 liter vann per person, holdbar mat, lommelykt, batteriradio, powerbank, førstehjelpsskrin, medisiner, varme klær, kontanter.
+Jeg trenger hjelp.
+Ring etter en ambulanse.
+Jeg snakker ikke nederlandsk.
+Automatisk oversettelse, ikke kontrollert av en morsmålsbruker. Følg den offisielle informasjonen hvis du er i tvil.
+## is|Íslenska
+Neyðarleiðbeiningar
+Lífshætta, eldur eða alvarlegt slys: hringdu í 112. Segðu hvar þú ert, hvað gerðist og hvaða hjálp þarf.
+Virkar 112 ekki? Prófaðu annan síma. Biddu fólk í nágrenninu um hjálp. Farðu á næstu slökkvistöð, lögreglustöð, sjúkrahús eða neyðaraðstoðarstað sveitarfélagsins.
+Hlustaðu á svæðisbundna neyðarútvarpsstöð í rafhlöðuútvarpi og fylgstu með NL-Alert.
+Rafmagnsleysi | Sparaðu rafhlöðu símans. Hafðu ísskáp og frysti lokaða. Athugaðu hvort nágrannar þurfi hjálp.
+Vatn | Drekktu vatn sem þú hefur geymt. Ef yfirvöld ráðleggja suðu skaltu sjóða vatnið í 3 mínútur. Suða fjarlægir ekki efnamengun.
+Eldur | Farðu strax út úr byggingunni. Ekki nota lyftuna. Hringdu í 112 þegar þú ert komin(n) út. Ekki fara aftur inn.
+Gaslykt | Ekki snerta rofa og ekki nota opinn eld. Opnaðu glugga ef það er öruggt. Farðu út og hringdu í 0800-9009. Í bráðri hættu: 112.
+Kolmónoxíð | Það er ósýnilegt og lyktarlaust. Höfuðverkur, svimi eða ógleði? Farðu strax út og hringdu í 112. Notaðu aldrei grill eða rafstöð innandyra.
+Flóð | Farðu á hærri og þurran stað. Ekki ganga eða aka í gegnum flóðvatn.
+Birgðir fyrir 72 klukkustundir | 9 lítrar af vatni á mann, matur sem geymist, vasaljós, rafhlöðuútvarp, hleðslubanki, sjúkrakassi, lyf, hlý föt, reiðufé.
+Ég þarf hjálp.
+Hringið á sjúkrabíl.
+Ég tala ekki hollensku.
+Vélþýðing sem hefur ekki verið yfirfarin af móðurmálshafa. Fylgdu opinberum upplýsingum ef þú ert í vafa.
+## sq|Shqip
+Udhëzues për emergjenca
+Rrezik për jetën, zjarr ose aksident i rëndë: telefononi 112. Thoni ku jeni, çfarë ka ndodhur dhe çfarë ndihme nevojitet.
+112 nuk funksionon? Provoni një telefon tjetër. Kërkoni ndihmë nga njerëzit pranë jush. Shkoni te stacioni më i afërt i zjarrfikësve, i policisë, te spitali ose te pika komunale e ndihmës emergjente.
+Dëgjoni stacionin rajonal të emergjencës në një radio me bateri dhe ndiqni NL-Alert.
+Ndërprerje e energjisë | Kurseni baterinë e telefonit. Mbajeni frigoriferin dhe ngrirësin të mbyllur. Shihni nëse fqinjët kanë nevojë për ndihmë.
+Ujë | Pini ujin e ruajtur. Nëse autoritetet këshillojnë zierjen, ziejeni ujin për 3 minuta. Zierja nuk i largon kimikatet.
+Zjarr | Dilni menjëherë nga ndërtesa. Mos përdorni ashensorin. Telefononi 112 kur të jeni jashtë. Mos u ktheni brenda.
+Erë gazi | Mos prekni çelësat elektrikë dhe mos ndizni flakë. Hapni dritaret nëse është e sigurt. Dilni jashtë dhe telefononi 0800-9009. Në rrezik të menjëhershëm: 112.
+Monoksid karboni | Nuk shihet dhe nuk ka erë. Dhimbje koke, marramendje ose të përziera? Dilni menjëherë jashtë dhe telefononi 112. Mos përdorni kurrë skarë ose gjenerator brenda.
+Përmbytje | Shkoni në një vend më të lartë dhe të thatë. Mos kaloni nëpër ujë në këmbë ose me makinë.
+Rezervë për 72 orë | 9 litra ujë për person, ushqim jetëgjatë, elektrik dore, radio me bateri, bateri e jashtme, kuti e ndihmës së parë, ilaçe, rroba të ngrohta, para në dorë.
+Kam nevojë për ndihmë.
+Thirrni një ambulancë.
+Nuk flas holandisht.
+Përkthim automatik, i pakontrolluar nga një folës amtar. Nëse keni dyshime, ndiqni informacionin zyrtar.
+## sr|Српски
+Водич за ванредне ситуације
+Животна опасност, пожар или тешка несрећа: позовите 112. Реците где сте, шта се десило и каква је помоћ потребна.
+112 не ради? Покушајте са другим телефоном. Замолите људе у близини за помоћ. Идите до најближе ватрогасне станице, полицијске станице, болнице или општинског пункта за хитну подршку.
+Слушајте регионалну кризну станицу на радију на батерије и пратите NL-Alert.
+Нестанак струје | Штедите батерију телефона. Држите фрижидер и замрзивач затворене. Проверите да ли комшијама треба помоћ.
+Вода | Пијте воду из залиха. Ако власти саветују прокувавање, нека вода ври 3 минута. Прокувавање не уклања хемикалије.
+Пожар | Одмах напустите зграду. Не користите лифт. Напољу позовите 112. Не враћајте се унутра.
+Мирис гаса | Не дирајте прекидаче и не палите ватру. Отворите прозоре ако је безбедно. Изађите и позовите 0800-9009. У непосредној опасности: 112.
+Угљен-моноксид | Не види се и нема мирис. Главобоља, вртоглавица или мучнина? Одмах изађите и позовите 112. Никада не користите роштиљ или агрегат у затвореном простору.
+Поплава | Идите на више, суво место. Не ходајте и не возите кроз поплавну воду.
+Залиха за 72 сата | 9 литара воде по особи, трајна храна, батеријска лампа, радио на батерије, преносна батерија, прибор за прву помоћ, лекови, топла одећа, готовина.
+Треба ми помоћ.
+Позовите хитну помоћ.
+Не говорим холандски.
+Аутоматски превод који није проверио изворни говорник. У случају сумње пратите званичне информације.
+## bs|Bosanski
+Vodič za vanredne situacije
+Životna opasnost, požar ili teška nesreća: nazovite 112. Recite gdje ste, šta se desilo i kakva je pomoć potrebna.
+112 ne radi? Pokušajte s drugim telefonom. Zamolite ljude u blizini za pomoć. Idite do najbliže vatrogasne stanice, policijske stanice, bolnice ili općinskog punkta za hitnu podršku.
+Slušajte regionalnu kriznu stanicu na radiju na baterije i pratite NL-Alert.
+Nestanak struje | Štedite bateriju telefona. Držite frižider i zamrzivač zatvorene. Provjerite treba li komšijama pomoć.
+Voda | Pijte vodu iz zaliha. Ako vlasti savjetuju prokuhavanje, neka voda vrije 3 minute. Prokuhavanje ne uklanja hemikalije.
+Požar | Odmah napustite zgradu. Ne koristite lift. Vani nazovite 112. Ne vraćajte se unutra.
+Miris plina | Ne dirajte prekidače i ne palite vatru. Otvorite prozore ako je sigurno. Izađite i nazovite 0800-9009. U neposrednoj opasnosti: 112.
+Ugljen-monoksid | Ne vidi se i nema mirisa. Glavobolja, vrtoglavica ili mučnina? Odmah izađite i nazovite 112. Nikada ne koristite roštilj ili agregat u zatvorenom prostoru.
+Poplava | Idite na više, suho mjesto. Ne hodajte i ne vozite kroz poplavnu vodu.
+Zaliha za 72 sata | 9 litara vode po osobi, trajna hrana, baterijska lampa, radio na baterije, prijenosna baterija, pribor za prvu pomoć, lijekovi, topla odjeća, gotovina.
+Treba mi pomoć.
+Pozovite hitnu pomoć.
+Ne govorim holandski.
+Automatski prijevod koji nije provjerio izvorni govornik. U slučaju sumnje slijedite zvanične informacije.
+## mk|Македонски
+Водич за итни ситуации
+Опасност по живот, пожар или тешка несреќа: јавете се на 112. Кажете каде сте, што се случило и каква помош е потребна.
+112 не работи? Обидете се со друг телефон. Замолете ги луѓето во близина за помош. Одете до најблиската пожарникарска станица, полициска станица, болница или општински пункт за итна поддршка.
+Слушајте ја регионалната кризна станица на радио на батерии и следете NL-Alert.
+Прекин на струја | Штедете ја батеријата на телефонот. Држете ги фрижидерот и замрзнувачот затворени. Проверете дали на соседите им треба помош.
+Вода | Пијте вода од залихите. Ако властите советуваат превривање, оставете ја водата да врие 3 минути. Превривањето не отстранува хемикалии.
+Пожар | Веднаш напуштете ја зградата. Не користете лифт. Надвор јавете се на 112. Не враќајте се внатре.
+Мирис на гас | Не допирајте прекинувачи и не палете оган. Отворете ги прозорците ако е безбедно. Излезете надвор и јавете се на 0800-9009. При непосредна опасност: 112.
+Јаглерод моноксид | Не се гледа и нема мирис. Главоболка, вртоглавица или гадење? Веднаш излезете надвор и јавете се на 112. Никогаш не користете скара или агрегат во затворен простор.
+Поплава | Одете на повисоко, суво место. Не одете и не возете низ поплавена вода.
+Залиха за 72 часа | 9 литри вода по лице, трајна храна, батериска ламба, радио на батерии, преносна батерија, прибор за прва помош, лекови, топла облека, готовина.
+Ми треба помош.
+Повикајте брза помош.
+Не зборувам холандски.
+Автоматски превод, непроверен од мајчин говорител. Ако се сомневате, следете ги официјалните информации.
