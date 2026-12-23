@@ -31,6 +31,8 @@ def bouw(nl, c):
         if b:
             woord = d['Bron'] if b[1] == 'Bron' else d['Bronnen (bij kaart)']
             return m[1]+pak_uit(woord+': '+t[b.end():].replace('] en [', '] · ['), tags)+m[5]
+        if '<td>' in m[4]: return m[0]
+        if t not in d and BLOK.search(m[4]): return m[1]+BLOK.sub(f, m[4])+m[5]
         if t not in d: mist.append(t); return m[0]
         return m[1]+pak_uit(d[t], tags)+m[5]
     kop = BLOK.sub(f, kop)
@@ -60,6 +62,7 @@ def bouw(nl, c):
     s = (kop+js).replace('@@BALK@@', balk(c)).replace('<html lang="nl"', f'<html lang="{c}"')
     for x in ("href=\"Noodkompas.pdf\"", "'Noodkompas.pdf'", "'START.html','"):
         assert x in s, x
+    s = s.replace('.html#nl"', f'.html#{c}"')
     return s.replace('href="Noodkompas.pdf"', f'href="Noodkompas.{c}.pdf"').replace("'Noodkompas.pdf'", f"'Noodkompas.{c}.pdf'").replace("'START.html','", f"'START.{c}.html','")
 
 if __name__ == '__main__':

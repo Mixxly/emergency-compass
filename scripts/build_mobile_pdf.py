@@ -63,6 +63,7 @@ def page():
     story.append(PageBreak())
 def card(el):
     p(safe(el.xpath('./h3')[0].text_content()),'card')
+    if el.xpath('.//svg'): tekening(el.xpath('.//svg'))
     for ch in el:
         if ch.tag=='p':
             p(rich(ch),'source' if 'small' in ch.get('class','').split() else 'body')
@@ -71,10 +72,19 @@ def card(el):
                 p((f'{i}. ' if ch.tag=='ol' else '• ')+rich(li))
         elif ch.tag=='a':
             p(rich(html.fragment_fromstring('<p>'+html.tostring(ch,encoding='unicode')+'</p>')),'source')
+def tekening(svgs):
+    # Tekeningen (SVG in de pagina) als plaatje in de PDF; nodig: cairosvg.
+    import cairosvg, io
+    from reportlab.platypus import Image, Table
+    im = []
+    for v in svgs:
+        x = html.tostring(v, encoding='unicode', with_tail=False).replace('viewbox', 'viewBox').replace('var(--brand)', '#126b66').replace('<svg ', '<svg xmlns="http://www.w3.org/2000/svg" ', 1)
+        im.append(Image(io.BytesIO(cairosvg.svg2png(x.encode(), output_width=560)), 118, 65))
+    story.append(Table([im], hAlign='LEFT', style=[('LEFTPADDING', (0,0), (-1,-1), 0)]))
 def after(id):
     return doc.get_element_by_id(id).getnext()
 p('NOODKOMPAS','title')
-p('Offline noodgids • Nederland • 1.3.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.3.0','source')
+p('Offline noodgids • Nederland • 1.4.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.4.0','source')
 if NL: p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
 else:
     p('<b>'+safe(doc.xpath('//*[contains(@class,"vertaalnoot")]')[0].text_content())+'</b>')
@@ -91,9 +101,15 @@ title(menu[0])
 for el in after('situaties').xpath('./article'):
     start=len(story);card(el);story[start:]=[KeepTogether(story[start:])]
 page()
+title(kop('radio'))
+p(rich(after('radio').xpath('./p')[0]))
+for r in after('radio').xpath('.//tr'):
+    a, b, c = [td.text_content() for td in r]
+    p('<b>'+escape(a)+'</b> · '+escape(b)+'<br/>'+escape(c))
+page()
 title(kop('voorraad'))
 if NL: p('Water: 9 liter per persoon. Contant geld: €70 per volwassene en €30 per kind. Pas dit aan je eigen situatie aan.')
-else: p(safe(doc.get_element_by_id('water').getparent().text_content().replace(doc.get_element_by_id('water').text_content(), ': ', 1))+' • '+safe(doc.xpath('//article')[7].xpath('./p')[0].text_content()))
+else: p(safe(doc.get_element_by_id('water').getparent().text_content().replace(doc.get_element_by_id('water').text_content(), ': ', 1))+' • '+safe([a for a in doc.xpath('//article') if '€30' in a.text_content()][0].xpath('./p')[0].text_content()))
 for label in doc.xpath('//*[@id="list"]/label'):
     p('[  ] '+safe(label.text_content()))
 if NL: p('Extra water, voeding en medicijnen voor huisdieren of bijzondere behoeften zijn niet meegerekend. Controleer voorraad elk halfjaar.','source')

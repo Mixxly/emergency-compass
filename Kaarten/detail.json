@@ -1,0 +1,32 @@
+[
+ {
+  "bestand": "Noodkompas-kaart-heel-nederland.zip",
+  "naam": "Nederland · 1:100.000",
+  "mb": 83
+ },
+ {
+  "bestand": "Noodkompas-kaart-noord.zip",
+  "naam": "Groningen, Fryslân, Drenthe, Noord-Holland (kop) · 1:50.000",
+  "mb": 71
+ },
+ {
+  "bestand": "Noodkompas-kaart-west.zip",
+  "naam": "Noord-Holland, Flevoland (west), Utrecht, Zuid-Holland (noord) · 1:50.000",
+  "mb": 38
+ },
+ {
+  "bestand": "Noodkompas-kaart-oost.zip",
+  "naam": "Overijssel, Gelderland, Flevoland (oost) · 1:50.000",
+  "mb": 62
+ },
+ {
+  "bestand": "Noodkompas-kaart-zuidwest.zip",
+  "naam": "Zeeland, Zuid-Holland (zuid), Noord-Brabant (west) · 1:50.000",
+  "mb": 61
+ },
+ {
+  "bestand": "Noodkompas-kaart-zuidoost.zip",
+  "naam": "Noord-Brabant (oost), Gelderland (zuid), Limburg · 1:50.000",
+  "mb": 92
+ }
+]

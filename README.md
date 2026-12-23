@@ -2,19 +2,24 @@
 
 **Nederlands** · [English](readme/README.en.md) · [Deutsch](readme/README.de.md) · [Français](readme/README.fr.md) · [Español](readme/README.es.md) · [Polski](readme/README.pl.md) · [Українська](readme/README.uk.md) · [Türkçe](readme/README.tr.md)
 
-Een Nederlandstalig, lokaal te gebruiken noodpakket. De kern is één HTML-bestand zonder netwerkafhankelijkheden, accounts of trackers. Het is een zelfstandig open-source project, niet verbonden aan SOSStick, de Nederlandse overheid, het Rode Kruis of Kiwix.
+Een Nederlandstalig, lokaal te gebruiken noodpakket. De kern is één HTML-bestand die zonder internet, account of trackers werkt. Het is een zelfstandig open-source project, niet verbonden aan SOSStick, de Nederlandse overheid, het Rode Kruis of Kiwix.
 
 ## Wat kun je ermee?
 
-- Korte noodkaarten voor stroom, koolmonoxide, water, brand, overstroming, 112 onbereikbaar, communicatie en betalen.
+- 15 korte noodkaarten, van stroomuitval, koolmonoxide en brand tot hitte, storm, sirene, evacuatie en 112 onbereikbaar.
+- 15 EHBO-kaarten met eigen tekeningen, onder andere voor reanimatie, verslikking, beroerte, hartinfarct en vergiftiging.
+- Alle regionale rampenzenders met FM-frequentie.
 - Zoekfunctie, 72-uursvoorraadcalculator en 15-puntenchecklist met export/print.
-- EHBO-geheugensteun, ook voor verslikking, onderkoeling en reanimatie van kinderen en baby's.
 - Noodplan met invulvelden, onder andere voor het noodsteunpunt in je gemeente.
 - De hele gids, met PDF, in 8 talen: Nederlands, Engels, Duits, Frans, Spaans, Pools, Oekraïens en Turks. Kies je taal bovenaan de pagina.
 - Korte noodinformatie in 24 extra talen: `TALEN.html` en `Noodkompas-talen.pdf`.
 - De vertalingen zijn automatisch gemaakt en nog niet door moedertaalsprekers gecontroleerd. Verbeteringen kunnen in de map `vertaling` en in `talen.txt`.
-- Kaart van Nederland die zonder internet werkt.
-- Optioneel via gewone downloadlinks: twee officiële noodgidsen en een selectie van de Nederlandse Wikipedia.
+- `KAART.html`: zoombare kaart van Nederland met je GPS-positie. Straatniveau komt erbij met [losse zips](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `ZOEK.html`: dichtstbijzijnde ziekenhuis, apotheek en AED in Nederland, België, Duitsland, Luxemburg, Frankrijk, Spanje, Polen, Denemarken en Zweden.
+- `BIBLIOTHEEK.html`: keuze uit 88 offline naslagwerken voor Kiwix (Wikipedia, medisch, praktisch en reizen).
+- `ZINNEN.html`: zinnenboek met 20 zinnen in 8 talen en 2 noodzinnen in 24 andere talen.
+- `BIJWERKEN.html`: werkt een USB-stick bij met één knop (Chrome of Edge op een computer). `START.html` kijkt bij het openen, als er internet is, op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.
+- `KLUIS.html`: versleutelde documentenkluis (AES-256-GCM, PBKDF2 met 600.000 rondes).
 
 ## Snel beginnen: USB en telefoon
 
@@ -48,23 +53,26 @@ Zie [de roadmap](ROADMAP.md) voor wat er nog komt en wat bewust niet.
 
 Dit is een hulpmiddel bij voorbereiding, geen officieel alarm- of medisch gecertificeerd systeem. Bel bij direct levensgevaar **112** en volg de meldkamer en de actuele aanwijzingen van de overheid. Gebruik voor volledige EHBO de officiële [Rode Kruis-app](https://www.rodekruis.nl/ehbo/gratis-ehbo-app/), vooraf klaargezet en offline getest. Bewaar ook papieren noodinformatie.
 
-Bewaar persoonlijke documenten alleen in een aparte, beproefde versleutelde kluis en upload ze nooit naar deze repository. De map `Kluis` wordt niet automatisch aangemaakt of gevuld; er is geen ingebouwde versleuteling. Maak minimaal twee offline kopieën en controleer bestanden/voorraden elk halfjaar.
+Bewaar persoonlijke documenten alleen in een aparte, beproefde versleutelde kluis en upload ze nooit naar deze repository. `KLUIS.html` gebruikt de versleuteling die in je browser zit en verstuurt niets, maar is niet door een onafhankelijke expert gecontroleerd. Zonder wachtzin is de inhoud niet te herstellen. Maak minimaal twee offline kopieën en controleer bestanden/voorraden elk halfjaar.
 
 ## Bronnen en licenties
 
 - [Denk vooruit](https://www.denkvooruit.nl/informatieboekje), [noodpakket](https://www.denkvooruit.nl/bereid-je-voor/stel-je-noodpakket-samen) en [rampenzenders](https://www.denkvooruit.nl/bereid-je-voor/zo-krijg-je-een-waarschuwing/radio).
 - [Rode Kruis Nederland](https://www.rodekruis.nl/ehbo/): korte, geparafraseerde geheugensteun, geen officiële integratie.
-- [PDOK/Kadaster TOPraster](https://www.pdok.nl/ogc-webservices/-/article/dataset-basisregistratie-topografie-brt-topraster), kaart `Kaarten/Nederland.png`: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); geen routeplanner.
+- [PDOK/Kadaster TOPraster](https://www.pdok.nl/ogc-webservices/-/article/dataset-basisregistratie-topografie-brt-topraster), kaart `Kaarten/Nederland.png`: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)); kaarttegels in `Kaarten/nl` en de detailzips: zelfde bron en licentie. Geen routeplanner.
+- `zoekdata/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-bijdragers, december 2026, onder de Open Database License (ODbL). De lijst is niet volledig.
 - [Kiwix](https://get.kiwix.org/en/solutions/applications/kiwix-reader/) / [officiële portable documentatie](https://github.com/kiwix/kiwix-desktop/wiki/Kiwix-desktop-on-an-USB-Drive-(Portable-version)).
 - [Kiwix-catalogus](https://browse.library.kiwix.org/) voor ZIM-archieven; Wikipedia en overige inhoud behouden hun eigen bronlicenties en attributie.
 
-Alleen de eigen code en documentatie vallen onder de MIT-licentie. De kaart van Nederland valt onder CC BY 4.0. Andere externe gegevens en programma’s worden niet meegepubliceerd; de bronhouders en hun voorwaarden blijven van toepassing.
+Alleen de eigen code en documentatie vallen onder de MIT-licentie. De kaart van Nederland valt onder CC BY 4.0 en `zoekdata/` onder ODbL. Andere externe gegevens en programma’s worden niet meegepubliceerd; de bronhouders en hun voorwaarden blijven van toepassing.
 
 `node tests/test.mjs` voert de lokale dashboardtests uit (Node.js 18+, geen packages nodig). De tests controleren de rekenhulp, filter, checklist en exportlogica met een nagebootst DOM. Nog niet gedaan: een praktijktest op echte Windows-, Android- en iPhone-toestellen, een controle van de EHBO-kaarten door een deskundige en een controle van de vertalingen door moedertaalsprekers.
 
-Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scripts/build_paginas.py` en `python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr`.
+Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scripts/build_paginas.py`, `python3 scripts/build_hulp.py`, `python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr` en altijd als laatste `python3 scripts/build_versie.py`. Verhoog bij een nieuwe uitgave het versienummer in `START.html`, `offline-worker.js` en de tests; daardoor zien gebruikers de update.
 
 ## Versie
+
+1.4.0 — 23 december 2026. Zeven nieuwe noodkaarten, zeven nieuwe EHBO-kaarten, tekeningen, rampenzenders, kaart met GPS, zoeker, bibliotheek, zinnenboek, documentenkluis en bijwerken met één knop.
 
 1.3.0 — 22 december 2026. De hele pagina en de PDF in 8 talen, met taalkeuze.
 
