@@ -14,13 +14,13 @@ Un guide d'urgence en plusieurs langues que vous gardez vous-même. Il fonctionn
 - 15 fiches d'urgence : panne d'électricité, monoxyde de carbone, incendie, tempête, sirène, évacuation, 112 injoignable, etc.
 - 15 fiches de premiers secours, dont 10 avec dessins : réanimation, étouffement, AVC, intoxication, etc.
 - Recherche, calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence à remplir. Pour les Pays-Bas, aussi les radios d'urgence avec leur fréquence FM.
-- Le guide complet avec PDF en 8 langues, et des informations d'urgence courtes dans 24 autres (`TALEN.html`).
-- `KAART.html` : carte des Pays-Bas avec votre position GPS. Des [zips séparés](https://github.com/Mixxly/noodkompas/tree/kaarten) ajoutent le détail des rues.
-- `ZOEK.html` : hôpital, pharmacie ou DAE le plus proche aux Pays-Bas, en Belgique, en Allemagne, au Luxembourg, en France, en Espagne, en Pologne, au Danemark et en Suède.
-- `ZINNEN.html` : guide de conversation avec 20 phrases en 8 langues et 2 phrases d'urgence dans 24 autres.
-- `BIBLIOTHEEK.html` : 88 ouvrages à télécharger à l'avance et à lire hors ligne avec Kiwix.
-- `KLUIS.html` : coffre-fort chiffré pour documents (AES-256-GCM, PBKDF2 avec 600 000 itérations).
-- `BIJWERKEN.html` : met à jour votre clé USB, avec barre de progression (Chrome ou Edge sur ordinateur). Via le site web, cela peut aussi se faire tout seul dès que vous branchez la clé.
+- Le guide complet avec PDF en 8 langues, et des informations d'urgence courtes dans 24 autres (`LANGUAGES.html`).
+- `CARTE.fr.html` : carte des Pays-Bas avec votre position GPS. Des [zips séparés](https://github.com/Mixxly/noodkompas/tree/kaarten) ajoutent le détail des rues.
+- `RECHERCHE.fr.html` : hôpital, pharmacie ou DAE le plus proche aux Pays-Bas, en Belgique, en Allemagne, au Luxembourg, en France, en Espagne, en Pologne, au Danemark et en Suède.
+- `PHRASES.fr.html` : guide de conversation avec 20 phrases en 8 langues et 2 phrases d'urgence dans 24 autres.
+- `BIBLIOTHEQUE.fr.html` : 88 ouvrages à télécharger à l'avance et à lire hors ligne avec Kiwix.
+- `COFFRE.fr.html` : coffre-fort chiffré pour documents (AES-256-GCM, PBKDF2 avec 600 000 itérations).
+- `MISE-A-JOUR.fr.html` : met à jour votre clé USB, avec barre de progression (Chrome ou Edge sur ordinateur). Via le site web, cela peut aussi se faire tout seul dès que vous branchez la clé.
 - Avec internet, la page d'accueil vérifie sur GitHub s'il existe une nouvelle version. Aucune donnée personnelle n'est envoyée.
 
 ## Pour commencer
@@ -53,7 +53,7 @@ Testez tout avant de vous y fier. Pour des raisons de sécurité, une clé USB n
 
 Ceci est une aide à la préparation, pas un système d'alerte officiel ni un avis médical certifié. En cas de danger immédiat, appelez le **112** ou le numéro d'urgence de votre pays et suivez les consignes. Suivez une formation aux premiers secours et gardez aussi des informations sur papier.
 
-Ne mettez jamais de documents personnels dans ce dépôt. `KLUIS.html` n'envoie rien, mais n'a pas été vérifié par un expert indépendant. Sans la phrase secrète, le contenu est définitivement perdu. Faites au moins deux copies et vérifiez tout tous les six mois.
+Ne mettez jamais de documents personnels dans ce dépôt. `COFFRE.fr.html` n'envoie rien, mais n'a pas été vérifié par un expert indépendant. Sans la phrase secrète, le contenu est définitivement perdu. Faites au moins deux copies et vérifiez tout tous les six mois.
 
 ## Traductions
 

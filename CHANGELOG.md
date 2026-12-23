@@ -4,6 +4,8 @@
 
 ## English
 
+1.8.0 — 23 December 2026. Every tool has its own HTML file per language, with a name in that language: `SEARCH.html`, `ZOEK.nl.html`, `ARAMA.tr.html`. `START.html` on a USB stick opens in the language of the user. Old web links are forwarded. Fixed: updating a USB stick failed since 1.6.0.
+
 1.7.1 — 23 December 2026. The product name is translated in every language (`vertaling/naam.json`).
 
 1.7.0 — 23 December 2026. Country-specific emergency and first-aid cards. Each card shows whether it was checked against a source from that country.
@@ -23,6 +25,8 @@
 1.2.0 — 22 December 2026. New emergency cards (carbon monoxide, 112 unreachable), more first aid, a fill-in emergency plan, 32 languages and the map of the Netherlands included. All cmd and PowerShell files replaced by ordinary download links.
 
 ## Nederlands
+
+1.8.0 — 23 december 2026. Elk hulpmiddel heeft per taal een eigen HTML-bestand met een naam in die taal: `ZOEK.nl.html`, `SEARCH.html`, `ARAMA.tr.html`. `START.html` opent vanaf een USB-stick in de taal van de gebruiker. Oude weblinks worden doorgestuurd. Opgelost: het bijwerken van een USB-stick mislukte sinds 1.6.0.
 
 1.7.1 — 23 december 2026. De naam Noodkompas is in elke taal vertaald (`vertaling/naam.json`).
 

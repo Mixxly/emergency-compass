@@ -20,10 +20,10 @@ body:
         - label: "START.html opens from a USB stick or local storage"
         - label: "The website opens in airplane mode after one visit"
         - label: "The PDF opens in airplane mode"
-        - label: "KAART.html shows my GPS position"
-        - label: "ZOEK.html finds a hospital"
-        - label: "KLUIS.html creates and reopens a vault"
-        - label: "BIJWERKEN.html updates the USB stick (Chrome or Edge on a computer)"
+        - label: "MAP.html shows my GPS position"
+        - label: "SEARCH.html finds a hospital"
+        - label: "VAULT.html creates and reopens a vault"
+        - label: "UPDATE.html updates the USB stick (Chrome or Edge on a computer)"
   - type: textarea
     id: f2
     attributes:

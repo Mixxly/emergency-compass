@@ -14,13 +14,13 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 - 15 Notfallkarten, von Stromausfall, Kohlenmonoxid und Brand bis Sturm, Sirene, Evakuierung und nicht erreichbarem Notruf 112.
 - 15 Erste-Hilfe-Karten, 10 davon mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Schlaganfall und Vergiftung.
 - Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
-- Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`TALEN.html`).
-- `KAART.html`: Karte der Niederlande mit Ihrer GPS-Position. Straßendetails gibt es als [einzelne ZIPs](https://github.com/Mixxly/noodkompas/tree/kaarten).
-- `ZOEK.html`: nächstes Krankenhaus, nächste Apotheke oder AED in den Niederlanden, Belgien, Deutschland, Luxemburg, Frankreich, Spanien, Polen, Dänemark und Schweden.
-- `ZINNEN.html`: Sprachführer mit 20 Sätzen in 8 Sprachen und 2 Notfallsätzen in 24 weiteren.
-- `BIBLIOTHEEK.html`: 88 Nachschlagewerke, die Sie vorab herunterladen und mit Kiwix offline lesen.
-- `KLUIS.html`: verschlüsselter Tresor für Dokumente (AES-256-GCM, PBKDF2 mit 600.000 Runden).
-- `BIJWERKEN.html`: aktualisiert Ihren USB-Stick, mit Fortschrittsbalken (Chrome oder Edge am Computer). Über die Website geht das auch von selbst, sobald Sie den Stick einstecken.
+- Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`LANGUAGES.html`).
+- `KARTE.de.html`: Karte der Niederlande mit Ihrer GPS-Position. Straßendetails gibt es als [einzelne ZIPs](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `SUCHE.de.html`: nächstes Krankenhaus, nächste Apotheke oder AED in den Niederlanden, Belgien, Deutschland, Luxemburg, Frankreich, Spanien, Polen, Dänemark und Schweden.
+- `SAETZE.de.html`: Sprachführer mit 20 Sätzen in 8 Sprachen und 2 Notfallsätzen in 24 weiteren.
+- `BIBLIOTHEK.de.html`: 88 Nachschlagewerke, die Sie vorab herunterladen und mit Kiwix offline lesen.
+- `TRESOR.de.html`: verschlüsselter Tresor für Dokumente (AES-256-GCM, PBKDF2 mit 600.000 Runden).
+- `AKTUALISIEREN.de.html`: aktualisiert Ihren USB-Stick, mit Fortschrittsbalken (Chrome oder Edge am Computer). Über die Website geht das auch von selbst, sobald Sie den Stick einstecken.
 - Mit Internet prüft die Startseite auf GitHub, ob es eine neue Version gibt. Es werden keine persönlichen Daten gesendet.
 
 ## Schnellstart
@@ -53,7 +53,7 @@ Testen Sie alles, bevor Sie sich darauf verlassen. Ein USB-Stick startet aus Sic
 
 Dies ist eine Hilfe zur Vorbereitung, kein offizielles Warnsystem und kein zertifizierter medizinischer Rat. Rufen Sie bei unmittelbarer Gefahr **112** oder die Notrufnummer Ihres Landes an und folgen Sie der Leitstelle. Besuchen Sie einen Erste-Hilfe-Kurs und bewahren Sie Informationen auch auf Papier auf.
 
-Legen Sie nie persönliche Dokumente in dieses Repository. `KLUIS.html` sendet nichts, wurde aber nicht von einer unabhängigen Fachperson geprüft. Ohne Passphrase ist der Inhalt endgültig verloren. Machen Sie mindestens zwei Kopien und prüfen Sie alles jedes halbe Jahr.
+Legen Sie nie persönliche Dokumente in dieses Repository. `TRESOR.de.html` sendet nichts, wurde aber nicht von einer unabhängigen Fachperson geprüft. Ohne Passphrase ist der Inhalt endgültig verloren. Machen Sie mindestens zwei Kopien und prüfen Sie alles jedes halbe Jahr.
 
 ## Übersetzungen
 

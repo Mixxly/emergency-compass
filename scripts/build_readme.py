@@ -3,6 +3,7 @@ import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
 D = json.loads((ROOT/'vertaling/readme.json').read_text(encoding='utf-8'))
+BESTAND = json.loads((ROOT/'vertaling/bestanden.json').read_text(encoding='utf-8'))
 NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))
 TALEN = {'en':'English','nl':'Nederlands','de':'Deutsch','fr':'Français','es':'Español','pl':'Polski','uk':'Українська','tr':'Türkçe'}
 GH, SITE = 'https://github.com/Mixxly/noodkompas/', 'https://mixxly.github.io/noodkompas/'
@@ -79,13 +80,14 @@ python3 scripts/build_versie.py
     for a, b in {'<ZIP>': GH+'archive/refs/heads/main.zip', '<PDF>': f'{GH}raw/refs/heads/main/Noodkompas{x}.pdf', '<PDFNAAM>': f'Noodkompas{x}.pdf', '<START>': f'START{x}.html', '<NAAM>': NAAM[c], '<SITE>': f'{SITE}START{x}.html', '<R>': R, '<FORM>': GH+'issues/new?template=3-translation.yml',
                  '<BOEK>': DV+'11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf', '<CHECK>': DV+'05/20/een-noodpakket-samenstellen/een-noodpakket-samenstellen.pdf',
                  '<KIWIX>': 'https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64_2.5.1.zip', '<WIKI>': 'https://download.kiwix.org/zim/wikipedia/wikipedia_nl_top_nopic_2026-10.zim'}.items(): s = s.replace(a, b)
+    for t, x in BESTAND[c].items(): s = s.replace(f'`{t}.html`', f'`{x}`')
     return s
 if __name__ == '__main__':
     tab = '| 🌍 | | |\n|---|---|---|\n'
     for c, n in TALEN.items():
         x = '' if c == 'nl' else '.'+c
         tab += f"| **{n}** · {NAAM[c]} | {D[c]['kort']} | [{D[c]['knop']}]({SITE}START{x}.html) · [{D[c]['meer']}]({'#english' if c == 'en' else f'readme/README.{c}.md'}) |\n"
-    (ROOT/'README.md').write_text(f"# Noodkompas 🧭 Emergency Compass\n\n{tab}\n+ 24: [TALEN / LANGUAGES]({SITE}TALEN.html)\n\n## English\n\n{tekst('en', True)}", encoding='utf-8')
+    (ROOT/'README.md').write_text(f"# Noodkompas 🧭 Emergency Compass\n\n{tab}\n+ 24: [TALEN / LANGUAGES]({SITE}LANGUAGES.html)\n\n## English\n\n{tekst('en', True)}", encoding='utf-8')
     for c in TALEN:
         if c == 'en': continue
         balk = ' · '.join(f'**{n}**' if k == c else f"[{n}]({'../README.md' if k == 'en' else f'README.{k}.md'})" for k, n in TALEN.items())

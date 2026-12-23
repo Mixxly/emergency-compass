@@ -10,6 +10,7 @@ ZINNEN = ['Ik heb hulp nodig.', 'Bel een ambulance.', 'Waar is het ziekenhuis?',
 # Namen van (Nederlandse) bronnen en vaste namen blijven zoals ze zijn.
 VAST = re.compile(r'^(NOODKOMPAS /|Noodkompas$|© CC-BY|\[1\](Denk vooruit|Rode Kruis|Kiwix Reader|Organic Maps /))')
 
+BESTAND = json.loads((ROOT/'vertaling/bestanden.json').read_text(encoding='utf-8'))
 NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))
 BR = json.loads((ROOT/'vertaling/bronnen.json').read_text(encoding='utf-8'))
 EIND = {'[1]Denk vooruit – samenstellen noodpakket[2]': ('Denk vooruit', 'Noodpakket'), '[1]Denk vooruit – origineel informatieboekje[2]': ('Denk vooruit', '📗 Officiële noodgids'), '[1]Rode Kruis – officiële EHBO-bronnen[2]': ('Rode Kruis', 'EHBO')}
@@ -19,9 +20,10 @@ def uitgever(t, c):
     return {'Rode Kruis': BR[c][0], 'verslikking bij kinderen': BR[c][0]+' (2)', 'Rijksoverheid': BR[c][1], 'Denk vooruit': 'Denk vooruit ('+BR[c][1]+')', 'Nederlandse Reanimatie Raad': 'NRR', 'Noordwest Ziekenhuisgroep': 'NWZ'}.get(n, n)
 def bestand(c): return 'START.html' if c == 'nl' else f'START.{c}.html'
 def balk(cur):
-    x = ''.join(f'<b lang="{c}">{n}</b>' if c == cur else f'<a href="{bestand(c)}" lang="{c}" hreflang="{c}">{n}</a>' for c, n in TALEN.items())
-    return f'<!--talen--><nav class="talen" aria-label="Language">🌍 {x}<a href="TALEN.html">+ 24</a></nav><!--/talen-->'
+    x = ''.join(f'<b lang="{c}">{n}</b>' if c == cur else f'<a href="{bestand(c)}{"#nl" if c == "nl" else ""}" lang="{c}" hreflang="{c}">{n}</a>' for c, n in TALEN.items())
+    return f'<!--talen--><nav class="talen" aria-label="Language">🌍 {x}<a href="LANGUAGES.html">+ 24</a></nav><!--/talen-->'
 LANDEN = json.loads((ROOT/'vertaling/landen.json').read_text(encoding='utf-8'))
+KORT = re.search(r'kort=(\[[^\]]*\])', (ROOT/'index.html').read_text(encoding='utf-8'))[1]
 LANDJS = (ROOT/'scripts/land.js').read_text(encoding='utf-8')
 def landpaneel(s, c):
     # Landkeuze staat los van de taal: de nummers en regels horen bij het land.
@@ -31,7 +33,9 @@ def landpaneel(s, c):
     t = LANDEN['t'][c]
     opt = ''.join(f'<option value="{k}">{v}</option>' for k, v in LANDEN['namen'][c].items())+f'<option value="XX">{t["ander"]}</option>'
     s = re.sub(r'<!--land-->.*?<!--/land-->', lambda m: f'<!--land--><section id="land" class="panel"><label for="landkeus"><b>📍 {t["kies"]}</b></label><select id="landkeus">{opt}</select><div id="landinfo"></div></section><br><!--/land-->', s, flags=re.S)
-    js = LANDJS.replace('/*DATA*/', json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+    # START.html vanaf een USB-stick: open meteen de taal van de gebruiker. Op de website doet index.html dit.
+    taalkeuze = '' if c != 'nl' else "if(location.protocol==='file:'&&!location.hash){let k=null;try{k=localStorage.getItem('noodkompas-taal')}catch{}const vol="+json.dumps(list(TALEN))+",kort="+KORT+",t=[k,...(navigator.languages||[navigator.language||'en'])].filter(Boolean).map(x=>x.slice(0,2).toLowerCase()).map(x=>x==='nb'||x==='nn'?'no':x).find(x=>vol.includes(x)||kort.includes(x))||'en';if(t!=='nl')location.replace(vol.includes(t)?'START.'+t+'.html':'LANGUAGES.html#'+t)}\n"
+    js = taalkeuze+LANDJS.replace('/*DATA*/', json.dumps(data, ensure_ascii=False, separators=(',', ':')))
     return re.sub(r'<!--landjs-->.*?<!--/landjs-->', lambda m: f'<!--landjs--><script>{js}</script><!--/landjs-->', s, flags=re.S)
 def noot(c):
     t = (ROOT/'talen.txt').read_text(encoding='utf-8').split(f'## {c}|')[1].split('\n## ')[0].strip().splitlines()
@@ -86,7 +90,9 @@ def bouw(nl, c):
     s = (kop+js).replace('@@BALK@@', balk(c)).replace('<html lang="nl"', f'<html lang="{c}"')
     for x in ("href=\"Noodkompas.pdf\"", "'Noodkompas.pdf'", "'START.html','"):
         assert x in s, x
-    s = s.replace('.html#nl"', f'.html#{c}"')
+    for t, x in BESTAND['nl'].items():
+        assert f'href="{x}"' in s, x
+        s = s.replace(f'href="{x}"', f'href="{BESTAND[c][t]}"')
     m = json.loads((ROOT/'manifest.webmanifest').read_text(encoding='utf-8')); m.update(name=NAAM[c], short_name=NAAM[c], lang=c, id=f'./{bestand(c)}', start_url=f'./{bestand(c)}')
     (ROOT/f'manifest.{c}.webmanifest').write_text(json.dumps(m, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
     assert 'href="manifest.webmanifest"' in s; s = s.replace('href="manifest.webmanifest"', f'href="manifest.{c}.webmanifest"')

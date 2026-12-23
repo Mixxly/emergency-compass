@@ -14,13 +14,13 @@ Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez
 - 15 kart kryzysowych: awaria prądu, tlenek węgla, pożar, burza, syrena, ewakuacja, brak połączenia z 112 i inne.
 - 15 kart pierwszej pomocy, w tym 10 z rysunkami: resuscytacja, zadławienie, udar, zatrucie i inne.
 - Wyszukiwarka, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny do wypełnienia. Dla Holandii także stacje radiowe nadające w razie katastrofy, z częstotliwością FM.
-- Cały poradnik z PDF w 8 językach oraz krótkie informacje alarmowe w 24 innych (`TALEN.html`).
-- `KAART.html`: mapa Holandii z twoją pozycją GPS. Szczegóły ulic są w [osobnych plikach zip](https://github.com/Mixxly/noodkompas/tree/kaarten).
-- `ZOEK.html`: najbliższy szpital, apteka lub AED w Holandii, Belgii, Niemczech, Luksemburgu, Francji, Hiszpanii, Polsce, Danii i Szwecji.
-- `ZINNEN.html`: rozmówki z 20 zdaniami w 8 językach i 2 zdaniami alarmowymi w 24 innych.
-- `BIBLIOTHEEK.html`: 88 publikacji do pobrania wcześniej i czytania offline w Kiwix.
-- `KLUIS.html`: szyfrowany sejf na dokumenty (AES-256-GCM, PBKDF2 z 600 000 iteracji).
-- `BIJWERKEN.html`: aktualizuje pendrive, z paskiem postępu (Chrome lub Edge na komputerze). Przez stronę internetową może się to dziać samo po podłączeniu pendrive'a.
+- Cały poradnik z PDF w 8 językach oraz krótkie informacje alarmowe w 24 innych (`LANGUAGES.html`).
+- `MAPA.pl.html`: mapa Holandii z twoją pozycją GPS. Szczegóły ulic są w [osobnych plikach zip](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `SZUKAJ.pl.html`: najbliższy szpital, apteka lub AED w Holandii, Belgii, Niemczech, Luksemburgu, Francji, Hiszpanii, Polsce, Danii i Szwecji.
+- `ROZMOWKI.pl.html`: rozmówki z 20 zdaniami w 8 językach i 2 zdaniami alarmowymi w 24 innych.
+- `BIBLIOTEKA.pl.html`: 88 publikacji do pobrania wcześniej i czytania offline w Kiwix.
+- `SEJF.pl.html`: szyfrowany sejf na dokumenty (AES-256-GCM, PBKDF2 z 600 000 iteracji).
+- `AKTUALIZACJA.pl.html`: aktualizuje pendrive, z paskiem postępu (Chrome lub Edge na komputerze). Przez stronę internetową może się to dziać samo po podłączeniu pendrive'a.
 - Z internetem strona startowa sprawdza na GitHubie, czy jest nowa wersja. Żadne dane osobowe nie są wysyłane.
 
 ## Szybki start
@@ -53,7 +53,7 @@ Sprawdź wszystko, zanim na tym polegniesz. Ze względów bezpieczeństwa pendri
 
 To pomoc w przygotowaniach, a nie oficjalny system ostrzegania ani certyfikowana porada medyczna. W bezpośrednim zagrożeniu dzwoń pod **112** lub numer alarmowy swojego kraju i słuchaj dyspozytora. Zapisz się na kurs pierwszej pomocy i trzymaj informacje także na papierze.
 
-Nigdy nie umieszczaj dokumentów osobistych w tym repozytorium. `KLUIS.html` niczego nie wysyła, ale nie sprawdził go niezależny ekspert. Bez hasła zawartość przepada na zawsze. Zrób co najmniej dwie kopie i sprawdzaj wszystko co pół roku.
+Nigdy nie umieszczaj dokumentów osobistych w tym repozytorium. `SEJF.pl.html` niczego nie wysyła, ale nie sprawdził go niezależny ekspert. Bez hasła zawartość przepada na zawsze. Zrób co najmniej dwie kopie i sprawdzaj wszystko co pół roku.
 
 ## Tłumaczenia
 

@@ -1,4 +1,4 @@
-# Bron voor TALEN.html en Noodkompas-talen.pdf. Na een wijziging: python3 scripts/build_talen.py
+# Bron voor LANGUAGES.html en Noodkompas-talen.pdf. Na een wijziging: python3 scripts/build_talen.py
 # Per taal: "## code|naam" en daarna 15 regels in vaste volgorde. "Kop | tekst" hoort bij elkaar.
 ## en|English
 Emergency guide

@@ -1,4 +1,4 @@
-NOODKOMPAS 1.7.1 - DIRECT OFFLINE GEBRUIKEN
+NOODKOMPAS 1.8.0 - DIRECT OFFLINE GEBRUIKEN
 
 1. Pak de hele ZIP uit naar een map op een USB-stick.
 2. Dubbelklik op START.html.

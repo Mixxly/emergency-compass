@@ -1,4 +1,4 @@
-"""Maak TALEN.html en Noodkompas-talen.pdf uit talen.txt. Nodig: reportlab en DejaVu Sans."""
+"""Maak LANGUAGES.html en Noodkompas-talen.pdf uit talen.txt. Nodig: reportlab en DejaVu Sans."""
 from html import escape
 from pathlib import Path
 import re
@@ -34,10 +34,10 @@ def html(talen):
             blok += f'<div class="zin">{escape(eigen)}<br><b lang="nl">{nl}</b></div>'
         vol = f'<p><a class="button primary" href="START.{code}.html">{VOLLEDIG[code]}</a></p>' if code in VOLLEDIG else ''
         d.append(f'<details id="{code}" lang="{code}"><summary>{escape(naam)}</summary>{vol}<p><b>🧭 {escape(NAAM[code])}</b></p><h2>{escape(x[0])}</h2>{blok}<p class="small">{escape(x[14])}</p></details>')
-    (ROOT/'TALEN.html').write_text(f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Noodkompas · Emergency Compass</title>
+    (ROOT/'LANGUAGES.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Noodkompas · Emergency Compass</title>
 {css}</head><body>
 <header><div class="tag">NOODKOMPAS • EMERGENCY COMPASS • 112</div><h1>Languages</h1><p>Emergency information for the Netherlands. Choose your language.</p></header>
-<main><nav><a href="START.html">Nederlands</a><a href="Noodkompas-talen.pdf" download>PDF</a></nav>
+<main><nav><a href="START.html#nl">Nederlands</a><a href="Noodkompas-talen.pdf" download>PDF</a></nav>
 {chr(10).join(d)}
 <p class="small" lang="nl">Automatic translations, not yet checked by native speakers · Automatische vertalingen, nog niet gecontroleerd. Official translations of the Dutch government booklet: <a href="https://www.denkvooruit.nl/vertalingen">denkvooruit.nl/vertalingen</a> (internet).</p></main><script>(()=>{{const o=()=>{{const d=document.getElementById(location.hash.slice(1));if(d&&d.tagName==='DETAILS'){{d.open=true;d.scrollIntoView()}}}};addEventListener('hashchange',o);o()}})()</script></body></html>
 ''', encoding='utf-8')
@@ -57,7 +57,7 @@ def pdf(talen):
     b = S('b', fontName='DV', fontSize=10, leading=13, spaceAfter=5)
     a = S('a', parent=b, fontName='DVB', textColor=rood, backColor=colors.HexColor('#ffeded'), borderPadding=6, spaceBefore=4, spaceAfter=11)
     k = S('k', parent=b, fontSize=8.5, leading=11, textColor=groen)
-    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.7.1', b)]
+    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.8.0', b)]
     st += [Paragraph(f'<a href="#{c}" color="#126b66">{escape(n)}</a>', S('i', parent=b, leading=14, spaceAfter=0)) for c, n, _ in talen]
     for c, n, x in talen:
         st += [PageBreak(), Paragraph(f'<a name="{c}"/>{escape(n)}', k), Paragraph(escape(x[0]), t), Paragraph(escape(x[1]), a), Paragraph(escape(x[2]), b), Paragraph(escape(x[3]), b)]

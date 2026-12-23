@@ -1,5 +1,5 @@
 'use strict';
-// Kern van het bijwerken. Eerst alles downloaden en controleren, dan pas schrijven. Er wordt nooit iets verwijderd.
+// Kern van het bijwerken. Eerst alles downloaden en controleren, dan pas schrijven. Alleen de oude paginanamen van Noodkompas zelf (tot 1.7.1) worden opgeruimd.
 const Stick=(()=>{
 const BASIS='https://raw.githubusercontent.com/Mixxly/noodkompas/main/',GOED=/^(?!.*\.\.)(?!\/)[\w. -]+(\/[\w. -]+)*\.(html|js|mjs|json|pdf|png|webp|svg|webmanifest|md|txt|py)$/;
 const num=v=>/^\d+\.\d+\.\d+$/.test(v)?v.split('.').reduce((a,x)=>a*1000+ +x,0):0;
@@ -13,6 +13,8 @@ async function versieOp(map){const s=await lokaal(map,'START.html');if(!s)return
 const db=()=>new Promise((ok,nee)=>{const r=indexedDB.open('noodkompas-stick',1);r.onupgradeneeded=()=>r.result.createObjectStore('map');r.onsuccess=()=>ok(r.result);r.onerror=()=>nee(r.error)});
 const onthoud=async h=>{const d=await db();await new Promise((ok,nee)=>{const t=d.transaction('map','readwrite');t.objectStore('map').put(h,'stick');t.oncomplete=ok;t.onerror=t.onabort=()=>nee(t.error)});d.close()};
 const bekend=async()=>{try{const d=await db();return await new Promise(ok=>{const r=d.transaction('map').objectStore('map').get('stick');r.onsuccess=()=>{d.close();ok(r.result||null)};r.onerror=()=>{d.close();ok(null)}})}catch{return null}};
+const OUD=["KAART.html", "ZOEK.html", "KLUIS.html", "ZINNEN.html", "BIBLIOTHEEK.html", "BIJWERKEN.html", "TALEN.html"];
+async function ruimOp(map,lijst){if(lijst.some(([p])=>OUD.includes(p)))return;for(const p of OUD)try{const f=await lokaal(map,p);if(f&&/noodkompas/i.test(await f.text()))await map.removeEntry(p)}catch{}}
 async function lees(){const ruw=await haal('versie.json'),v=JSON.parse(new TextDecoder().decode(ruw)),lijst=Object.entries(v.bestanden);if(!num(v.versie)||!lijst.length||lijst.some(([p])=>!GOED.test(p)))throw Error('lijst');return{ruw,lijst,versie:v.versie}}
 let bezig=false;
 // Geeft 'map' (verkeerde map), 'gelijk' of de nieuwe versie terug
@@ -22,7 +24,7 @@ async function werkBij(map,stap=()=>{}){if(bezig)throw Error('bezig');bezig=true
  const klaar=[];let n=0,stop=false;const rij=[...nieuw];await Promise.all(Array.from({length:6},async()=>{for(let x;!stop&&(x=rij.shift());){try{const b=await haal(x[0]);if(await hex(b)!==x[1])throw Error('controle '+x[0]);klaar.push([x[0],b])}catch(e){stop=true;throw e}if(!stop)stap(20+Math.round(60*++n/nieuw.length))}}));
  // START-bestanden als laatste: wordt schrijven onderbroken, dan ziet de volgende controle nog de oude versie en gaat het verder.
  klaar.sort((a,b)=>/^START/.test(a[0])-/^START/.test(b[0]));n=0;for(const[p,b]of klaar){await schrijf(map,p,b);stap(80+Math.round(20*++n/klaar.length))}
- await schrijf(map,'versie.json',v.ruw);return v.versie}finally{bezig=false}}
+ await schrijf(map,'versie.json',v.ruw);await ruimOp(map,v.lijst);return v.versie}finally{bezig=false}}
 // Houdt de stick in de gaten zolang de pagina open is. Vraagt nooit zelf om toestemming.
 function waak(meld,tussen=15000){let was=false,laatst=0,klok;const kijk=async()=>{try{const map=await bekend();if(!map||!navigator.onLine||bezig||await map.queryPermission({mode:'readwrite'})!=='granted')return;const op=await versieOp(map);if(op===null){was=false;return}
  if(was&&Date.now()-laatst<3600000)return;const v=await lees();if(num(v.versie)>num(op)){meld('bezig');const r=await werkBij(map,p=>meld('stap',p));meld('klaar',r)}was=true;laatst=Date.now()}catch{was=false;meld('fout')}};

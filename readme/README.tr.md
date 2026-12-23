@@ -14,13 +14,13 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 - 15 acil durum kartı: elektrik kesintisi, karbonmonoksit, yangın, fırtına, siren, tahliye, 112'ye ulaşılamaması ve diğerleri.
 - 15 ilk yardım kartı, 10'u çizimli: canlandırma, solunum yolu tıkanması, inme, zehirlenme ve diğerleri.
 - Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
-- PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`TALEN.html`).
-- `KAART.html`: GPS konumunuzla Hollanda haritası. Sokak ayrıntıları için [ayrı zip dosyaları](https://github.com/Mixxly/noodkompas/tree/kaarten) vardır.
-- `ZOEK.html`: Hollanda, Belçika, Almanya, Lüksemburg, Fransa, İspanya, Polonya, Danimarka ve İsveç'te en yakın hastane, eczane veya OED.
-- `ZINNEN.html`: 8 dilde 20 cümle ve 24 dilde 2 acil durum cümlesi içeren konuşma kılavuzu.
-- `BIBLIOTHEEK.html`: önceden indirip Kiwix ile çevrimdışı okuyabileceğiniz 88 başvuru kaynağı.
-- `KLUIS.html`: şifreli belge kasası (AES-256-GCM, 600.000 turlu PBKDF2).
-- `BIJWERKEN.html`: USB belleğinizi ilerleme çubuğuyla günceller (bilgisayarda Chrome veya Edge). Web sitesi üzerinden, belleği taktığınızda kendiliğinden de olabilir.
+- PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`LANGUAGES.html`).
+- `HARITA.tr.html`: GPS konumunuzla Hollanda haritası. Sokak ayrıntıları için [ayrı zip dosyaları](https://github.com/Mixxly/noodkompas/tree/kaarten) vardır.
+- `ARAMA.tr.html`: Hollanda, Belçika, Almanya, Lüksemburg, Fransa, İspanya, Polonya, Danimarka ve İsveç'te en yakın hastane, eczane veya OED.
+- `CUMLELER.tr.html`: 8 dilde 20 cümle ve 24 dilde 2 acil durum cümlesi içeren konuşma kılavuzu.
+- `KUTUPHANE.tr.html`: önceden indirip Kiwix ile çevrimdışı okuyabileceğiniz 88 başvuru kaynağı.
+- `KASA.tr.html`: şifreli belge kasası (AES-256-GCM, 600.000 turlu PBKDF2).
+- `GUNCELLE.tr.html`: USB belleğinizi ilerleme çubuğuyla günceller (bilgisayarda Chrome veya Edge). Web sitesi üzerinden, belleği taktığınızda kendiliğinden de olabilir.
 - İnternet varken başlangıç sayfası GitHub'da yeni sürüm olup olmadığına bakar. Kişisel veri gönderilmez.
 
 ## Başlarken
@@ -53,7 +53,7 @@ Güvenmeden önce her şeyi deneyin. Güvenlik nedeniyle USB bellek kendiliğind
 
 Bu bir hazırlık yardımcısıdır; resmî bir uyarı sistemi veya onaylı tıbbi tavsiye değildir. Acil tehlikede **112**'yi veya ülkenizin acil numarasını arayın ve görevlinin talimatlarına uyun. İlk yardım kursuna gidin ve bilgileri kâğıt üzerinde de saklayın.
 
-Kişisel belgeleri asla bu depoya koymayın. `KLUIS.html` hiçbir şey göndermez, ancak bağımsız bir uzman tarafından kontrol edilmemiştir. Parola cümlesi olmadan içerik kalıcı olarak kaybolur. En az iki kopya yapın ve her şeyi altı ayda bir kontrol edin.
+Kişisel belgeleri asla bu depoya koymayın. `KASA.tr.html` hiçbir şey göndermez, ancak bağımsız bir uzman tarafından kontrol edilmemiştir. Parola cümlesi olmadan içerik kalıcı olarak kaybolur. En az iki kopya yapın ve her şeyi altı ayda bir kontrol edin.
 
 ## Çeviriler
 

@@ -11,7 +11,7 @@
 | **Українська** · Аварійний компас | Посібник для надзвичайних ситуацій, що працює без інтернету: на USB, телефоні чи комп’ютері. | [Відкрити](https://mixxly.github.io/noodkompas/START.uk.html) · [Докладніше](readme/README.uk.md) |
 | **Türkçe** · Acil Durum Pusulası | İnternetsiz çalışan acil durum rehberi: USB bellekte, telefonda veya bilgisayarda. | [Aç](https://mixxly.github.io/noodkompas/START.tr.html) · [Devamını oku](readme/README.tr.md) |
 
-+ 24: [TALEN / LANGUAGES](https://mixxly.github.io/noodkompas/TALEN.html)
++ 24: [TALEN / LANGUAGES](https://mixxly.github.io/noodkompas/LANGUAGES.html)
 
 ## English
 
@@ -25,13 +25,13 @@ An emergency guide in several languages that you keep yourself. It works without
 - 15 emergency cards, from power cuts, carbon monoxide and fire to storms, sirens, evacuation and 112 being unreachable.
 - 15 first-aid cards, 10 of them with drawings, covering CPR, choking, stroke, poisoning and more.
 - Search, a 72-hour supply calculator, a checklist and an emergency plan you fill in yourself. For the Netherlands also the emergency radio stations with FM frequencies.
-- The complete guide with PDF in 8 languages, and short emergency information in 24 more (`TALEN.html`).
-- `KAART.html`: map of the Netherlands with your GPS position. [Separate zips](https://github.com/Mixxly/noodkompas/tree/kaarten) add street-level detail.
-- `ZOEK.html`: nearest hospital, pharmacy or AED in the Netherlands, Belgium, Germany, Luxembourg, France, Spain, Poland, Denmark and Sweden.
-- `ZINNEN.html`: phrasebook with 20 phrases in 8 languages and 2 emergency phrases in 24 more.
-- `BIBLIOTHEEK.html`: 88 reference works to download in advance and read offline with Kiwix.
-- `KLUIS.html`: encrypted vault for documents (AES-256-GCM, PBKDF2 with 600,000 rounds).
-- `BIJWERKEN.html`: updates your USB stick, with a progress bar (Chrome or Edge on a computer). Through the website this can also happen by itself when you plug in the stick.
+- The complete guide with PDF in 8 languages, and short emergency information in 24 more (`LANGUAGES.html`).
+- `MAP.html`: map of the Netherlands with your GPS position. [Separate zips](https://github.com/Mixxly/noodkompas/tree/kaarten) add street-level detail.
+- `SEARCH.html`: nearest hospital, pharmacy or AED in the Netherlands, Belgium, Germany, Luxembourg, France, Spain, Poland, Denmark and Sweden.
+- `PHRASES.html`: phrasebook with 20 phrases in 8 languages and 2 emergency phrases in 24 more.
+- `LIBRARY.html`: 88 reference works to download in advance and read offline with Kiwix.
+- `VAULT.html`: encrypted vault for documents (AES-256-GCM, PBKDF2 with 600,000 rounds).
+- `UPDATE.html`: updates your USB stick, with a progress bar (Chrome or Edge on a computer). Through the website this can also happen by itself when you plug in the stick.
 - When online, the start page checks GitHub for a new version. No personal data is sent.
 
 ## Getting started
@@ -64,7 +64,7 @@ Test everything before you rely on it. For safety reasons a USB stick does not s
 
 This is a preparation aid, not an official warning system or certified medical advice. In immediate danger, call **112** or the emergency number of your country and follow the operator. Take a first-aid course and keep information on paper too.
 
-Never put personal documents in this repository. `KLUIS.html` sends nothing, but has not been checked by an independent expert. Without the passphrase the contents are lost for good. Make at least two copies and check everything every six months.
+Never put personal documents in this repository. `VAULT.html` sends nothing, but has not been checked by an independent expert. Without the passphrase the contents are lost for good. Make at least two copies and check everything every six months.
 
 ## Translations
 

@@ -14,13 +14,13 @@ Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin 
 - 15 fichas de emergencia: corte de luz, monóxido de carbono, incendio, tormenta, sirena, evacuación, 112 no disponible y otras.
 - 15 fichas de primeros auxilios, 10 de ellas con dibujos: reanimación, atragantamiento, ictus, intoxicación y otras.
 - Búsqueda, calculadora de reservas para 72 horas, lista de comprobación y un plan de emergencia para rellenar. Para los Países Bajos, también las emisoras de emergencia con su frecuencia FM.
-- La guía completa con PDF en 8 idiomas e información breve de emergencia en otros 24 (`TALEN.html`).
-- `KAART.html`: mapa de los Países Bajos con su posición GPS. Hay [zips aparte](https://github.com/Mixxly/noodkompas/tree/kaarten) con detalle de calles.
-- `ZOEK.html`: hospital, farmacia o DEA más cercano en Países Bajos, Bélgica, Alemania, Luxemburgo, Francia, España, Polonia, Dinamarca y Suecia.
-- `ZINNEN.html`: libro de frases con 20 frases en 8 idiomas y 2 frases de emergencia en otros 24.
-- `BIBLIOTHEEK.html`: 88 obras de consulta para descargar antes y leer sin conexión con Kiwix.
-- `KLUIS.html`: caja fuerte cifrada para documentos (AES-256-GCM, PBKDF2 con 600.000 iteraciones).
-- `BIJWERKEN.html`: actualiza su memoria USB, con barra de progreso (Chrome o Edge en un ordenador). Desde el sitio web también puede hacerse solo al conectar la memoria.
+- La guía completa con PDF en 8 idiomas e información breve de emergencia en otros 24 (`LANGUAGES.html`).
+- `MAPA.es.html`: mapa de los Países Bajos con su posición GPS. Hay [zips aparte](https://github.com/Mixxly/noodkompas/tree/kaarten) con detalle de calles.
+- `BUSCAR.es.html`: hospital, farmacia o DEA más cercano en Países Bajos, Bélgica, Alemania, Luxemburgo, Francia, España, Polonia, Dinamarca y Suecia.
+- `FRASES.es.html`: libro de frases con 20 frases en 8 idiomas y 2 frases de emergencia en otros 24.
+- `BIBLIOTECA.es.html`: 88 obras de consulta para descargar antes y leer sin conexión con Kiwix.
+- `CAJA-FUERTE.es.html`: caja fuerte cifrada para documentos (AES-256-GCM, PBKDF2 con 600.000 iteraciones).
+- `ACTUALIZAR.es.html`: actualiza su memoria USB, con barra de progreso (Chrome o Edge en un ordenador). Desde el sitio web también puede hacerse solo al conectar la memoria.
 - Con internet, la página de inicio comprueba en GitHub si hay una versión nueva. No se envían datos personales.
 
 ## Primeros pasos
@@ -53,7 +53,7 @@ Pruébelo todo antes de confiar en ello. Por seguridad, una memoria USB no se in
 
 Esto es una ayuda para prepararse, no un sistema de aviso oficial ni un consejo médico certificado. En peligro inmediato, llame al **112** o al número de emergencias de su país y siga las indicaciones. Haga un curso de primeros auxilios y guarde también información en papel.
 
-No suba nunca documentos personales a este repositorio. `KLUIS.html` no envía nada, pero no lo ha revisado un experto independiente. Sin la frase de contraseña, el contenido se pierde para siempre. Haga al menos dos copias y compruébelo todo cada seis meses.
+No suba nunca documentos personales a este repositorio. `CAJA-FUERTE.es.html` no envía nada, pero no lo ha revisado un experto independiente. Sin la frase de contraseña, el contenido se pierde para siempre. Haga al menos dos copias y compruébelo todo cada seis meses.
 
 ## Traducciones
 

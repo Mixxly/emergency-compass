@@ -17,7 +17,7 @@ async function toon(){if(!hier)return;const l=$('land').value,d=await laad(l);
  $('uit').replaceChildren(...r.map(([km,pijl,x])=>{const la=x[1]/1e4,lo=x[2]/1e4;return maak('article',{},
   maak('h3',{},x[3]||[T(2),T(3),T(4)][soort]),maak('p',{},maak('b',{},(km<1?Math.round(km*100)*10+' m':km.toFixed(1)+' km')+' '+pijl),x[4]?' · '+x[4]:''),
   x[6]?maak('p',{className:'status'},'🚑 SEH / ER'):null,
-  maak('p',{className:'tools'},x[5]?maak('a',{className:'button',href:'tel:'+x[5].replace(/[^\d+]/g,'')},'☎ '+x[5]):null,maak('a',{className:'button',href:'geo:'+la+','+lo+'?q='+la+','+lo},T(8)),l==='NL'?maak('a',{className:'button',href:'KAART.html#'+taal+','+la+','+lo},K(6)):null))}))}
+  maak('p',{className:'tools'},x[5]?maak('a',{className:'button',href:'tel:'+x[5].replace(/[^\d+]/g,'')},'☎ '+x[5]):null,maak('a',{className:'button',href:'geo:'+la+','+lo+'?q='+la+','+lo},T(8)),l==='NL'?maak('a',{className:'button',href:pad('MAP')+'#'+taal+','+la+','+lo},K(6)):null))}))}
 $('plaats').addEventListener('input',suggestie);
 try{const l=localStorage.getItem('noodkompas-land');if(LAND[l])$('land').value=l}catch{}
 $('land').addEventListener('change',()=>{hier=null;$('uit').replaceChildren();suggestie()});

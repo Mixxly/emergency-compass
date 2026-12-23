@@ -12,13 +12,13 @@ Een noodgids in meerdere talen die je zelf bewaart. Hij werkt zonder internet, a
 - 15 noodkaarten, van stroomuitval, koolmonoxide en brand tot storm, sirene, evacuatie en 112 onbereikbaar.
 - 15 EHBO-kaarten, waarvan 10 met tekeningen, onder andere over reanimatie, verslikking, beroerte en vergiftiging.
 - Zoekfunctie, voorraadcalculator voor 72 uur, checklist en een noodplan dat je zelf invult. Voor Nederland ook de rampenzenders met FM-frequentie.
-- De hele gids met PDF in 8 talen, en korte noodinformatie in 24 andere talen (`TALEN.html`).
-- `KAART.html`: kaart van Nederland met je GPS-positie. Voor straatniveau zijn er [losse zips](https://github.com/Mixxly/noodkompas/tree/kaarten).
-- `ZOEK.html`: het dichtstbijzijnde ziekenhuis, de apotheek of AED in Nederland, België, Duitsland, Luxemburg, Frankrijk, Spanje, Polen, Denemarken en Zweden.
-- `ZINNEN.html`: zinnenboek met 20 zinnen in 8 talen en 2 noodzinnen in 24 andere talen.
-- `BIBLIOTHEEK.html`: 88 naslagwerken die je vooraf downloadt en zonder internet leest met Kiwix.
-- `KLUIS.html`: versleutelde kluis voor documenten (AES-256-GCM, PBKDF2 met 600.000 rondes).
-- `BIJWERKEN.html`: werkt je USB-stick bij, met voortgangsbalk (Chrome of Edge op een computer). Via de website kan dat ook vanzelf, zodra je de stick insteekt.
+- De hele gids met PDF in 8 talen, en korte noodinformatie in 24 andere talen (`LANGUAGES.html`).
+- `KAART.nl.html`: kaart van Nederland met je GPS-positie. Voor straatniveau zijn er [losse zips](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `ZOEK.nl.html`: het dichtstbijzijnde ziekenhuis, de apotheek of AED in Nederland, België, Duitsland, Luxemburg, Frankrijk, Spanje, Polen, Denemarken en Zweden.
+- `ZINNEN.nl.html`: zinnenboek met 20 zinnen in 8 talen en 2 noodzinnen in 24 andere talen.
+- `BIBLIOTHEEK.nl.html`: 88 naslagwerken die je vooraf downloadt en zonder internet leest met Kiwix.
+- `KLUIS.nl.html`: versleutelde kluis voor documenten (AES-256-GCM, PBKDF2 met 600.000 rondes).
+- `BIJWERKEN.nl.html`: werkt je USB-stick bij, met voortgangsbalk (Chrome of Edge op een computer). Via de website kan dat ook vanzelf, zodra je de stick insteekt.
 - De startpagina kijkt met internet op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.
 
 ## Snel beginnen
@@ -51,7 +51,7 @@ Test alles voordat je erop vertrouwt. Een USB-stick start om veiligheidsredenen 
 
 Dit is een hulpmiddel bij de voorbereiding, geen officieel waarschuwingssysteem en geen gecertificeerd medisch advies. Bel bij direct gevaar **112** of het noodnummer van je land en volg de meldkamer. Volg een EHBO-cursus en bewaar ook informatie op papier.
 
-Zet persoonlijke documenten nooit in deze repository. `KLUIS.html` verstuurt niets, maar is niet door een onafhankelijke expert gecontroleerd. Zonder wachtzin is de inhoud voorgoed weg. Maak minstens twee kopieën en controleer alles elk halfjaar.
+Zet persoonlijke documenten nooit in deze repository. `KLUIS.nl.html` verstuurt niets, maar is niet door een onafhankelijke expert gecontroleerd. Zonder wachtzin is de inhoud voorgoed weg. Maak minstens twee kopieën en controleer alles elk halfjaar.
 
 ## Vertalingen
 
