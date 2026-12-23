@@ -60,5 +60,6 @@ function teken(cv,t,z){cv.width=cv.height=1024;const c=cv.getContext('2d'),laag=
 const api={online:false,nieuw(){},hier,stick,haalBlok,alsScript,bewaar,blokVan,
  heeft(k){const[z,x,y]=k.split(/[/_]/).map(Number);if(z<8||z>14)return false;const n=blokVan(z,x,y);return stick.has(n)||hier.has(n)||api.online&&navigator.onLine},
  async teken(cv,k){const[z,x,y]=k.split(/[/_]/).map(Number),b=(await blok(blokVan(z,x,y))).get(z+'/'+x+'/'+y);if(!b)throw Error('leeg');teken(cv,lees(await pakUit(b)),z)},
+ async wegen(k){const[z,x,y]=k.split('/').map(Number),b=(await blok(blokVan(z,x,y))).get(k);return b?(lees(await pakUit(b)).roads||[]).filter(f=>f.t===2):[]},
  async start(){try{for(const k of await doe('readonly',s=>s.getAllKeys()))hier.add(k)}catch{}if(location.protocol==='file:'){const s=document.createElement('script');s.onerror=()=>s.remove();s.src='maps/osm/list.js';document.head.append(s)}api.nieuw()}};
 return api})();

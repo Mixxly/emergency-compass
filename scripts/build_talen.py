@@ -57,7 +57,7 @@ def pdf(talen):
     b = S('b', fontName='DV', fontSize=10, leading=13, spaceAfter=5)
     a = S('a', parent=b, fontName='DVB', textColor=rood, backColor=colors.HexColor('#ffeded'), borderPadding=6, spaceBefore=4, spaceAfter=11)
     k = S('k', parent=b, fontSize=8.5, leading=11, textColor=groen)
-    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.10.0', b)]
+    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.11.0', b)]
     st += [Paragraph(f'<a href="#{c}" color="#126b66">{escape(n)}</a>', S('i', parent=b, leading=14, spaceAfter=0)) for c, n, _ in talen]
     for c, n, x in talen:
         st += [PageBreak(), Paragraph(f'<a name="{c}"/>{escape(n)}', k), Paragraph(escape(x[0]), t), Paragraph(escape(x[1]), a), Paragraph(escape(x[2]), b), Paragraph(escape(x[3]), b)]

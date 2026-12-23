@@ -263,7 +263,7 @@
  "Bijwerken": "Оновити",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Якщо є інтернет, START.html під час відкриття перевіряє на GitHub, чи є нова версія. Особисті дані не надсилаються.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Триває оновлення. Залиште флешку в комп'ютері.",
- "Versie 1.10.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Версія 1.10.0, 23 грудня 2026 року. Офлайн-посібник із відкритим кодом. Короткі тексти спираються на нідерландську публічну інформацію та джерела з першої допомоги. Посилання потребують інтернету й переважно нідерландською. У справжній катастрофі виконуйте актуальні вказівки.",
+ "Versie 1.11.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Версія 1.11.0, 23 грудня 2026 року. Офлайн-посібник із відкритим кодом. Короткі тексти спираються на нідерландську публічну інформацію та джерела з першої допомоги. Посилання потребують інтернету й переважно нідерландською. У справжній катастрофі виконуйте актуальні вказівки.",
  "🌐 Vertaler": "🌐 Перекладач",
  "💾 Stick vullen": "💾 Заповнити USB-накопичувач",
  "🔋 Stroomalarm": "🔋 Сигнал про відключення світла",
@@ -311,5 +311,7 @@
  "Uit het water, geen reactie en geen normale ademhaling? Geef eerst 5 beademingen en start dan de reanimatie. Zie de reanimatiekaarten.": "Після витягання з води немає реакції й нормального дихання? Спершу 5 штучних вдихів, потім серцево-легенева реанімація. Див. картки реанімації.",
  "Gebruik een AED zodra die er is. Droog eerst de borst af.": "Використайте АЗД, щойно він з’явиться. Спершу витріть груди насухо.",
  "Houd de persoon warm. Trek natte kleding uit.": "Зігрівайте людину. Зніміть мокрий одяг.",
- "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Синій інгалятор: 1 вдих кожні 30–60 секунд, доки не стане краще, не більше 10. Якщо особистий план лікування астми каже інакше, дотримуйтеся плану."
+ "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Синій інгалятор: 1 вдих кожні 30–60 секунд, доки не стане краще, не більше 10. Якщо особистий план лікування астми каже інакше, дотримуйтеся плану.",
+ "📤 Deel de noodgids": "📤 Поділитися посібником",
+ "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Надішліть PDF на телефон поруч, наприклад через AirDrop або Quick Share. Це працює без інтернету."
 }

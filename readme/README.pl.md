@@ -16,9 +16,11 @@ Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez
 - Wyszukiwarka, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny do wypełnienia. Dla Holandii także stacje radiowe nadające w razie katastrofy, z częstotliwością FM.
 - Cały poradnik z PDF w 8 językach oraz krótkie informacje alarmowe w 24 innych (`LANGUAGES.html`).
 - `MAPA.pl.html`: mapa z twoją pozycją GPS. Zawiera przegląd Europy i Holandii. Ulice, budynki i szpitale 44 krajów Europy pobierzesz według kraju, regionu lub widocznego obszaru (OpenStreetMap).
+- Trasa w `MAPA.pl.html`: głosowe wskazówki dla pieszych i rowerzystów do 25 km, bez internetu, po zapisanych ulicach. Nie dla samochodów. Może być błędna i nie uwzględnia zamknięć.
 - `NAPELNIJ-USB.pl.html`: zapisuje mapy, tłumacza i książki prosto na pendrive, z paskiem postępu (Chrome lub Edge na komputerze).
 - `TLUMACZ.pl.html`: tłumaczy dowolny tekst między 8 językami bez internetu, po jednym pobraniu 30–52 MB na język. Tłumaczenie może być błędne, zwłaszcza przy słowach medycznych.
 - `ALARM-PRADU.pl.html`: włącza alarm, gdy zabraknie prądu, na laptopie podłączonym do ładowarki (Chrome lub Edge).
+- Przycisk udostępniania na stronie startowej: wysyła PDF na telefon w pobliżu, na przykład przez AirDrop lub Quick Share, także bez internetu.
 - `SZUKAJ.pl.html`: najbliższy szpital, apteka lub AED w Holandii, Belgii, Niemczech, Luksemburgu, Francji, Hiszpanii, Polsce, Danii i Szwecji.
 - `ROZMOWKI.pl.html`: rozmówki z 20 zdaniami w 8 językach i 2 zdaniami alarmowymi w 24 innych.
 - `BIBLIOTEKA.pl.html`: 88 publikacji do pobrania wcześniej i czytania offline w Kiwix.

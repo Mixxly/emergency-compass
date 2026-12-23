@@ -16,9 +16,11 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 - Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
 - PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`LANGUAGES.html`).
 - `HARITA.tr.html`: GPS konumunuzla harita. Avrupa ve Hollanda genel haritası hazırdır. 44 Avrupa ülkesinin sokaklarını, binalarını ve hastanelerini ülke, bölge veya ekran alanı olarak ekleyebilirsiniz (OpenStreetMap).
+- `HARITA.tr.html` üzerinde rota: kayıtlı sokaklarda internetsiz, 25 km’ye kadar yürüyüş ve bisiklet için sesli yönergeler. Araba için değil. Yanlış olabilir ve kapalı yolları bilmez.
 - `USB-DOLDUR.tr.html`: haritaları, çevirmeni ve kitapları ilerleme çubuğuyla doğrudan USB belleğe koyar (bilgisayarda Chrome veya Edge).
 - `CEVIRMEN.tr.html`: dil başına bir kez 30–52 MB indirdikten sonra 8 dil arasında internetsiz metin çevirir. Çeviri, özellikle tıbbi sözcüklerde yanlış olabilir.
 - `ELEKTRIK-ALARMI.tr.html`: şarja takılı bir dizüstünde (Chrome veya Edge) elektrik kesilince alarm çalar.
+- Başlangıç sayfasındaki paylaş düğmesi: PDF’yi AirDrop veya Quick Share gibi bir yolla yakındaki telefona gönderir, internetsiz de.
 - `ARAMA.tr.html`: Hollanda, Belçika, Almanya, Lüksemburg, Fransa, İspanya, Polonya, Danimarka ve İsveç'te en yakın hastane, eczane veya OED.
 - `CUMLELER.tr.html`: 8 dilde 20 cümle ve 24 dilde 2 acil durum cümlesi içeren konuşma kılavuzu.
 - `KUTUPHANE.tr.html`: önceden indirip Kiwix ile çevrimdışı okuyabileceğiniz 88 başvuru kaynağı.

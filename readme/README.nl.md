@@ -14,9 +14,11 @@ Een noodgids in meerdere talen die je zelf bewaart. Hij werkt zonder internet, a
 - Zoekfunctie, voorraadcalculator voor 72 uur, checklist en een noodplan dat je zelf invult. Voor Nederland ook de rampenzenders met FM-frequentie.
 - De hele gids met PDF in 8 talen, en korte noodinformatie in 24 andere talen (`LANGUAGES.html`).
 - `KAART.nl.html`: kaart met je GPS-positie. Overzicht van Europa en Nederland zit erin. Straten, gebouwen en ziekenhuizen van 44 Europese landen haal je op per land, regio of schermgebied (OpenStreetMap).
+- Route op `KAART.nl.html`: gesproken aanwijzingen voor lopen en fietsen tot 25 km, zonder internet over de opgeslagen straten. Niet voor de auto. Kan fout zijn en kent geen afsluitingen.
 - `STICK-VULLEN.nl.html`: zet kaarten, vertaler en boeken rechtstreeks op je USB-stick, met voortgangsbalk (Chrome of Edge op een computer).
 - `VERTALER.nl.html`: vertaalt vrije tekst zonder internet tussen 8 talen, na één download van 30 tot 52 MB per taal. Een vertaling kan fout zijn, vooral bij medische woorden.
 - `STROOMALARM.nl.html`: geeft geluid als de stroom uitvalt, op een laptop aan de lader (Chrome of Edge).
+- Deelknop op de startpagina: stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share, ook zonder internet.
 - `ZOEK.nl.html`: het dichtstbijzijnde ziekenhuis, de apotheek of AED in Nederland, België, Duitsland, Luxemburg, Frankrijk, Spanje, Polen, Denemarken en Zweden.
 - `ZINNEN.nl.html`: zinnenboek met 20 zinnen in 8 talen en 2 noodzinnen in 24 andere talen.
 - `BIBLIOTHEEK.nl.html`: 88 naslagwerken die je vooraf downloadt en zonder internet leest met Kiwix.

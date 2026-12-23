@@ -17,6 +17,7 @@ function nu(){const w=vlak.clientWidth,h=vlak.clientHeight,s=bereik(),L=Math.max
    t.style.width=t.style.height=Math.ceil(g)+1+'px';t.style.transform=`translate(${Math.round(x*g-cx*s+w/2)}px,${Math.round(y*g-cy*s+h/2)}px)`}}
  for(const[k,t]of tegels)if(!nodig.has(k)){t.remove();tegels.delete(k)}
  const zet=(e,x,y)=>{e.style.transform=`translate(${x*s-cx*s+w/2}px,${y*s-cy*s+h/2}px)`};
+ window.naTeken?.(w,h,s);
  $('hier').hidden=!pos;if(pos){zet($('hier'),pos.x,pos.y);const r=pos.m/(40075017*Math.cos(pos.la*Math.PI/180))*s;$('ring').style.width=$('ring').style.height=2*Math.min(r,3000)+'px'}
  $('doel').hidden=!doel;if(doel)zet($('doel'),doel[0],doel[1]);
  for(const e of zh){e.hidden=z<9.5;if(z>=9.5)zet(e,e.px,e.py)}
@@ -32,7 +33,7 @@ vlak.addEventListener('wheel',e=>{e.preventDefault();const r=vlak.getBoundingCli
 vlak.addEventListener('keydown',e=>{const d=80/bereik();if(e.key==='+'||e.key==='=')zoom(z+.5);else if(e.key==='-')zoom(z-.5);else if(e.key==='ArrowLeft')cx-=d;else if(e.key==='ArrowRight')cx+=d;else if(e.key==='ArrowUp')cy-=d;else if(e.key==='ArrowDown')cy+=d;else return;e.preventDefault();teken()});
 $('plus').onclick=()=>zoom(z+.7);$('min').onclick=()=>zoom(z-.7);
 $('gps').addEventListener('click',()=>{const nee=()=>{$('melding').textContent=T(9)};if(!navigator.geolocation)return nee();volg=true;$('melding').textContent='…';if(pos){cx=pos.x;cy=pos.y;teken()}
- if(ids===null)ids=navigator.geolocation.watchPosition(p=>{const eerst=!pos,c=p.coords;pos={x:naarX(c.longitude),y:naarY(c.latitude),m:c.accuracy,la:c.latitude};$('melding').textContent='± '+Math.round(c.accuracy)+' m · '+c.latitude.toFixed(5)+', '+c.longitude.toFixed(5);if(volg){cx=pos.x;cy=pos.y;if(eerst)z=Math.max(z,11.5)}teken()},()=>{navigator.geolocation.clearWatch(ids);ids=null;if(!pos)nee()},{enableHighAccuracy:true,timeout:60000,maximumAge:5000})});
+ if(ids===null)ids=navigator.geolocation.watchPosition(p=>{const eerst=!pos,c=p.coords;pos={x:naarX(c.longitude),y:naarY(c.latitude),m:c.accuracy,la:c.latitude};$('melding').textContent='± '+Math.round(c.accuracy)+' m · '+c.latitude.toFixed(5)+', '+c.longitude.toFixed(5);if(volg){cx=pos.x;cy=pos.y;if(eerst)z=Math.max(z,11.5)}teken();window.opPos?.()},()=>{navigator.geolocation.clearWatch(ids);ids=null;if(!pos)nee()},{enableHighAccuracy:true,timeout:60000,maximumAge:5000})});
 const db=()=>new Promise((ok,nee)=>{const r=indexedDB.open('noodkompas-kaart',1);r.onupgradeneeded=()=>r.result.createObjectStore('zip');r.onsuccess=()=>ok(r.result);r.onerror=()=>nee(r.error)});
 async function erbij(f){const m=new Map();for(const[n,g]of await leesZip(f)){const x=tegelNaam.exec(n);if(x)m.set(x[1],()=>g('image/webp'))}if(!m.size)throw Error('leeg');zips.unshift(m);opnieuw();teken()}
 $('zip').addEventListener('change',async e=>{for(const f of e.target.files){try{await erbij(f);$('melding').textContent='✓ '+f.name;try{const d=await db();await new Promise((ok,nee)=>{const t=d.transaction('zip','readwrite');t.objectStore('zip').put(f,f.name);t.oncomplete=ok;t.onerror=()=>nee(t.error);t.onabort=()=>nee(t.error)})}catch{}}catch{$('melding').textContent='✗ '+f.name}}});

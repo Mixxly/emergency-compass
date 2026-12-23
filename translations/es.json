@@ -263,7 +263,7 @@
  "Bijwerken": "Actualizar",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Con internet, START.html comprueba en GitHub al abrirse si hay una nueva versión. No se envían datos personales.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Actualizando. Deje la memoria en el ordenador.",
- "Versie 1.10.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Versión 1.10.0, 23 de diciembre de 2026. Guía sin conexión de código abierto. Los resúmenes se basan en información pública neerlandesa y fuentes de primeros auxilios. Los enlaces necesitan internet y están sobre todo en neerlandés. En una catástrofe real, siga las instrucciones actuales.",
+ "Versie 1.11.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Versión 1.11.0, 23 de diciembre de 2026. Guía sin conexión de código abierto. Los resúmenes se basan en información pública neerlandesa y fuentes de primeros auxilios. Los enlaces necesitan internet y están sobre todo en neerlandés. En una catástrofe real, siga las instrucciones actuales.",
  "🌐 Vertaler": "🌐 Traductor",
  "💾 Stick vullen": "💾 Llenar la memoria USB",
  "🔋 Stroomalarm": "🔋 Alarma de corte de luz",
@@ -311,5 +311,7 @@
  "Uit het water, geen reactie en geen normale ademhaling? Geef eerst 5 beademingen en start dan de reanimatie. Zie de reanimatiekaarten.": "¿Fuera del agua, sin respuesta ni respiración normal? Da primero 5 insuflaciones y luego empieza la RCP. Mira las fichas de RCP.",
  "Gebruik een AED zodra die er is. Droog eerst de borst af.": "Usa un DEA en cuanto llegue. Seca antes el pecho.",
  "Houd de persoon warm. Trek natte kleding uit.": "Mantén a la persona caliente. Quítale la ropa mojada.",
- "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Inhalador azul: 1 inhalación cada 30 a 60 segundos hasta que mejore, 10 como máximo. Si su plan de asma dice otra cosa, sigue el plan."
+ "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Inhalador azul: 1 inhalación cada 30 a 60 segundos hasta que mejore, 10 como máximo. Si su plan de asma dice otra cosa, sigue el plan.",
+ "📤 Deel de noodgids": "📤 Compartir la guía",
+ "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Envía el PDF a un teléfono cercano, por ejemplo con AirDrop o Quick Share. Funciona sin internet."
 }

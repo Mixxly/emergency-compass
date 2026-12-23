@@ -16,9 +16,11 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 - Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
 - Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`LANGUAGES.html`).
 - `KARTE.de.html`: Karte mit Ihrer GPS-Position. Eine Übersicht von Europa und den Niederlanden ist enthalten. Straßen, Gebäude und Krankenhäuser von 44 europäischen Ländern laden Sie je Land, Region oder Bildausschnitt (OpenStreetMap).
+- Route auf `KARTE.de.html`: gesprochene Anweisungen zu Fuß und mit dem Rad bis 25 km, ohne Internet über die gespeicherten Straßen. Nicht fürs Auto. Kann falsch sein und kennt keine Sperrungen.
 - `STICK-FUELLEN.de.html`: legt Karten, Übersetzer und Bücher direkt auf Ihren USB-Stick, mit Fortschrittsbalken (Chrome oder Edge am Computer).
 - `UEBERSETZER.de.html`: übersetzt freien Text ohne Internet zwischen 8 Sprachen, nach einem Download von 30 bis 52 MB je Sprache. Eine Übersetzung kann falsch sein, vor allem bei medizinischen Wörtern.
 - `STROMALARM.de.html`: gibt Alarm, wenn der Strom ausfällt, auf einem Laptop am Ladegerät (Chrome oder Edge).
+- Teilen-Knopf auf der Startseite: schickt die PDF an ein Handy in der Nähe, zum Beispiel mit AirDrop oder Quick Share, auch ohne Internet.
 - `SUCHE.de.html`: nächstes Krankenhaus, nächste Apotheke oder AED in den Niederlanden, Belgien, Deutschland, Luxemburg, Frankreich, Spanien, Polen, Dänemark und Schweden.
 - `SAETZE.de.html`: Sprachführer mit 20 Sätzen in 8 Sprachen und 2 Notfallsätzen in 24 weiteren.
 - `BIBLIOTHEK.de.html`: 88 Nachschlagewerke, die Sie vorab herunterladen und mit Kiwix offline lesen.

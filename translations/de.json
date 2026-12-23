@@ -263,7 +263,7 @@
  "Bijwerken": "Aktualisieren",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Mit Internet prüft START.html beim Öffnen auf GitHub, ob es eine neue Version gibt. Es werden keine persönlichen Daten gesendet.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Aktualisierung läuft. Lassen Sie den Stick im Computer.",
- "Versie 1.10.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.10.0, 23. Dezember 2026. Offline-Ratgeber mit offenem Quellcode. Die Zusammenfassungen beruhen auf niederländischen öffentlichen Notfallinformationen und Erste-Hilfe-Quellen. Die Quellenlinks brauchen Internet und sind meist auf Niederländisch. Folgen Sie in einer echten Katastrophe den aktuellen Anweisungen.",
+ "Versie 1.11.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.11.0, 23. Dezember 2026. Offline-Ratgeber mit offenem Quellcode. Die Zusammenfassungen beruhen auf niederländischen öffentlichen Notfallinformationen und Erste-Hilfe-Quellen. Die Quellenlinks brauchen Internet und sind meist auf Niederländisch. Folgen Sie in einer echten Katastrophe den aktuellen Anweisungen.",
  "🌐 Vertaler": "🌐 Übersetzer",
  "💾 Stick vullen": "💾 USB-Stick füllen",
  "🔋 Stroomalarm": "🔋 Stromausfall-Alarm",
@@ -311,5 +311,7 @@
  "Uit het water, geen reactie en geen normale ademhaling? Geef eerst 5 beademingen en start dan de reanimatie. Zie de reanimatiekaarten.": "Aus dem Wasser, keine Reaktion und keine normale Atmung? Gib zuerst 5 Beatmungen und starte dann die Wiederbelebung. Siehe die Karten dazu.",
  "Gebruik een AED zodra die er is. Droog eerst de borst af.": "Nutze einen AED, sobald er da ist. Trockne zuerst die Brust ab.",
  "Houd de persoon warm. Trek natte kleding uit.": "Halte die Person warm. Zieh nasse Kleidung aus.",
- "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Blaues Notfallspray: alle 30 bis 60 Sekunden 1 Hub, bis es besser wird, höchstens 10. Steht im eigenen Asthmaplan etwas anderes, gilt der Plan."
+ "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Blaues Notfallspray: alle 30 bis 60 Sekunden 1 Hub, bis es besser wird, höchstens 10. Steht im eigenen Asthmaplan etwas anderes, gilt der Plan.",
+ "📤 Deel de noodgids": "📤 Notfallratgeber teilen",
+ "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Schick die PDF an ein Handy in der Nähe, zum Beispiel mit AirDrop oder Quick Share. Das geht ohne Internet."
 }

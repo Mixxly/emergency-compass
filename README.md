@@ -27,9 +27,11 @@ An emergency guide in several languages that you keep yourself. It works without
 - Search, a 72-hour supply calculator, a checklist and an emergency plan you fill in yourself. For the Netherlands also the emergency radio stations with FM frequencies.
 - The complete guide with PDF in 8 languages, and short emergency information in 24 more (`LANGUAGES.html`).
 - `MAP.html`: map with your GPS position. An overview of Europe and the Netherlands is included. Streets, buildings and hospitals of 44 European countries can be added per country, region or screen area (OpenStreetMap).
+- Route on `MAP.html`: spoken directions for walking and cycling up to 25 km, offline over the saved streets. Not for cars. It can be wrong and does not know about closures.
 - `FILL-STICK.html`: puts maps, translator and books directly on your USB stick, with a progress bar (Chrome or Edge on a computer).
 - `TRANSLATOR.html`: translates free text between 8 languages without internet, after one download of 30 to 52 MB per language. A translation can be wrong, especially with medical words.
 - `POWER-ALARM.html`: sounds an alarm when the power goes out, on a laptop that is plugged in (Chrome or Edge).
+- Share button on the start page: send the PDF to a phone nearby, for example with AirDrop or Quick Share, also without internet.
 - `SEARCH.html`: nearest hospital, pharmacy or AED in the Netherlands, Belgium, Germany, Luxembourg, France, Spain, Poland, Denmark and Sweden.
 - `PHRASES.html`: phrasebook with 20 phrases in 8 languages and 2 emergency phrases in 24 more.
 - `LIBRARY.html`: 88 reference works to download in advance and read offline with Kiwix.
