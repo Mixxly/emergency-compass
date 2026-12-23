@@ -15,7 +15,10 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 - 15 ilk yardım kartı, 10'u çizimli: canlandırma, solunum yolu tıkanması, inme, zehirlenme ve diğerleri.
 - Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
 - PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`LANGUAGES.html`).
-- `HARITA.tr.html`: GPS konumunuzla Hollanda haritası. Sokak ayrıntıları için [ayrı zip dosyaları](https://github.com/Mixxly/emergency-compass/tree/kaarten) vardır.
+- `HARITA.tr.html`: GPS konumunuzla harita. Avrupa ve Hollanda genel haritası hazırdır. 44 Avrupa ülkesinin sokaklarını, binalarını ve hastanelerini ülke, bölge veya ekran alanı olarak ekleyebilirsiniz (OpenStreetMap).
+- `USB-DOLDUR.tr.html`: haritaları, çevirmeni ve kitapları ilerleme çubuğuyla doğrudan USB belleğe koyar (bilgisayarda Chrome veya Edge).
+- `CEVIRMEN.tr.html`: dil başına bir kez 30–52 MB indirdikten sonra 8 dil arasında internetsiz metin çevirir. Çeviri, özellikle tıbbi sözcüklerde yanlış olabilir.
+- `ELEKTRIK-ALARMI.tr.html`: şarja takılı bir dizüstünde (Chrome veya Edge) elektrik kesilince alarm çalar.
 - `ARAMA.tr.html`: Hollanda, Belçika, Almanya, Lüksemburg, Fransa, İspanya, Polonya, Danimarka ve İsveç'te en yakın hastane, eczane veya OED.
 - `CUMLELER.tr.html`: 8 dilde 20 cümle ve 24 dilde 2 acil durum cümlesi içeren konuşma kılavuzu.
 - `KUTUPHANE.tr.html`: önceden indirip Kiwix ile çevrimdışı okuyabileceğiniz 88 başvuru kaynağı.
@@ -63,7 +66,9 @@ Kaynak, Felemenkçe sürümdür. Çeviriler otomatik yapılmıştır ve henüz a
 
 - Hollanda için acil durum bilgisi ve ilk yardım: [Denk vooruit](https://www.denkvooruit.nl/) ve [Hollanda Kızılhaçı](https://www.rodekruis.nl/ehbo/), kısaca ve kendi sözlerimizle. Ülke kaynakları kartların üzerindedir.
 - Hollanda haritası: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), [PDOK](https://www.pdok.nl/) üzerinden.
-- `zoekdata/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları, Aralık 2026, ODbL. Liste eksiksiz değildir.
+- Sokak haritaları: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıda bulunanları, ODbL, [Source Cooperative](https://source.coop/protomaps/openstreetmap) üzerindeki [Protomaps](https://protomaps.com/) aracılığıyla, Mart 2026. Avrupa genel haritası: [Natural Earth](https://www.naturalearthdata.com/), kamu malı.
+- `places/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları, Aralık 2026, ODbL. Liste eksiksiz değildir.
+- Çevirmen: [Bergamot](https://browser.mt/) ve [Firefox Translations](https://github.com/mozilla/translations) modelleri, Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) ve kitapların kendi lisansları vardır.
 - Kendi kodumuz ve belgelerimiz: [MIT](../LICENSE).
 

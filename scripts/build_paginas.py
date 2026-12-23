@@ -1,4 +1,4 @@
-"""Maak START.<taal>.html uit START.html en vertaling/<taal>.json, en zet de taalkeuze erin.
+"""Maak START.<taal>.html uit START.html en translations/<taal>.json, en zet de taalkeuze erin.
 Pas je Nederlandse tekst aan, dan meldt dit script welke vertaling ontbreekt."""
 import json, re
 from pathlib import Path
@@ -10,9 +10,9 @@ ZINNEN = ['Ik heb hulp nodig.', 'Bel een ambulance.', 'Waar is het ziekenhuis?',
 # Namen van (Nederlandse) bronnen en vaste namen blijven zoals ze zijn.
 VAST = re.compile(r'^(NOODKOMPAS /|Noodkompas$|© CC-BY|\[1\](Denk vooruit|Rode Kruis|Kiwix Reader|Organic Maps /))')
 
-BESTAND = json.loads((ROOT/'vertaling/bestanden.json').read_text(encoding='utf-8'))
-NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))
-BR = json.loads((ROOT/'vertaling/bronnen.json').read_text(encoding='utf-8'))
+BESTAND = json.loads((ROOT/'translations/bestanden.json').read_text(encoding='utf-8'))
+NAAM = json.loads((ROOT/'translations/naam.json').read_text(encoding='utf-8'))
+BR = json.loads((ROOT/'translations/bronnen.json').read_text(encoding='utf-8'))
 EIND = {'[1]Denk vooruit – samenstellen noodpakket[2]': ('Denk vooruit', 'Noodpakket'), '[1]Denk vooruit – origineel informatieboekje[2]': ('Denk vooruit', '📗 Officiële noodgids'), '[1]Rode Kruis – officiële EHBO-bronnen[2]': ('Rode Kruis', 'EHBO')}
 def uitgever(t, c):
     # Naam van de bron zonder Nederlands onderwerp
@@ -22,7 +22,7 @@ def bestand(c): return 'START.html' if c == 'nl' else f'START.{c}.html'
 def balk(cur):
     x = ''.join(f'<b lang="{c}">{n}</b>' if c == cur else f'<a href="{bestand(c)}{"#nl" if c == "nl" else ""}" lang="{c}" hreflang="{c}">{n}</a>' for c, n in TALEN.items())
     return f'<!--talen--><nav class="talen" aria-label="Language">🌍 {x}<a href="LANGUAGES.html">+ 24</a></nav><!--/talen-->'
-LANDEN = json.loads((ROOT/'vertaling/landen.json').read_text(encoding='utf-8'))
+LANDEN = json.loads((ROOT/'translations/landen.json').read_text(encoding='utf-8'))
 KORT = re.search(r'kort=(\[[^\]]*\])', (ROOT/'index.html').read_text(encoding='utf-8'))[1]
 LANDJS = (ROOT/'scripts/land.js').read_text(encoding='utf-8')
 def landpaneel(s, c):
@@ -42,7 +42,7 @@ def noot(c):
     return t[15]
 
 def bouw(nl, c):
-    d = json.loads((ROOT/f'vertaling/{c}.json').read_text(encoding='utf-8'))
+    d = json.loads((ROOT/f'translations/{c}.json').read_text(encoding='utf-8'))
     s = re.sub(r'<!--talen-->.*?<!--/talen-->', '@@BALK@@', nl, flags=re.S)
     s = re.sub(r'<!--(land|landjs)-->.*?<!--/\1-->', r'<!--\1--><!--/\1-->', s, flags=re.S)
     zin = ''.join(f'<div>{d[z]}</div><div lang="nl">{z}</div>' for z in ZINNEN)

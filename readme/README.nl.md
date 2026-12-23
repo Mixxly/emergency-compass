@@ -13,7 +13,10 @@ Een noodgids in meerdere talen die je zelf bewaart. Hij werkt zonder internet, a
 - 15 EHBO-kaarten, waarvan 10 met tekeningen, onder andere over reanimatie, verslikking, beroerte en vergiftiging.
 - Zoekfunctie, voorraadcalculator voor 72 uur, checklist en een noodplan dat je zelf invult. Voor Nederland ook de rampenzenders met FM-frequentie.
 - De hele gids met PDF in 8 talen, en korte noodinformatie in 24 andere talen (`LANGUAGES.html`).
-- `KAART.nl.html`: kaart van Nederland met je GPS-positie. Voor straatniveau zijn er [losse zips](https://github.com/Mixxly/emergency-compass/tree/kaarten).
+- `KAART.nl.html`: kaart met je GPS-positie. Overzicht van Europa en Nederland zit erin. Straten, gebouwen en ziekenhuizen van 44 Europese landen haal je op per land, regio of schermgebied (OpenStreetMap).
+- `STICK-VULLEN.nl.html`: zet kaarten, vertaler en boeken rechtstreeks op je USB-stick, met voortgangsbalk (Chrome of Edge op een computer).
+- `VERTALER.nl.html`: vertaalt vrije tekst zonder internet tussen 8 talen, na één download van 30 tot 52 MB per taal. Een vertaling kan fout zijn, vooral bij medische woorden.
+- `STROOMALARM.nl.html`: geeft geluid als de stroom uitvalt, op een laptop aan de lader (Chrome of Edge).
 - `ZOEK.nl.html`: het dichtstbijzijnde ziekenhuis, de apotheek of AED in Nederland, België, Duitsland, Luxemburg, Frankrijk, Spanje, Polen, Denemarken en Zweden.
 - `ZINNEN.nl.html`: zinnenboek met 20 zinnen in 8 talen en 2 noodzinnen in 24 andere talen.
 - `BIBLIOTHEEK.nl.html`: 88 naslagwerken die je vooraf downloadt en zonder internet leest met Kiwix.
@@ -61,7 +64,9 @@ De Nederlandse versie is de bron. De vertalingen zijn automatisch gemaakt en nog
 
 - Noodinformatie en EHBO voor Nederland: [Denk vooruit](https://www.denkvooruit.nl/) en [Rode Kruis Nederland](https://www.rodekruis.nl/ehbo/), kort en in eigen woorden. De bronnen per land staan op de kaarten.
 - Kaart van Nederland: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), via [PDOK](https://www.pdok.nl/).
-- `zoekdata/`: © bijdragers van [OpenStreetMap](https://www.openstreetmap.org/copyright), december 2026, ODbL. De lijst is niet volledig.
+- Straatkaarten: © bijdragers van [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, via [Protomaps](https://protomaps.com/) op [Source Cooperative](https://source.coop/protomaps/openstreetmap), maart 2026. Overzicht van Europa: [Natural Earth](https://www.naturalearthdata.com/), publiek domein.
+- `places/`: © bijdragers van [OpenStreetMap](https://www.openstreetmap.org/copyright), december 2026, ODbL. De lijst is niet volledig.
+- Vertaler: [Bergamot](https://browser.mt/) en modellen van [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) en de boeken hebben hun eigen licenties.
 - Eigen code en documentatie: [MIT](../LICENSE).
 

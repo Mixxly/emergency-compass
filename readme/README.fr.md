@@ -15,7 +15,10 @@ Un guide d'urgence en plusieurs langues que vous gardez vous-même. Il fonctionn
 - 15 fiches de premiers secours, dont 10 avec dessins : réanimation, étouffement, AVC, intoxication, etc.
 - Recherche, calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence à remplir. Pour les Pays-Bas, aussi les radios d'urgence avec leur fréquence FM.
 - Le guide complet avec PDF en 8 langues, et des informations d'urgence courtes dans 24 autres (`LANGUAGES.html`).
-- `CARTE.fr.html` : carte des Pays-Bas avec votre position GPS. Des [zips séparés](https://github.com/Mixxly/emergency-compass/tree/kaarten) ajoutent le détail des rues.
+- `CARTE.fr.html` : carte avec votre position GPS. Une vue d'ensemble de l'Europe et des Pays-Bas est incluse. Les rues, bâtiments et hôpitaux de 44 pays européens s'ajoutent par pays, région ou zone affichée (OpenStreetMap).
+- `REMPLIR-CLE.fr.html` : place les cartes, le traducteur et les livres directement sur votre clé USB, avec une barre de progression (Chrome ou Edge sur ordinateur).
+- `TRADUCTEUR.fr.html` : traduit du texte libre entre 8 langues sans internet, après un téléchargement de 30 à 52 Mo par langue. Une traduction peut être fausse, surtout pour les mots médicaux.
+- `ALARME-COURANT.fr.html` : sonne quand le courant est coupé, sur un ordinateur portable branché (Chrome ou Edge).
 - `RECHERCHE.fr.html` : hôpital, pharmacie ou DAE le plus proche aux Pays-Bas, en Belgique, en Allemagne, au Luxembourg, en France, en Espagne, en Pologne, au Danemark et en Suède.
 - `PHRASES.fr.html` : guide de conversation avec 20 phrases en 8 langues et 2 phrases d'urgence dans 24 autres.
 - `BIBLIOTHEQUE.fr.html` : 88 ouvrages à télécharger à l'avance et à lire hors ligne avec Kiwix.
@@ -63,7 +66,9 @@ La version néerlandaise est la source. Les traductions sont automatiques et n'o
 
 - Informations d'urgence et premiers secours pour les Pays-Bas : [Denk vooruit](https://www.denkvooruit.nl/) et [Croix-Rouge néerlandaise](https://www.rodekruis.nl/ehbo/), en bref et reformulées. Les sources par pays figurent sur les fiches.
 - Carte des Pays-Bas : CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), via [PDOK](https://www.pdok.nl/).
-- `zoekdata/` : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright), décembre 2026, ODbL. La liste n'est pas complète.
+- Cartes des rues : © contributeurs d'[OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, via [Protomaps](https://protomaps.com/) sur [Source Cooperative](https://source.coop/protomaps/openstreetmap), mars 2026. Vue de l'Europe : [Natural Earth](https://www.naturalearthdata.com/), domaine public.
+- `places/` : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright), décembre 2026, ODbL. La liste n'est pas complète.
+- Traducteur : [Bergamot](https://browser.mt/) et modèles de [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) et les livres ont leurs propres licences.
 - Notre code et notre documentation : [MIT](../LICENSE).
 

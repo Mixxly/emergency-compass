@@ -26,7 +26,10 @@ An emergency guide in several languages that you keep yourself. It works without
 - 15 first-aid cards, 10 of them with drawings, covering CPR, choking, stroke, poisoning and more.
 - Search, a 72-hour supply calculator, a checklist and an emergency plan you fill in yourself. For the Netherlands also the emergency radio stations with FM frequencies.
 - The complete guide with PDF in 8 languages, and short emergency information in 24 more (`LANGUAGES.html`).
-- `MAP.html`: map of the Netherlands with your GPS position. [Separate zips](https://github.com/Mixxly/emergency-compass/tree/kaarten) add street-level detail.
+- `MAP.html`: map with your GPS position. An overview of Europe and the Netherlands is included. Streets, buildings and hospitals of 44 European countries can be added per country, region or screen area (OpenStreetMap).
+- `FILL-STICK.html`: puts maps, translator and books directly on your USB stick, with a progress bar (Chrome or Edge on a computer).
+- `TRANSLATOR.html`: translates free text between 8 languages without internet, after one download of 30 to 52 MB per language. A translation can be wrong, especially with medical words.
+- `POWER-ALARM.html`: sounds an alarm when the power goes out, on a laptop that is plugged in (Chrome or Edge).
 - `SEARCH.html`: nearest hospital, pharmacy or AED in the Netherlands, Belgium, Germany, Luxembourg, France, Spain, Poland, Denmark and Sweden.
 - `PHRASES.html`: phrasebook with 20 phrases in 8 languages and 2 emergency phrases in 24 more.
 - `LIBRARY.html`: 88 reference works to download in advance and read offline with Kiwix.
@@ -74,7 +77,9 @@ The Dutch version is the source. The translations were made automatically and ha
 
 - Emergency information and first aid for the Netherlands: [Denk vooruit](https://www.denkvooruit.nl/) and [Netherlands Red Cross](https://www.rodekruis.nl/ehbo/), short and in our own words. Sources per country are on the cards.
 - Map of the Netherlands: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), via [PDOK](https://www.pdok.nl/).
-- `zoekdata/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, December 2026, ODbL. The list is not complete.
+- Street maps: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, through [Protomaps](https://protomaps.com/) on [Source Cooperative](https://source.coop/protomaps/openstreetmap), March 2026. Overview of Europe: [Natural Earth](https://www.naturalearthdata.com/), public domain.
+- `places/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, December 2026, ODbL. The list is not complete.
+- Translator: [Bergamot](https://browser.mt/) and models from [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) and the books have their own licences.
 - Our own code and documentation: [MIT](LICENSE).
 

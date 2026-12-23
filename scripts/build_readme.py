@@ -1,10 +1,10 @@
-"""Maak README.md (Engels, met taaltabel) en readme/README.<taal>.md uit vertaling/readme.json, zodat alle talen gelijk blijven."""
+"""Maak README.md (Engels, met taaltabel) en readme/README.<taal>.md uit translations/readme.json, zodat alle talen gelijk blijven."""
 import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-D = json.loads((ROOT/'vertaling/readme.json').read_text(encoding='utf-8'))
-BESTAND = json.loads((ROOT/'vertaling/bestanden.json').read_text(encoding='utf-8'))
-NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))
+D = json.loads((ROOT/'translations/readme.json').read_text(encoding='utf-8'))
+BESTAND = json.loads((ROOT/'translations/bestanden.json').read_text(encoding='utf-8'))
+NAAM = json.loads((ROOT/'translations/naam.json').read_text(encoding='utf-8'))
 TALEN = {'en':'English','nl':'Nederlands','de':'Deutsch','fr':'Français','es':'Español','pl':'Polski','uk':'Українська','tr':'Türkçe'}
 GH, SITE = 'https://github.com/Mixxly/emergency-compass/', 'https://mixxly.github.io/emergency-compass/'
 DV = 'https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/'
@@ -18,7 +18,7 @@ def tekst(c, hoofd):
 
 ## {d['h_wat']}
 
-{lijst(*(f'w{i}' for i in range(1, 13)))}
+{lijst(*(f'w{i}' for i in (1, 2, 3, 4, 5, 6, 13, 14, 15, 7, 8, 9, 10, 11, 12)))}
 
 ## {d['h_start']}
 
@@ -54,7 +54,7 @@ def tekst(c, hoofd):
 
 ## {d['h_bron']}
 
-{lijst('b1', 'b2', 'b3', 'b4', 'mit')}
+{lijst('b1', 'b2', 'b5', 'b3', 'b6', 'b4', 'mit')}
 
 {d['open']}
 

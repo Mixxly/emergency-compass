@@ -27,7 +27,7 @@ if len(sys.argv) > 2:
 TAAL = sys.argv[1] if len(sys.argv) > 1 else 'nl'
 NL = TAAL == 'nl'
 import json
-NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))[TAAL]
+NAAM = json.loads((ROOT/'translations/naam.json').read_text(encoding='utf-8'))[TAAL]
 doc = html.fromstring((ROOT/('START.html' if NL else f'START.{TAAL}.html')).read_text(encoding='utf-8'))
 kop = lambda id: doc.get_element_by_id(id).text_content()
 menu = [a.text_content() for a in doc.xpath('//nav[not(@class)]/a')]
@@ -86,7 +86,7 @@ def tekening(svgs):
 def after(id):
     return doc.get_element_by_id(id).getnext()
 p(escape(NAAM),'title')
-p('Offline noodgids • Nederland • 1.8.2' if NL else safe(doc.xpath('//title')[0].text)+' • 1.8.2','source')
+p('Offline noodgids • Nederland • 1.9.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.9.0','source')
 if NL: p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
 else:
     p('<b>'+safe(doc.xpath('//*[contains(@class,"vertaalnoot")]')[0].text_content())+'</b>')
@@ -94,7 +94,7 @@ else:
 p(rich(doc.xpath('//main/div[@class="alert"]')[0]),'alert')
 import json
 from kaarten import kaarten
-LD=json.loads((ROOT/'vertaling/landen.json').read_text(encoding='utf-8'));LT=LD['t'][TAAL]
+LD=json.loads((ROOT/'translations/landen.json').read_text(encoding='utf-8'));LT=LD['t'][TAAL]
 p('<b>'+escape(LT['pdf'])+'</b>')
 for metric in doc.xpath('//main/div[@class="metrics nlr"]/div'):
     p(rich(metric.xpath('./span')[0]),'source')

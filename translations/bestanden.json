@@ -1,0 +1,90 @@
+{
+ "nl": {
+  "MAP": "KAART.nl.html",
+  "SEARCH": "ZOEK.nl.html",
+  "VAULT": "KLUIS.nl.html",
+  "PHRASES": "ZINNEN.nl.html",
+  "LIBRARY": "BIBLIOTHEEK.nl.html",
+  "UPDATE": "BIJWERKEN.nl.html",
+  "TRANSLATOR": "VERTALER.nl.html",
+  "FILL-STICK": "STICK-VULLEN.nl.html",
+  "POWER-ALARM": "STROOMALARM.nl.html"
+ },
+ "en": {
+  "MAP": "MAP.html",
+  "SEARCH": "SEARCH.html",
+  "VAULT": "VAULT.html",
+  "PHRASES": "PHRASES.html",
+  "LIBRARY": "LIBRARY.html",
+  "UPDATE": "UPDATE.html",
+  "TRANSLATOR": "TRANSLATOR.html",
+  "FILL-STICK": "FILL-STICK.html",
+  "POWER-ALARM": "POWER-ALARM.html"
+ },
+ "de": {
+  "MAP": "KARTE.de.html",
+  "SEARCH": "SUCHE.de.html",
+  "VAULT": "TRESOR.de.html",
+  "PHRASES": "SAETZE.de.html",
+  "LIBRARY": "BIBLIOTHEK.de.html",
+  "UPDATE": "AKTUALISIEREN.de.html",
+  "TRANSLATOR": "UEBERSETZER.de.html",
+  "FILL-STICK": "STICK-FUELLEN.de.html",
+  "POWER-ALARM": "STROMALARM.de.html"
+ },
+ "fr": {
+  "MAP": "CARTE.fr.html",
+  "SEARCH": "RECHERCHE.fr.html",
+  "VAULT": "COFFRE.fr.html",
+  "PHRASES": "PHRASES.fr.html",
+  "LIBRARY": "BIBLIOTHEQUE.fr.html",
+  "UPDATE": "MISE-A-JOUR.fr.html",
+  "TRANSLATOR": "TRADUCTEUR.fr.html",
+  "FILL-STICK": "REMPLIR-CLE.fr.html",
+  "POWER-ALARM": "ALARME-COURANT.fr.html"
+ },
+ "es": {
+  "MAP": "MAPA.es.html",
+  "SEARCH": "BUSCAR.es.html",
+  "VAULT": "CAJA-FUERTE.es.html",
+  "PHRASES": "FRASES.es.html",
+  "LIBRARY": "BIBLIOTECA.es.html",
+  "UPDATE": "ACTUALIZAR.es.html",
+  "TRANSLATOR": "TRADUCTOR.es.html",
+  "FILL-STICK": "LLENAR-USB.es.html",
+  "POWER-ALARM": "ALARMA-LUZ.es.html"
+ },
+ "pl": {
+  "MAP": "MAPA.pl.html",
+  "SEARCH": "SZUKAJ.pl.html",
+  "VAULT": "SEJF.pl.html",
+  "PHRASES": "ROZMOWKI.pl.html",
+  "LIBRARY": "BIBLIOTEKA.pl.html",
+  "UPDATE": "AKTUALIZACJA.pl.html",
+  "TRANSLATOR": "TLUMACZ.pl.html",
+  "FILL-STICK": "NAPELNIJ-USB.pl.html",
+  "POWER-ALARM": "ALARM-PRADU.pl.html"
+ },
+ "uk": {
+  "MAP": "KARTA.uk.html",
+  "SEARCH": "POSHUK.uk.html",
+  "VAULT": "SKHOVYSHCHE.uk.html",
+  "PHRASES": "FRAZY.uk.html",
+  "LIBRARY": "BIBLIOTEKA.uk.html",
+  "UPDATE": "ONOVLENNIA.uk.html",
+  "TRANSLATOR": "PEREKLADACH.uk.html",
+  "FILL-STICK": "ZAPOVNYTY-USB.uk.html",
+  "POWER-ALARM": "SVITLO.uk.html"
+ },
+ "tr": {
+  "MAP": "HARITA.tr.html",
+  "SEARCH": "ARAMA.tr.html",
+  "VAULT": "KASA.tr.html",
+  "PHRASES": "CUMLELER.tr.html",
+  "LIBRARY": "KUTUPHANE.tr.html",
+  "UPDATE": "GUNCELLE.tr.html",
+  "TRANSLATOR": "CEVIRMEN.tr.html",
+  "FILL-STICK": "USB-DOLDUR.tr.html",
+  "POWER-ALARM": "ELEKTRIK-ALARMI.tr.html"
+ }
+}

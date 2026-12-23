@@ -4,7 +4,7 @@ from pathlib import Path
 import re
 ROOT = Path(__file__).resolve().parents[1]
 import json
-NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))
+NAAM = json.loads((ROOT/'translations/naam.json').read_text(encoding='utf-8'))
 VOLLEDIG = {'en': 'Full guide in English', 'de': 'Vollständiger Ratgeber auf Deutsch', 'fr': 'Guide complet en français', 'es': 'Guía completa en español', 'pl': 'Pełny poradnik po polsku', 'uk': 'Повний посібник українською', 'tr': 'Türkçe tam rehber'}
 NL = ('Ik heb hulp nodig.', 'Bel een ambulance.', 'Ik spreek geen Nederlands.')
 
@@ -57,7 +57,7 @@ def pdf(talen):
     b = S('b', fontName='DV', fontSize=10, leading=13, spaceAfter=5)
     a = S('a', parent=b, fontName='DVB', textColor=rood, backColor=colors.HexColor('#ffeded'), borderPadding=6, spaceBefore=4, spaceAfter=11)
     k = S('k', parent=b, fontSize=8.5, leading=11, textColor=groen)
-    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.8.2', b)]
+    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.9.0', b)]
     st += [Paragraph(f'<a href="#{c}" color="#126b66">{escape(n)}</a>', S('i', parent=b, leading=14, spaceAfter=0)) for c, n, _ in talen]
     for c, n, x in talen:
         st += [PageBreak(), Paragraph(f'<a name="{c}"/>{escape(n)}', k), Paragraph(escape(x[0]), t), Paragraph(escape(x[1]), a), Paragraph(escape(x[2]), b), Paragraph(escape(x[3]), b)]

@@ -15,7 +15,10 @@ Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin 
 - 15 fichas de primeros auxilios, 10 de ellas con dibujos: reanimación, atragantamiento, ictus, intoxicación y otras.
 - Búsqueda, calculadora de reservas para 72 horas, lista de comprobación y un plan de emergencia para rellenar. Para los Países Bajos, también las emisoras de emergencia con su frecuencia FM.
 - La guía completa con PDF en 8 idiomas e información breve de emergencia en otros 24 (`LANGUAGES.html`).
-- `MAPA.es.html`: mapa de los Países Bajos con su posición GPS. Hay [zips aparte](https://github.com/Mixxly/emergency-compass/tree/kaarten) con detalle de calles.
+- `MAPA.es.html`: mapa con su posición GPS. Incluye una vista general de Europa y los Países Bajos. Las calles, edificios y hospitales de 44 países europeos se añaden por país, región o zona visible (OpenStreetMap).
+- `LLENAR-USB.es.html`: guarda mapas, traductor y libros directamente en su memoria USB, con barra de progreso (Chrome o Edge en un ordenador).
+- `TRADUCTOR.es.html`: traduce texto libre entre 8 idiomas sin internet, tras una descarga de 30 a 52 MB por idioma. Una traducción puede ser incorrecta, sobre todo con palabras médicas.
+- `ALARMA-LUZ.es.html`: suena cuando se va la luz, en un portátil enchufado (Chrome o Edge).
 - `BUSCAR.es.html`: hospital, farmacia o DEA más cercano en Países Bajos, Bélgica, Alemania, Luxemburgo, Francia, España, Polonia, Dinamarca y Suecia.
 - `FRASES.es.html`: libro de frases con 20 frases en 8 idiomas y 2 frases de emergencia en otros 24.
 - `BIBLIOTECA.es.html`: 88 obras de consulta para descargar antes y leer sin conexión con Kiwix.
@@ -63,7 +66,9 @@ La versión neerlandesa es la fuente. Las traducciones son automáticas y aún n
 
 - Información de emergencia y primeros auxilios para los Países Bajos: [Denk vooruit](https://www.denkvooruit.nl/) y [Cruz Roja Neerlandesa](https://www.rodekruis.nl/ehbo/), de forma breve y con palabras propias. Las fuentes de cada país están en las fichas.
 - Mapa de los Países Bajos: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), a través de [PDOK](https://www.pdok.nl/).
-- `zoekdata/`: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), diciembre de 2026, ODbL. La lista no está completa.
+- Mapas de calles: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, a través de [Protomaps](https://protomaps.com/) en [Source Cooperative](https://source.coop/protomaps/openstreetmap), marzo de 2026. Vista de Europa: [Natural Earth](https://www.naturalearthdata.com/), dominio público.
+- `places/`: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), diciembre de 2026, ODbL. La lista no está completa.
+- Traductor: [Bergamot](https://browser.mt/) y modelos de [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) y los libros tienen sus propias licencias.
 - Código y documentación propios: [MIT](../LICENSE).
 

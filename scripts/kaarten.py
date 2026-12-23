@@ -1,9 +1,9 @@
-"""Eigen nood- en EHBO-kaarten per land, uit vertaling/kaarten.json. Kaartnummer = volgorde op de pagina."""
+"""Eigen nood- en EHBO-kaarten per land, uit translations/kaarten.json. Kaartnummer = volgorde op de pagina."""
 import json
 from pathlib import Path
 ROOT = Path(__file__).resolve().parents[1]
-K = json.loads((ROOT/'vertaling/kaarten.json').read_text(encoding='utf-8'))
-LD = json.loads((ROOT/'vertaling/landen.json').read_text(encoding='utf-8'))
+K = json.loads((ROOT/'translations/kaarten.json').read_text(encoding='utf-8'))
+LD = json.loads((ROOT/'translations/landen.json').read_text(encoding='utf-8'))
 def nummer(c, soort='ambulance'):
     d = LD['land'][c]; n = d.get(soort, d['alles'])[0][1]
     return n if n == '112' else n+'/112'

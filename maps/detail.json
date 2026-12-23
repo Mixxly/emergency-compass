@@ -1,0 +1,38 @@
+[
+ {
+  "bestand": "emergency-compass-map-europe.zip",
+  "naam": "Europa",
+  "mb": 17,
+  "eu": 1
+ },
+ {
+  "bestand": "emergency-compass-map-netherlands.zip",
+  "naam": "Nederland · 1:100.000",
+  "mb": 83
+ },
+ {
+  "bestand": "emergency-compass-map-north.zip",
+  "naam": "Groningen · Fryslân · Drenthe · Noord-Holland (↑) · 1:50.000",
+  "mb": 71
+ },
+ {
+  "bestand": "emergency-compass-map-west.zip",
+  "naam": "Noord-Holland · Utrecht · Flevoland (←) · Zuid-Holland (↑) · 1:50.000",
+  "mb": 38
+ },
+ {
+  "bestand": "emergency-compass-map-east.zip",
+  "naam": "Overijssel · Gelderland · Flevoland (→) · 1:50.000",
+  "mb": 62
+ },
+ {
+  "bestand": "emergency-compass-map-southwest.zip",
+  "naam": "Zeeland · Zuid-Holland (↓) · Noord-Brabant (←) · 1:50.000",
+  "mb": 61
+ },
+ {
+  "bestand": "emergency-compass-map-southeast.zip",
+  "naam": "Noord-Brabant (→) · Gelderland (↓) · Limburg · 1:50.000",
+  "mb": 92
+ }
+]

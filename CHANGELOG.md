@@ -4,6 +4,8 @@
 
 ## English
 
+1.9.0 — 23 December 2026. Street maps of 44 European countries from OpenStreetMap, per country, region or screen area. Overview map of Europe. Offline translator for 8 languages. `FILL-STICK.html` downloads maps, translator and books directly to a USB stick. Power cut alarm for laptops. Folders now have English names: `maps`, `tools`, `places` and `translations`; older sticks keep working and are cleaned up during a later update.
+
 1.8.2 — 23 December 2026. The repository and website are now called `emergency-compass`.
 
 1.8.1 — 23 December 2026. Full system test: smaller map image, faster search, refreshed search data on the website, better accessibility, and no Dutch cash advice in exports for other countries.
@@ -29,6 +31,8 @@
 1.2.0 — 22 December 2026. New emergency cards (carbon monoxide, 112 unreachable), more first aid, a fill-in emergency plan, 32 languages and the map of the Netherlands included. All cmd and PowerShell files replaced by ordinary download links.
 
 ## Nederlands
+
+1.9.0 — 23 december 2026. Straatkaarten van 44 Europese landen uit OpenStreetMap, per land, regio of schermgebied. Overzichtskaart van Europa. Vertaler zonder internet voor 8 talen. `STICK-VULLEN.nl.html` zet kaarten, vertaler en boeken rechtstreeks op een USB-stick. Stroomalarm voor laptops. De mappen hebben nu Engelse namen: `maps`, `tools`, `places` en `translations`; oude sticks blijven werken en worden bij een latere update opgeruimd.
 
 1.8.2 — 23 december 2026. De repo en website heten nu `emergency-compass`.
 

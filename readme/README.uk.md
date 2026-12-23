@@ -15,7 +15,10 @@
 - 15 карток першої допомоги, 10 із них із малюнками: реанімація, удушення, інсульт, отруєння та інші.
 - Пошук, калькулятор запасів на 72 години, контрольний список і план дій, який ви заповнюєте самі. Для Нідерландів також радіостанції на випадок лиха з частотою FM.
 - Увесь посібник із PDF 8 мовами та коротка екстрена інформація ще 24 мовами (`LANGUAGES.html`).
-- `KARTA.uk.html`: мапа Нідерландів із вашою GPS-позицією. Деталі вулиць є в [окремих zip-файлах](https://github.com/Mixxly/emergency-compass/tree/kaarten).
+- `KARTA.uk.html`: мапа з вашою GPS-позицією. Оглядова мапа Європи та Нідерландів уже є. Вулиці, будівлі й лікарні 44 європейських країн можна додати за країною, регіоном або видимою ділянкою (OpenStreetMap).
+- `ZAPOVNYTY-USB.uk.html`: записує мапи, перекладач і книги прямо на USB-накопичувач зі шкалою поступу (Chrome або Edge на комп’ютері).
+- `PEREKLADACH.uk.html`: перекладає довільний текст між 8 мовами без інтернету після одного завантаження 30–52 МБ на мову. Переклад може бути помилковим, особливо щодо медичних слів.
+- `SVITLO.uk.html`: подає сигнал, коли зникає світло, на ноутбуці, підключеному до зарядки (Chrome або Edge).
 - `POSHUK.uk.html`: найближча лікарня, аптека або АЗД у Нідерландах, Бельгії, Німеччині, Люксембурзі, Франції, Іспанії, Польщі, Данії та Швеції.
 - `FRAZY.uk.html`: розмовник із 20 фразами 8 мовами та 2 екстреними фразами ще 24 мовами.
 - `BIBLIOTEKA.uk.html`: 88 довідників, які можна завантажити заздалегідь і читати офлайн у Kiwix.
@@ -63,7 +66,9 @@
 
 - Екстрена інформація та перша допомога для Нідерландів: [Denk vooruit](https://www.denkvooruit.nl/) і [Червоний Хрест Нідерландів](https://www.rodekruis.nl/ehbo/), коротко й власними словами. Джерела для кожної країни вказано на картках.
 - Мапа Нідерландів: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), через [PDOK](https://www.pdok.nl/).
-- `zoekdata/`: © учасники [OpenStreetMap](https://www.openstreetmap.org/copyright), грудень 2026, ODbL. Список неповний.
+- Мапи вулиць: © учасники [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, через [Protomaps](https://protomaps.com/) на [Source Cooperative](https://source.coop/protomaps/openstreetmap), березень 2026. Огляд Європи: [Natural Earth](https://www.naturalearthdata.com/), суспільне надбання.
+- `places/`: © учасники [OpenStreetMap](https://www.openstreetmap.org/copyright), грудень 2026, ODbL. Список неповний.
+- Перекладач: [Bergamot](https://browser.mt/) і моделі [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) і книги мають власні ліцензії.
 - Власний код і документація: [MIT](../LICENSE).
 

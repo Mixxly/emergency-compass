@@ -15,7 +15,10 @@ Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez
 - 15 kart pierwszej pomocy, w tym 10 z rysunkami: resuscytacja, zadławienie, udar, zatrucie i inne.
 - Wyszukiwarka, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny do wypełnienia. Dla Holandii także stacje radiowe nadające w razie katastrofy, z częstotliwością FM.
 - Cały poradnik z PDF w 8 językach oraz krótkie informacje alarmowe w 24 innych (`LANGUAGES.html`).
-- `MAPA.pl.html`: mapa Holandii z twoją pozycją GPS. Szczegóły ulic są w [osobnych plikach zip](https://github.com/Mixxly/emergency-compass/tree/kaarten).
+- `MAPA.pl.html`: mapa z twoją pozycją GPS. Zawiera przegląd Europy i Holandii. Ulice, budynki i szpitale 44 krajów Europy pobierzesz według kraju, regionu lub widocznego obszaru (OpenStreetMap).
+- `NAPELNIJ-USB.pl.html`: zapisuje mapy, tłumacza i książki prosto na pendrive, z paskiem postępu (Chrome lub Edge na komputerze).
+- `TLUMACZ.pl.html`: tłumaczy dowolny tekst między 8 językami bez internetu, po jednym pobraniu 30–52 MB na język. Tłumaczenie może być błędne, zwłaszcza przy słowach medycznych.
+- `ALARM-PRADU.pl.html`: włącza alarm, gdy zabraknie prądu, na laptopie podłączonym do ładowarki (Chrome lub Edge).
 - `SZUKAJ.pl.html`: najbliższy szpital, apteka lub AED w Holandii, Belgii, Niemczech, Luksemburgu, Francji, Hiszpanii, Polsce, Danii i Szwecji.
 - `ROZMOWKI.pl.html`: rozmówki z 20 zdaniami w 8 językach i 2 zdaniami alarmowymi w 24 innych.
 - `BIBLIOTEKA.pl.html`: 88 publikacji do pobrania wcześniej i czytania offline w Kiwix.
@@ -63,7 +66,9 @@ Nigdy nie umieszczaj dokumentów osobistych w tym repozytorium. `SEJF.pl.html` n
 
 - Informacje kryzysowe i pierwsza pomoc dla Holandii: [Denk vooruit](https://www.denkvooruit.nl/) i [Holenderski Czerwony Krzyż](https://www.rodekruis.nl/ehbo/), krótko i własnymi słowami. Źródła dla poszczególnych krajów są na kartach.
 - Mapa Holandii: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), przez [PDOK](https://www.pdok.nl/).
-- `zoekdata/`: © współtwórcy [OpenStreetMap](https://www.openstreetmap.org/copyright), grudzień 2026, ODbL. Lista nie jest pełna.
+- Mapy ulic: © współtwórcy [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, przez [Protomaps](https://protomaps.com/) w [Source Cooperative](https://source.coop/protomaps/openstreetmap), marzec 2026. Przegląd Europy: [Natural Earth](https://www.naturalearthdata.com/), domena publiczna.
+- `places/`: © współtwórcy [OpenStreetMap](https://www.openstreetmap.org/copyright), grudzień 2026, ODbL. Lista nie jest pełna.
+- Tłumacz: [Bergamot](https://browser.mt/) i modele [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) i książki mają własne licencje.
 - Własny kod i dokumentacja: [MIT](../LICENSE).
 

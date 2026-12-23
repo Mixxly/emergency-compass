@@ -15,7 +15,10 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 - 15 Erste-Hilfe-Karten, 10 davon mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Schlaganfall und Vergiftung.
 - Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
 - Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`LANGUAGES.html`).
-- `KARTE.de.html`: Karte der Niederlande mit Ihrer GPS-Position. Straßendetails gibt es als [einzelne ZIPs](https://github.com/Mixxly/emergency-compass/tree/kaarten).
+- `KARTE.de.html`: Karte mit Ihrer GPS-Position. Eine Übersicht von Europa und den Niederlanden ist enthalten. Straßen, Gebäude und Krankenhäuser von 44 europäischen Ländern laden Sie je Land, Region oder Bildausschnitt (OpenStreetMap).
+- `STICK-FUELLEN.de.html`: legt Karten, Übersetzer und Bücher direkt auf Ihren USB-Stick, mit Fortschrittsbalken (Chrome oder Edge am Computer).
+- `UEBERSETZER.de.html`: übersetzt freien Text ohne Internet zwischen 8 Sprachen, nach einem Download von 30 bis 52 MB je Sprache. Eine Übersetzung kann falsch sein, vor allem bei medizinischen Wörtern.
+- `STROMALARM.de.html`: gibt Alarm, wenn der Strom ausfällt, auf einem Laptop am Ladegerät (Chrome oder Edge).
 - `SUCHE.de.html`: nächstes Krankenhaus, nächste Apotheke oder AED in den Niederlanden, Belgien, Deutschland, Luxemburg, Frankreich, Spanien, Polen, Dänemark und Schweden.
 - `SAETZE.de.html`: Sprachführer mit 20 Sätzen in 8 Sprachen und 2 Notfallsätzen in 24 weiteren.
 - `BIBLIOTHEK.de.html`: 88 Nachschlagewerke, die Sie vorab herunterladen und mit Kiwix offline lesen.
@@ -63,7 +66,9 @@ Die niederländische Version ist die Quelle. Die Übersetzungen wurden automatis
 
 - Notfallinformationen und Erste Hilfe für die Niederlande: [Denk vooruit](https://www.denkvooruit.nl/) und [Niederländisches Rotes Kreuz](https://www.rodekruis.nl/ehbo/), kurz und in eigenen Worten. Die Quellen je Land stehen auf den Karten.
 - Karte der Niederlande: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), über [PDOK](https://www.pdok.nl/).
-- `zoekdata/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende, Dezember 2026, ODbL. Die Liste ist nicht vollständig.
+- Straßenkarten: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende, ODbL, über [Protomaps](https://protomaps.com/) bei [Source Cooperative](https://source.coop/protomaps/openstreetmap), März 2026. Europa-Übersicht: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.
+- `places/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende, Dezember 2026, ODbL. Die Liste ist nicht vollständig.
+- Übersetzer: [Bergamot](https://browser.mt/) und Modelle von [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.
 - [Kiwix](https://kiwix.org/) und die Bücher haben eigene Lizenzen.
 - Eigener Code und Dokumentation: [MIT](../LICENSE).
 
