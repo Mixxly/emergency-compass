@@ -6,7 +6,7 @@
 
 Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin internet, sin cuenta y sin rastreadores. Es un proyecto independiente de código abierto, sin relación con SOSStick, ningún gobierno, la Cruz Roja ni Kiwix.
 
-**[Abrir: Brújula de emergencia](https://mixxly.github.io/noodkompas/START.es.html)**
+**[Abrir: Brújula de emergencia](https://mixxly.github.io/emergency-compass/START.es.html)**
 
 ## ¿Qué contiene?
 
@@ -15,7 +15,7 @@ Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin 
 - 15 fichas de primeros auxilios, 10 de ellas con dibujos: reanimación, atragantamiento, ictus, intoxicación y otras.
 - Búsqueda, calculadora de reservas para 72 horas, lista de comprobación y un plan de emergencia para rellenar. Para los Países Bajos, también las emisoras de emergencia con su frecuencia FM.
 - La guía completa con PDF en 8 idiomas e información breve de emergencia en otros 24 (`LANGUAGES.html`).
-- `MAPA.es.html`: mapa de los Países Bajos con su posición GPS. Hay [zips aparte](https://github.com/Mixxly/noodkompas/tree/kaarten) con detalle de calles.
+- `MAPA.es.html`: mapa de los Países Bajos con su posición GPS. Hay [zips aparte](https://github.com/Mixxly/emergency-compass/tree/kaarten) con detalle de calles.
 - `BUSCAR.es.html`: hospital, farmacia o DEA más cercano en Países Bajos, Bélgica, Alemania, Luxemburgo, Francia, España, Polonia, Dinamarca y Suecia.
 - `FRASES.es.html`: libro de frases con 20 frases en 8 idiomas y 2 frases de emergencia en otros 24.
 - `BIBLIOTECA.es.html`: 88 obras de consulta para descargar antes y leer sin conexión con Kiwix.
@@ -25,12 +25,12 @@ Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin 
 
 ## Primeros pasos
 
-**[Descargar todo en ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** o **[descargar solo el PDF](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.es.pdf)**.
+**[Descargar todo en ZIP](https://github.com/Mixxly/emergency-compass/archive/refs/heads/main.zip)** o **[descargar solo el PDF](https://github.com/Mixxly/emergency-compass/raw/refs/heads/main/Noodkompas.es.pdf)**.
 
 1. Descomprima todo el ZIP, por ejemplo en una memoria USB.
 2. Abra `START.es.html` desde la memoria. No hay que instalar nada.
 3. **Teléfono:** guarde `Noodkompas.es.pdf` en el dispositivo y pruébelo en modo avión. La calculadora y las casillas solo funcionan en la página HTML.
-4. **Sitio web:** abra [Brújula de emergencia](https://mixxly.github.io/noodkompas/START.es.html) una vez con internet y espere el aviso de que la copia sin conexión está lista. El navegador puede borrar esa copia, así que guarde también el PDF.
+4. **Sitio web:** abra [Brújula de emergencia](https://mixxly.github.io/emergency-compass/START.es.html) una vez con internet y espere el aviso de que la copia sin conexión está lista. El navegador puede borrar esa copia, así que guarde también el PDF.
 
 ## Recursos adicionales
 
@@ -57,7 +57,7 @@ No suba nunca documentos personales a este repositorio. `CAJA-FUERTE.es.html` no
 
 ## Traducciones
 
-La versión neerlandesa es la fuente. Las traducciones son automáticas y aún no las han revisado hablantes nativos. [Mejorar una traducción](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+La versión neerlandesa es la fuente. Las traducciones son automáticas y aún no las han revisado hablantes nativos. [Mejorar una traducción](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 
 ## Fuentes y licencias
 

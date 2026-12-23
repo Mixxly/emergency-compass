@@ -6,7 +6,7 @@
 
 Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktioniert ohne Internet, Konto oder Tracker. Dies ist ein unabhängiges Open-Source-Projekt ohne Verbindung zu SOSStick, einer Regierung, dem Roten Kreuz oder Kiwix.
 
-**[Öffnen: Notfallkompass](https://mixxly.github.io/noodkompas/START.de.html)**
+**[Öffnen: Notfallkompass](https://mixxly.github.io/emergency-compass/START.de.html)**
 
 ## Was ist enthalten?
 
@@ -15,7 +15,7 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 - 15 Erste-Hilfe-Karten, 10 davon mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Schlaganfall und Vergiftung.
 - Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
 - Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`LANGUAGES.html`).
-- `KARTE.de.html`: Karte der Niederlande mit Ihrer GPS-Position. Straßendetails gibt es als [einzelne ZIPs](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `KARTE.de.html`: Karte der Niederlande mit Ihrer GPS-Position. Straßendetails gibt es als [einzelne ZIPs](https://github.com/Mixxly/emergency-compass/tree/kaarten).
 - `SUCHE.de.html`: nächstes Krankenhaus, nächste Apotheke oder AED in den Niederlanden, Belgien, Deutschland, Luxemburg, Frankreich, Spanien, Polen, Dänemark und Schweden.
 - `SAETZE.de.html`: Sprachführer mit 20 Sätzen in 8 Sprachen und 2 Notfallsätzen in 24 weiteren.
 - `BIBLIOTHEK.de.html`: 88 Nachschlagewerke, die Sie vorab herunterladen und mit Kiwix offline lesen.
@@ -25,12 +25,12 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 
 ## Schnellstart
 
-**[Alles als ZIP herunterladen](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** oder **[nur die PDF herunterladen](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.de.pdf)**.
+**[Alles als ZIP herunterladen](https://github.com/Mixxly/emergency-compass/archive/refs/heads/main.zip)** oder **[nur die PDF herunterladen](https://github.com/Mixxly/emergency-compass/raw/refs/heads/main/Noodkompas.de.pdf)**.
 
 1. Entpacken Sie die ZIP vollständig, zum Beispiel auf einen USB-Stick.
 2. Öffnen Sie `START.de.html` vom Stick. Sie müssen nichts installieren.
 3. **Handy:** Speichern Sie `Noodkompas.de.pdf` auf dem Gerät und testen Sie die Datei im Flugmodus. Rechner und Häkchen funktionieren nur in der HTML-Seite.
-4. **Website:** Öffnen Sie [Notfallkompass](https://mixxly.github.io/noodkompas/START.de.html) einmal mit Internet und warten Sie auf die Meldung, dass die Offline-Kopie bereit ist. Ein Browser kann diese Kopie löschen, bewahren Sie also auch die PDF auf.
+4. **Website:** Öffnen Sie [Notfallkompass](https://mixxly.github.io/emergency-compass/START.de.html) einmal mit Internet und warten Sie auf die Meldung, dass die Offline-Kopie bereit ist. Ein Browser kann diese Kopie löschen, bewahren Sie also auch die PDF auf.
 
 ## Weitere Quellen
 
@@ -57,7 +57,7 @@ Legen Sie nie persönliche Dokumente in dieses Repository. `TRESOR.de.html` send
 
 ## Übersetzungen
 
-Die niederländische Version ist die Quelle. Die Übersetzungen wurden automatisch erstellt und noch nicht von Muttersprachlern geprüft. [Übersetzung verbessern](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+Die niederländische Version ist die Quelle. Die Übersetzungen wurden automatisch erstellt und noch nicht von Muttersprachlern geprüft. [Übersetzung verbessern](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 
 ## Quellen und Lizenzen
 

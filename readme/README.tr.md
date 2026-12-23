@@ -6,7 +6,7 @@
 
 Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, hesap veya izleyici olmadan çalışır. Bu bağımsız bir açık kaynak projesidir; SOSStick, herhangi bir hükümet, Kızılhaç veya Kiwix ile bağlantısı yoktur.
 
-**[Aç: Acil Durum Pusulası](https://mixxly.github.io/noodkompas/START.tr.html)**
+**[Aç: Acil Durum Pusulası](https://mixxly.github.io/emergency-compass/START.tr.html)**
 
 ## İçinde neler var?
 
@@ -15,7 +15,7 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 - 15 ilk yardım kartı, 10'u çizimli: canlandırma, solunum yolu tıkanması, inme, zehirlenme ve diğerleri.
 - Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
 - PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`LANGUAGES.html`).
-- `HARITA.tr.html`: GPS konumunuzla Hollanda haritası. Sokak ayrıntıları için [ayrı zip dosyaları](https://github.com/Mixxly/noodkompas/tree/kaarten) vardır.
+- `HARITA.tr.html`: GPS konumunuzla Hollanda haritası. Sokak ayrıntıları için [ayrı zip dosyaları](https://github.com/Mixxly/emergency-compass/tree/kaarten) vardır.
 - `ARAMA.tr.html`: Hollanda, Belçika, Almanya, Lüksemburg, Fransa, İspanya, Polonya, Danimarka ve İsveç'te en yakın hastane, eczane veya OED.
 - `CUMLELER.tr.html`: 8 dilde 20 cümle ve 24 dilde 2 acil durum cümlesi içeren konuşma kılavuzu.
 - `KUTUPHANE.tr.html`: önceden indirip Kiwix ile çevrimdışı okuyabileceğiniz 88 başvuru kaynağı.
@@ -25,12 +25,12 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 
 ## Başlarken
 
-**[Hepsini ZIP olarak indirin](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** veya **[yalnızca PDF'yi indirin](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.tr.pdf)**.
+**[Hepsini ZIP olarak indirin](https://github.com/Mixxly/emergency-compass/archive/refs/heads/main.zip)** veya **[yalnızca PDF'yi indirin](https://github.com/Mixxly/emergency-compass/raw/refs/heads/main/Noodkompas.tr.pdf)**.
 
 1. ZIP dosyasının tamamını çıkarın, örneğin bir USB belleğe.
 2. Bellekten `START.tr.html` dosyasını açın. Hiçbir şey kurmanız gerekmez.
 3. **Telefon:** `Noodkompas.tr.pdf` dosyasını cihazınıza kaydedin ve uçak modunda deneyin. Hesaplayıcı ve işaret kutuları yalnızca HTML sayfasında çalışır.
-4. **Web sitesi:** [Acil Durum Pusulası](https://mixxly.github.io/noodkompas/START.tr.html) sayfasını internet varken bir kez açın ve çevrimdışı kopyanın hazır olduğu mesajını bekleyin. Tarayıcı bu kopyayı silebilir; bu yüzden PDF'yi de saklayın.
+4. **Web sitesi:** [Acil Durum Pusulası](https://mixxly.github.io/emergency-compass/START.tr.html) sayfasını internet varken bir kez açın ve çevrimdışı kopyanın hazır olduğu mesajını bekleyin. Tarayıcı bu kopyayı silebilir; bu yüzden PDF'yi de saklayın.
 
 ## Ek kaynaklar
 
@@ -57,7 +57,7 @@ Kişisel belgeleri asla bu depoya koymayın. `KASA.tr.html` hiçbir şey gönder
 
 ## Çeviriler
 
-Kaynak, Felemenkçe sürümdür. Çeviriler otomatik yapılmıştır ve henüz ana dili konuşanlarca kontrol edilmemiştir. [Bir çeviriyi düzeltin](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+Kaynak, Felemenkçe sürümdür. Çeviriler otomatik yapılmıştır ve henüz ana dili konuşanlarca kontrol edilmemiştir. [Bir çeviriyi düzeltin](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 
 ## Kaynaklar ve lisanslar
 

@@ -2,22 +2,22 @@
 
 | 🌍 | | |
 |---|---|---|
-| **English** · Emergency Compass | Emergency guide that works without internet, on a USB stick, phone or computer. | [Open](https://mixxly.github.io/noodkompas/START.en.html) · [Read more](#english) |
-| **Nederlands** · Noodkompas | Noodgids die werkt zonder internet, op USB-stick, telefoon of computer. | [Open](https://mixxly.github.io/noodkompas/START.html) · [Uitleg](readme/README.nl.md) |
-| **Deutsch** · Notfallkompass | Notfallratgeber, der ohne Internet funktioniert: auf USB-Stick, Handy oder Computer. | [Öffnen](https://mixxly.github.io/noodkompas/START.de.html) · [Mehr lesen](readme/README.de.md) |
-| **Français** · Boussole d'urgence | Guide d'urgence utilisable sans internet, sur clé USB, téléphone ou ordinateur. | [Ouvrir](https://mixxly.github.io/noodkompas/START.fr.html) · [En savoir plus](readme/README.fr.md) |
-| **Español** · Brújula de emergencia | Guía de emergencias que funciona sin internet, en memoria USB, móvil u ordenador. | [Abrir](https://mixxly.github.io/noodkompas/START.es.html) · [Más información](readme/README.es.md) |
-| **Polski** · Kompas kryzysowy | Poradnik kryzysowy działający bez internetu, na pendrivie, telefonie lub komputerze. | [Otwórz](https://mixxly.github.io/noodkompas/START.pl.html) · [Czytaj więcej](readme/README.pl.md) |
-| **Українська** · Аварійний компас | Посібник для надзвичайних ситуацій, що працює без інтернету: на USB, телефоні чи комп’ютері. | [Відкрити](https://mixxly.github.io/noodkompas/START.uk.html) · [Докладніше](readme/README.uk.md) |
-| **Türkçe** · Acil Durum Pusulası | İnternetsiz çalışan acil durum rehberi: USB bellekte, telefonda veya bilgisayarda. | [Aç](https://mixxly.github.io/noodkompas/START.tr.html) · [Devamını oku](readme/README.tr.md) |
+| **English** · Emergency Compass | Emergency guide that works without internet, on a USB stick, phone or computer. | [Open](https://mixxly.github.io/emergency-compass/START.en.html) · [Read more](#english) |
+| **Nederlands** · Noodkompas | Noodgids die werkt zonder internet, op USB-stick, telefoon of computer. | [Open](https://mixxly.github.io/emergency-compass/START.html) · [Uitleg](readme/README.nl.md) |
+| **Deutsch** · Notfallkompass | Notfallratgeber, der ohne Internet funktioniert: auf USB-Stick, Handy oder Computer. | [Öffnen](https://mixxly.github.io/emergency-compass/START.de.html) · [Mehr lesen](readme/README.de.md) |
+| **Français** · Boussole d'urgence | Guide d'urgence utilisable sans internet, sur clé USB, téléphone ou ordinateur. | [Ouvrir](https://mixxly.github.io/emergency-compass/START.fr.html) · [En savoir plus](readme/README.fr.md) |
+| **Español** · Brújula de emergencia | Guía de emergencias que funciona sin internet, en memoria USB, móvil u ordenador. | [Abrir](https://mixxly.github.io/emergency-compass/START.es.html) · [Más información](readme/README.es.md) |
+| **Polski** · Kompas kryzysowy | Poradnik kryzysowy działający bez internetu, na pendrivie, telefonie lub komputerze. | [Otwórz](https://mixxly.github.io/emergency-compass/START.pl.html) · [Czytaj więcej](readme/README.pl.md) |
+| **Українська** · Аварійний компас | Посібник для надзвичайних ситуацій, що працює без інтернету: на USB, телефоні чи комп’ютері. | [Відкрити](https://mixxly.github.io/emergency-compass/START.uk.html) · [Докладніше](readme/README.uk.md) |
+| **Türkçe** · Acil Durum Pusulası | İnternetsiz çalışan acil durum rehberi: USB bellekte, telefonda veya bilgisayarda. | [Aç](https://mixxly.github.io/emergency-compass/START.tr.html) · [Devamını oku](readme/README.tr.md) |
 
-+ 24: [TALEN / LANGUAGES](https://mixxly.github.io/noodkompas/LANGUAGES.html)
++ 24: [TALEN / LANGUAGES](https://mixxly.github.io/emergency-compass/LANGUAGES.html)
 
 ## English
 
 An emergency guide in several languages that you keep yourself. It works without internet, an account or trackers. This is an independent open-source project, not affiliated with SOSStick, any government, the Red Cross or Kiwix.
 
-**[Open: Emergency Compass](https://mixxly.github.io/noodkompas/START.en.html)**
+**[Open: Emergency Compass](https://mixxly.github.io/emergency-compass/START.en.html)**
 
 ## What is in it?
 
@@ -26,7 +26,7 @@ An emergency guide in several languages that you keep yourself. It works without
 - 15 first-aid cards, 10 of them with drawings, covering CPR, choking, stroke, poisoning and more.
 - Search, a 72-hour supply calculator, a checklist and an emergency plan you fill in yourself. For the Netherlands also the emergency radio stations with FM frequencies.
 - The complete guide with PDF in 8 languages, and short emergency information in 24 more (`LANGUAGES.html`).
-- `MAP.html`: map of the Netherlands with your GPS position. [Separate zips](https://github.com/Mixxly/noodkompas/tree/kaarten) add street-level detail.
+- `MAP.html`: map of the Netherlands with your GPS position. [Separate zips](https://github.com/Mixxly/emergency-compass/tree/kaarten) add street-level detail.
 - `SEARCH.html`: nearest hospital, pharmacy or AED in the Netherlands, Belgium, Germany, Luxembourg, France, Spain, Poland, Denmark and Sweden.
 - `PHRASES.html`: phrasebook with 20 phrases in 8 languages and 2 emergency phrases in 24 more.
 - `LIBRARY.html`: 88 reference works to download in advance and read offline with Kiwix.
@@ -36,12 +36,12 @@ An emergency guide in several languages that you keep yourself. It works without
 
 ## Getting started
 
-**[Download everything as a ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** or **[download only the PDF](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.en.pdf)**.
+**[Download everything as a ZIP](https://github.com/Mixxly/emergency-compass/archive/refs/heads/main.zip)** or **[download only the PDF](https://github.com/Mixxly/emergency-compass/raw/refs/heads/main/Noodkompas.en.pdf)**.
 
 1. Extract the whole ZIP, for example to a USB stick.
 2. Open `START.en.html` from the stick. You do not have to install anything.
 3. **Phone:** save `Noodkompas.en.pdf` on your device and test it in airplane mode. The calculator and checkboxes only work in the HTML page.
-4. **Website:** open [Emergency Compass](https://mixxly.github.io/noodkompas/START.en.html) once while online and wait for the message that the offline copy is ready. A browser can delete that copy, so keep the PDF too.
+4. **Website:** open [Emergency Compass](https://mixxly.github.io/emergency-compass/START.en.html) once while online and wait for the message that the offline copy is ready. A browser can delete that copy, so keep the PDF too.
 
 ## Extra resources
 
@@ -68,7 +68,7 @@ Never put personal documents in this repository. `VAULT.html` sends nothing, but
 
 ## Translations
 
-The Dutch version is the source. The translations were made automatically and have not been checked by native speakers yet. [Improve a translation](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+The Dutch version is the source. The translations were made automatically and have not been checked by native speakers yet. [Improve a translation](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 
 ## Sources and licences
 

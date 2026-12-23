@@ -6,7 +6,7 @@
 
 Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez internetu, konta i śledzenia. To niezależny projekt open source, niezwiązany z SOSStick, żadnym rządem, Czerwonym Krzyżem ani Kiwix.
 
-**[Otwórz: Kompas kryzysowy](https://mixxly.github.io/noodkompas/START.pl.html)**
+**[Otwórz: Kompas kryzysowy](https://mixxly.github.io/emergency-compass/START.pl.html)**
 
 ## Co zawiera?
 
@@ -15,7 +15,7 @@ Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez
 - 15 kart pierwszej pomocy, w tym 10 z rysunkami: resuscytacja, zadławienie, udar, zatrucie i inne.
 - Wyszukiwarka, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny do wypełnienia. Dla Holandii także stacje radiowe nadające w razie katastrofy, z częstotliwością FM.
 - Cały poradnik z PDF w 8 językach oraz krótkie informacje alarmowe w 24 innych (`LANGUAGES.html`).
-- `MAPA.pl.html`: mapa Holandii z twoją pozycją GPS. Szczegóły ulic są w [osobnych plikach zip](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `MAPA.pl.html`: mapa Holandii z twoją pozycją GPS. Szczegóły ulic są w [osobnych plikach zip](https://github.com/Mixxly/emergency-compass/tree/kaarten).
 - `SZUKAJ.pl.html`: najbliższy szpital, apteka lub AED w Holandii, Belgii, Niemczech, Luksemburgu, Francji, Hiszpanii, Polsce, Danii i Szwecji.
 - `ROZMOWKI.pl.html`: rozmówki z 20 zdaniami w 8 językach i 2 zdaniami alarmowymi w 24 innych.
 - `BIBLIOTEKA.pl.html`: 88 publikacji do pobrania wcześniej i czytania offline w Kiwix.
@@ -25,12 +25,12 @@ Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez
 
 ## Szybki start
 
-**[Pobierz wszystko jako ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** lub **[pobierz tylko PDF](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.pl.pdf)**.
+**[Pobierz wszystko jako ZIP](https://github.com/Mixxly/emergency-compass/archive/refs/heads/main.zip)** lub **[pobierz tylko PDF](https://github.com/Mixxly/emergency-compass/raw/refs/heads/main/Noodkompas.pl.pdf)**.
 
 1. Rozpakuj cały plik ZIP, na przykład na pendrive.
 2. Otwórz `START.pl.html` z pendrive'a. Niczego nie trzeba instalować.
 3. **Telefon:** zapisz `Noodkompas.pl.pdf` w urządzeniu i sprawdź w trybie samolotowym. Kalkulator i pola wyboru działają tylko na stronie HTML.
-4. **Strona internetowa:** otwórz [Kompas kryzysowy](https://mixxly.github.io/noodkompas/START.pl.html) raz z internetem i poczekaj na komunikat, że kopia offline jest gotowa. Przeglądarka może usunąć tę kopię, więc zachowaj też PDF.
+4. **Strona internetowa:** otwórz [Kompas kryzysowy](https://mixxly.github.io/emergency-compass/START.pl.html) raz z internetem i poczekaj na komunikat, że kopia offline jest gotowa. Przeglądarka może usunąć tę kopię, więc zachowaj też PDF.
 
 ## Dodatkowe materiały
 
@@ -57,7 +57,7 @@ Nigdy nie umieszczaj dokumentów osobistych w tym repozytorium. `SEJF.pl.html` n
 
 ## Tłumaczenia
 
-Źródłem jest wersja niderlandzka. Tłumaczenia są automatyczne i nie zostały jeszcze sprawdzone przez rodzimych użytkowników języka. [Popraw tłumaczenie](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+Źródłem jest wersja niderlandzka. Tłumaczenia są automatyczne i nie zostały jeszcze sprawdzone przez rodzimych użytkowników języka. [Popraw tłumaczenie](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 
 ## Źródła i licencje
 

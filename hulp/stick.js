@@ -1,7 +1,7 @@
 'use strict';
 // Kern van het bijwerken. Eerst alles downloaden en controleren, dan pas schrijven. Alleen de oude paginanamen van Noodkompas zelf (tot 1.7.1) worden opgeruimd.
 const Stick=(()=>{
-const BASIS='https://raw.githubusercontent.com/Mixxly/noodkompas/main/',GOED=/^(?!.*\.\.)(?!\/)[\w. -]+(\/[\w. -]+)*\.(html|js|mjs|json|pdf|png|webp|svg|webmanifest|md|txt|py)$/;
+const BASIS='https://raw.githubusercontent.com/Mixxly/emergency-compass/main/',GOED=/^(?!.*\.\.)(?!\/)[\w. -]+(\/[\w. -]+)*\.(html|js|mjs|json|pdf|png|webp|svg|webmanifest|md|txt|py)$/;
 const num=v=>/^\d+\.\d+\.\d+$/.test(v)?v.split('.').reduce((a,x)=>a*1000+ +x,0):0;
 const hex=async b=>[...new Uint8Array(await crypto.subtle.digest('SHA-256',b))].map(x=>x.toString(16).padStart(2,'0')).join('');
 const haal=async p=>{const r=await fetch(BASIS+p.split('/').map(encodeURIComponent).join('/'),{cache:'no-store',credentials:'omit',referrerPolicy:'no-referrer'});if(!r.ok)throw Error(p);return r.arrayBuffer()};

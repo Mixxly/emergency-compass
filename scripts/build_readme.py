@@ -6,7 +6,7 @@ D = json.loads((ROOT/'vertaling/readme.json').read_text(encoding='utf-8'))
 BESTAND = json.loads((ROOT/'vertaling/bestanden.json').read_text(encoding='utf-8'))
 NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))
 TALEN = {'en':'English','nl':'Nederlands','de':'Deutsch','fr':'Français','es':'Español','pl':'Polski','uk':'Українська','tr':'Türkçe'}
-GH, SITE = 'https://github.com/Mixxly/noodkompas/', 'https://mixxly.github.io/noodkompas/'
+GH, SITE = 'https://github.com/Mixxly/emergency-compass/', 'https://mixxly.github.io/emergency-compass/'
 DV = 'https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/'
 CODES = {'Kiwix 2.5.1 (Windows)': '56ad5b3a86010c2c74db63a717d087cfbdcdbe71a0d7fca0655f90ef1d80593f', 'Wikipedia (nl)': '4093c57f427fe085fff75d11c252a8d90c86d2fcc7b216c66e73609542845367'}
 def tekst(c, hoofd):

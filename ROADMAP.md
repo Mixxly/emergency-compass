@@ -6,12 +6,12 @@
 
 ### Eerst doen
 
-1. **Testen op echte apparaten:** Windows, Android en iPhone, ook in vliegtuigstand. Alle pagina's zijn automatisch getest in de motoren van Chrome, Firefox en Safari, maar nog niet op echte toestellen. [Meld je test](https://github.com/Mixxly/noodkompas/issues/new?template=1-device-test.yml).
-2. **EHBO-kaarten laten nakijken** door iemand met een geldig EHBO-diploma of een instructeur. [Meld een controle](https://github.com/Mixxly/noodkompas/issues/new?template=2-first-aid-review.yml).
-3. **Vertalingen laten nakijken** door moedertaalsprekers. [Verbeter een vertaling](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+1. **Testen op echte apparaten:** Windows, Android en iPhone, ook in vliegtuigstand. Alle pagina's zijn automatisch getest in de motoren van Chrome, Firefox en Safari, maar nog niet op echte toestellen. [Meld je test](https://github.com/Mixxly/emergency-compass/issues/new?template=1-device-test.yml).
+2. **EHBO-kaarten laten nakijken** door iemand met een geldig EHBO-diploma of een instructeur. [Meld een controle](https://github.com/Mixxly/emergency-compass/issues/new?template=2-first-aid-review.yml).
+3. **Vertalingen laten nakijken** door moedertaalsprekers. [Verbeter een vertaling](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 4. **De documentenkluis laten nakijken** door een beveiligingsexpert.
 5. **Kaarten met ⚠ controleren.** Elk land heeft al eigen kaarten, maar nog niet alle 30 zijn met een bron uit dat land gecontroleerd. Zie `vertaling/kaarten.json`.
-6. **Meer landen.** [Geef informatie door](https://github.com/Mixxly/noodkompas/issues/new?template=4-country-information.yml).
+6. **Meer landen.** [Geef informatie door](https://github.com/Mixxly/emergency-compass/issues/new?template=4-country-information.yml).
 
 ### Daarna
 
@@ -34,12 +34,12 @@
 
 ### Do first
 
-1. **Test on real devices:** Windows, Android and iPhone, also in airplane mode. All pages were tested automatically in the Chrome, Firefox and Safari engines, but not yet on real devices. [Report your test](https://github.com/Mixxly/noodkompas/issues/new?template=1-device-test.yml).
-2. **First-aid cards reviewed** by someone with a valid first-aid certificate or an instructor. [Report a review](https://github.com/Mixxly/noodkompas/issues/new?template=2-first-aid-review.yml).
-3. **Translations reviewed** by native speakers. [Improve a translation](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+1. **Test on real devices:** Windows, Android and iPhone, also in airplane mode. All pages were tested automatically in the Chrome, Firefox and Safari engines, but not yet on real devices. [Report your test](https://github.com/Mixxly/emergency-compass/issues/new?template=1-device-test.yml).
+2. **First-aid cards reviewed** by someone with a valid first-aid certificate or an instructor. [Report a review](https://github.com/Mixxly/emergency-compass/issues/new?template=2-first-aid-review.yml).
+3. **Translations reviewed** by native speakers. [Improve a translation](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 4. **The document vault reviewed** by a security expert.
 5. **Check the cards marked ⚠.** Every country has its own cards, but not all 30 have been checked against a source from that country yet. See `vertaling/kaarten.json`.
-6. **More countries.** [Send information](https://github.com/Mixxly/noodkompas/issues/new?template=4-country-information.yml).
+6. **More countries.** [Send information](https://github.com/Mixxly/emergency-compass/issues/new?template=4-country-information.yml).
 
 ### Later
 

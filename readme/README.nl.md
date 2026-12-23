@@ -4,7 +4,7 @@
 
 Een noodgids in meerdere talen die je zelf bewaart. Hij werkt zonder internet, account of trackers. Dit is een zelfstandig open-source project en is niet verbonden aan SOSStick, een overheid, het Rode Kruis of Kiwix.
 
-**[Open: Noodkompas](https://mixxly.github.io/noodkompas/START.html)**
+**[Open: Noodkompas](https://mixxly.github.io/emergency-compass/START.html)**
 
 ## Wat zit erin?
 
@@ -13,7 +13,7 @@ Een noodgids in meerdere talen die je zelf bewaart. Hij werkt zonder internet, a
 - 15 EHBO-kaarten, waarvan 10 met tekeningen, onder andere over reanimatie, verslikking, beroerte en vergiftiging.
 - Zoekfunctie, voorraadcalculator voor 72 uur, checklist en een noodplan dat je zelf invult. Voor Nederland ook de rampenzenders met FM-frequentie.
 - De hele gids met PDF in 8 talen, en korte noodinformatie in 24 andere talen (`LANGUAGES.html`).
-- `KAART.nl.html`: kaart van Nederland met je GPS-positie. Voor straatniveau zijn er [losse zips](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `KAART.nl.html`: kaart van Nederland met je GPS-positie. Voor straatniveau zijn er [losse zips](https://github.com/Mixxly/emergency-compass/tree/kaarten).
 - `ZOEK.nl.html`: het dichtstbijzijnde ziekenhuis, de apotheek of AED in Nederland, België, Duitsland, Luxemburg, Frankrijk, Spanje, Polen, Denemarken en Zweden.
 - `ZINNEN.nl.html`: zinnenboek met 20 zinnen in 8 talen en 2 noodzinnen in 24 andere talen.
 - `BIBLIOTHEEK.nl.html`: 88 naslagwerken die je vooraf downloadt en zonder internet leest met Kiwix.
@@ -23,12 +23,12 @@ Een noodgids in meerdere talen die je zelf bewaart. Hij werkt zonder internet, a
 
 ## Snel beginnen
 
-**[Download alles als ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** of **[download alleen de PDF](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.pdf)**.
+**[Download alles als ZIP](https://github.com/Mixxly/emergency-compass/archive/refs/heads/main.zip)** of **[download alleen de PDF](https://github.com/Mixxly/emergency-compass/raw/refs/heads/main/Noodkompas.pdf)**.
 
 1. Pak de ZIP helemaal uit, bijvoorbeeld op een USB-stick.
 2. Open `START.html` vanaf de stick. Je hoeft niets te installeren.
 3. **Telefoon:** bewaar `Noodkompas.pdf` op je toestel en test het bestand in vliegtuigstand. De calculator en vinkjes werken alleen in de HTML-pagina.
-4. **Website:** open [Noodkompas](https://mixxly.github.io/noodkompas/START.html) één keer met internet en wacht op de melding dat de offline kopie klaar is. Een browser kan die kopie wissen, dus bewaar ook de PDF.
+4. **Website:** open [Noodkompas](https://mixxly.github.io/emergency-compass/START.html) één keer met internet en wacht op de melding dat de offline kopie klaar is. Een browser kan die kopie wissen, dus bewaar ook de PDF.
 
 ## Extra bronnen
 
@@ -55,7 +55,7 @@ Zet persoonlijke documenten nooit in deze repository. `KLUIS.nl.html` verstuurt 
 
 ## Vertalingen
 
-De Nederlandse versie is de bron. De vertalingen zijn automatisch gemaakt en nog niet door moedertaalsprekers gecontroleerd. [Verbeter een vertaling](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
+De Nederlandse versie is de bron. De vertalingen zijn automatisch gemaakt en nog niet door moedertaalsprekers gecontroleerd. [Verbeter een vertaling](https://github.com/Mixxly/emergency-compass/issues/new?template=3-translation.yml).
 
 ## Bronnen en licenties
 

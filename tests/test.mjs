@@ -14,10 +14,10 @@ make('query').value='brand';make('query').listeners.input();assert.equal(cards[0
 make('export').listeners.click();assert.equal(exported,true);
 make('plan0').value='Dorpshuis';make('plan0').listeners.input();assert.equal(state['noodkompas-plan-v1'],'["Dorpshuis"]');
 make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 15');
-assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/noodkompas/main/versie.json'"));
+assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/emergency-compass/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.8.1"));
+assert.ok(h.includes("noodkompas-offline-1.8.2"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls.map("));
