@@ -22,4 +22,4 @@ $('plaats').addEventListener('input',suggestie);
 $('land').addEventListener('change',()=>{hier=null;$('uit').replaceChildren();suggestie()});
 document.querySelectorAll('[name=soort]').forEach(e=>e.addEventListener('change',()=>{soort=+e.value;toon()}));
 $('gps').addEventListener('click',()=>{const nee=()=>{$('melding').textContent=T(9)};if(!navigator.geolocation)return nee();navigator.geolocation.getCurrentPosition(p=>{hier=[p.coords.latitude,p.coords.longitude];$('melding').textContent='';toon()},nee,{enableHighAccuracy:true,timeout:30000,maximumAge:60000})});
-window.vernieuw=()=>{$('plaats').placeholder=T(5);toon()};
+window.vernieuw=()=>{let n=null;try{n=new Intl.DisplayNames([taal],{type:'region'})}catch{}for(const o of $('land').options)o.textContent=n?n.of(o.value):LAND[o.value];$('plaats').placeholder=T(5);toon()};

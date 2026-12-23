@@ -17,7 +17,7 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/noodkompas/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.5.1"));
+assert.ok(h.includes("noodkompas-offline-1.5.2"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls.map("));

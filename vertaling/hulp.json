@@ -98,7 +98,36 @@
 "Volledig automatisch: open Noodkompas via de website in Chrome of Edge en kies hier één keer de map op je stick. Klik bij je volgende bezoek op ‘Nu bijwerken’ en kies ‘Toestaan bij elk bezoek’. Installeer de website als app, dan heb je hem altijd bij de hand.",
 "Bezig met bijwerken. Laat de stick in de computer.",
 "Open de website"
-]
+],
+"b": {
+"Water: finding and purifying": "Water vinden en zuiveren",
+"Food preparation": "Eten bereiden",
+"Medicine guides": "Medische gidsen",
+"After a disaster": "Na een ramp",
+"Knots": "Knopen leggen",
+"NHS: medicines": "NHS · geneesmiddelen",
+"MedlinePlus: health": "MedlinePlus · gezondheid",
+"Field medicine": "Veldgeneeskunde",
+"Appropedia: simple technology": "Appropedia · eenvoudige techniek",
+"Energypedia: energy": "Energypedia · energie",
+"Gardenology: growing food": "Gardenology · voedsel verbouwen",
+"Scoutwiki: buitenleven": "Scoutwiki · buitenleven",
+"Simple recipes": "Eenvoudige recepten",
+"Recipes": "Recepten",
+"TruePrepper: preparedness": "TruePrepper · voorbereiding",
+"iFixit: repair": "iFixit · repareren",
+"Q&A: gardening": "Stack Exchange · tuinieren",
+"Q&A: diy": "Stack Exchange · klussen",
+"Q&A: cooking": "Stack Exchange · koken",
+"Q&A: outdoors": "Stack Exchange · buitenleven",
+"Q&A: ham": "Stack Exchange · zendamateurs",
+"Q&A: medicalsciences": "Stack Exchange · geneeskunde",
+"Q&A: mechanics": "Stack Exchange · auto's repareren",
+"Q&A: electronics": "Stack Exchange · elektronica",
+"Q&A: woodworking": "Stack Exchange · houtbewerking",
+"Q&A: sustainability": "Stack Exchange · duurzaam leven",
+"MedlinePlus: salud": "MedlinePlus · gezondheid"
+}
 },
 "en": {
 "t": [
@@ -198,7 +227,36 @@
 "Fully automatic: open Noodkompas through the website in Chrome or Edge and choose the folder on your stick here once. On your next visit, click ‘Update now’ and choose ‘Allow on every visit’. Install the website as an app to keep it at hand.",
 "Updating. Leave the stick in the computer.",
 "Open the website"
-]
+],
+"b": {
+"Water: finding and purifying": "Finding and purifying water",
+"Food preparation": "Preparing food",
+"Medicine guides": "Medical guides",
+"After a disaster": "After a disaster",
+"Knots": "Tying knots",
+"NHS: medicines": "NHS · medicines",
+"MedlinePlus: health": "MedlinePlus · health",
+"Field medicine": "Field medicine",
+"Appropedia: simple technology": "Appropedia · simple technology",
+"Energypedia: energy": "Energypedia · energy",
+"Gardenology: growing food": "Gardenology · growing food",
+"Scoutwiki: buitenleven": "Scoutwiki · outdoor life",
+"Simple recipes": "Simple recipes",
+"Recipes": "Recipes",
+"TruePrepper: preparedness": "TruePrepper · preparedness",
+"iFixit: repair": "iFixit · repairs",
+"Q&A: gardening": "Stack Exchange · gardening",
+"Q&A: diy": "Stack Exchange · home repairs",
+"Q&A: cooking": "Stack Exchange · cooking",
+"Q&A: outdoors": "Stack Exchange · outdoors",
+"Q&A: ham": "Stack Exchange · amateur radio",
+"Q&A: medicalsciences": "Stack Exchange · medicine",
+"Q&A: mechanics": "Stack Exchange · car repair",
+"Q&A: electronics": "Stack Exchange · electronics",
+"Q&A: woodworking": "Stack Exchange · woodworking",
+"Q&A: sustainability": "Stack Exchange · sustainable living",
+"MedlinePlus: salud": "MedlinePlus · health"
+}
 },
 "de": {
 "t": [
@@ -298,7 +356,36 @@
 "Vollautomatisch: Öffnen Sie Noodkompas über die Website in Chrome oder Edge und wählen Sie hier einmal den Ordner auf dem Stick. Klicken Sie beim nächsten Besuch auf „Jetzt aktualisieren“ und erlauben Sie den Zugriff bei jedem Besuch. Installieren Sie die Website als App, dann ist sie immer griffbereit.",
 "Aktualisierung läuft. Lassen Sie den Stick im Computer.",
 "Website öffnen"
-]
+],
+"b": {
+"Water: finding and purifying": "Wasser finden und reinigen",
+"Food preparation": "Essen zubereiten",
+"Medicine guides": "Medizinische Ratgeber",
+"After a disaster": "Nach einer Katastrophe",
+"Knots": "Knoten",
+"NHS: medicines": "NHS · Medikamente",
+"MedlinePlus: health": "MedlinePlus · Gesundheit",
+"Field medicine": "Feldmedizin",
+"Appropedia: simple technology": "Appropedia · einfache Technik",
+"Energypedia: energy": "Energypedia · Energie",
+"Gardenology: growing food": "Gardenology · Gemüse anbauen",
+"Scoutwiki: buitenleven": "Scoutwiki · Leben im Freien",
+"Simple recipes": "Einfache Rezepte",
+"Recipes": "Rezepte",
+"TruePrepper: preparedness": "TruePrepper · Vorsorge",
+"iFixit: repair": "iFixit · Reparaturen",
+"Q&A: gardening": "Stack Exchange · Gärtnern",
+"Q&A: diy": "Stack Exchange · Heimwerken",
+"Q&A: cooking": "Stack Exchange · Kochen",
+"Q&A: outdoors": "Stack Exchange · Outdoor",
+"Q&A: ham": "Stack Exchange · Amateurfunk",
+"Q&A: medicalsciences": "Stack Exchange · Medizin",
+"Q&A: mechanics": "Stack Exchange · Autoreparatur",
+"Q&A: electronics": "Stack Exchange · Elektronik",
+"Q&A: woodworking": "Stack Exchange · Holzbearbeitung",
+"Q&A: sustainability": "Stack Exchange · nachhaltig leben",
+"MedlinePlus: salud": "MedlinePlus · Gesundheit"
+}
 },
 "fr": {
 "t": [
@@ -398,7 +485,36 @@
 "Entièrement automatique : ouvrez Noodkompas via le site web dans Chrome ou Edge et choisissez ici une fois le dossier de la clé. À la visite suivante, cliquez sur « Mettre à jour maintenant » et autorisez l'accès à chaque visite. Installez le site comme application pour l'avoir sous la main.",
 "Mise à jour en cours. Laissez la clé dans l'ordinateur.",
 "Ouvrir le site web"
-]
+],
+"b": {
+"Water: finding and purifying": "Trouver et purifier l'eau",
+"Food preparation": "Préparer les aliments",
+"Medicine guides": "Guides médicaux",
+"After a disaster": "Après une catastrophe",
+"Knots": "Nœuds",
+"NHS: medicines": "NHS · médicaments",
+"MedlinePlus: health": "MedlinePlus · santé",
+"Field medicine": "Médecine de terrain",
+"Appropedia: simple technology": "Appropedia · techniques simples",
+"Energypedia: energy": "Energypedia · énergie",
+"Gardenology: growing food": "Gardenology · cultiver",
+"Scoutwiki: buitenleven": "Scoutwiki · vie en plein air",
+"Simple recipes": "Recettes simples",
+"Recipes": "Recettes",
+"TruePrepper: preparedness": "TruePrepper · préparation",
+"iFixit: repair": "iFixit · réparations",
+"Q&A: gardening": "Stack Exchange · jardinage",
+"Q&A: diy": "Stack Exchange · bricolage",
+"Q&A: cooking": "Stack Exchange · cuisine",
+"Q&A: outdoors": "Stack Exchange · plein air",
+"Q&A: ham": "Stack Exchange · radioamateurs",
+"Q&A: medicalsciences": "Stack Exchange · médecine",
+"Q&A: mechanics": "Stack Exchange · réparation automobile",
+"Q&A: electronics": "Stack Exchange · électronique",
+"Q&A: woodworking": "Stack Exchange · travail du bois",
+"Q&A: sustainability": "Stack Exchange · vie durable",
+"MedlinePlus: salud": "MedlinePlus · santé"
+}
 },
 "es": {
 "t": [
@@ -498,7 +614,36 @@
 "Totalmente automático: abra Noodkompas desde el sitio web en Chrome o Edge y elija aquí una vez la carpeta de la memoria. En la siguiente visita, pulse «Actualizar ahora» y permita el acceso en cada visita. Instale el sitio como aplicación para tenerlo a mano.",
 "Actualizando. Deje la memoria en el ordenador.",
 "Abrir el sitio web"
-]
+],
+"b": {
+"Water: finding and purifying": "Encontrar y purificar agua",
+"Food preparation": "Preparar alimentos",
+"Medicine guides": "Guías médicas",
+"After a disaster": "Después de una catástrofe",
+"Knots": "Nudos",
+"NHS: medicines": "NHS · medicamentos",
+"MedlinePlus: health": "MedlinePlus · salud",
+"Field medicine": "Medicina de campaña",
+"Appropedia: simple technology": "Appropedia · tecnología sencilla",
+"Energypedia: energy": "Energypedia · energía",
+"Gardenology: growing food": "Gardenology · cultivar alimentos",
+"Scoutwiki: buitenleven": "Scoutwiki · vida al aire libre",
+"Simple recipes": "Recetas sencillas",
+"Recipes": "Recetas",
+"TruePrepper: preparedness": "TruePrepper · preparación",
+"iFixit: repair": "iFixit · reparaciones",
+"Q&A: gardening": "Stack Exchange · jardinería",
+"Q&A: diy": "Stack Exchange · bricolaje",
+"Q&A: cooking": "Stack Exchange · cocina",
+"Q&A: outdoors": "Stack Exchange · aire libre",
+"Q&A: ham": "Stack Exchange · radioafición",
+"Q&A: medicalsciences": "Stack Exchange · medicina",
+"Q&A: mechanics": "Stack Exchange · reparación de coches",
+"Q&A: electronics": "Stack Exchange · electrónica",
+"Q&A: woodworking": "Stack Exchange · carpintería",
+"Q&A: sustainability": "Stack Exchange · vida sostenible",
+"MedlinePlus: salud": "MedlinePlus · salud"
+}
 },
 "pl": {
 "t": [
@@ -598,7 +743,36 @@
 "W pełni automatycznie: otwórz Noodkompas przez stronę internetową w Chrome lub Edge i wybierz tu raz folder na pendrivie. Przy następnej wizycie kliknij „Aktualizuj teraz” i zezwól na dostęp przy każdej wizycie. Zainstaluj stronę jako aplikację, aby mieć ją pod ręką.",
 "Trwa aktualizacja. Zostaw pendrive w komputerze.",
 "Otwórz stronę"
-]
+],
+"b": {
+"Water: finding and purifying": "Znajdowanie i oczyszczanie wody",
+"Food preparation": "Przygotowanie jedzenia",
+"Medicine guides": "Poradniki medyczne",
+"After a disaster": "Po katastrofie",
+"Knots": "Węzły",
+"NHS: medicines": "NHS · leki",
+"MedlinePlus: health": "MedlinePlus · zdrowie",
+"Field medicine": "Medycyna polowa",
+"Appropedia: simple technology": "Appropedia · prosta technika",
+"Energypedia: energy": "Energypedia · energia",
+"Gardenology: growing food": "Gardenology · uprawa żywności",
+"Scoutwiki: buitenleven": "Scoutwiki · życie w terenie",
+"Simple recipes": "Proste przepisy",
+"Recipes": "Przepisy",
+"TruePrepper: preparedness": "TruePrepper · przygotowanie",
+"iFixit: repair": "iFixit · naprawy",
+"Q&A: gardening": "Stack Exchange · ogrodnictwo",
+"Q&A: diy": "Stack Exchange · majsterkowanie",
+"Q&A: cooking": "Stack Exchange · gotowanie",
+"Q&A: outdoors": "Stack Exchange · turystyka",
+"Q&A: ham": "Stack Exchange · krótkofalarstwo",
+"Q&A: medicalsciences": "Stack Exchange · medycyna",
+"Q&A: mechanics": "Stack Exchange · naprawa samochodów",
+"Q&A: electronics": "Stack Exchange · elektronika",
+"Q&A: woodworking": "Stack Exchange · stolarstwo",
+"Q&A: sustainability": "Stack Exchange · życie ekologiczne",
+"MedlinePlus: salud": "MedlinePlus · zdrowie"
+}
 },
 "uk": {
 "t": [
@@ -698,7 +872,36 @@
 "Повністю автоматично: відкрийте Noodkompas через вебсайт у Chrome або Edge і один раз виберіть тут папку на флешці. Під час наступного відвідування натисніть «Оновити зараз» і дозвольте доступ під час кожного відвідування. Установіть сайт як застосунок, щоб він був під рукою.",
 "Триває оновлення. Залиште флешку в комп'ютері.",
 "Відкрити вебсайт"
-]
+],
+"b": {
+"Water: finding and purifying": "Пошук і очищення води",
+"Food preparation": "Приготування їжі",
+"Medicine guides": "Медичні посібники",
+"After a disaster": "Після катастрофи",
+"Knots": "В'язання вузлів",
+"NHS: medicines": "NHS · ліки",
+"MedlinePlus: health": "MedlinePlus · здоров'я",
+"Field medicine": "Польова медицина",
+"Appropedia: simple technology": "Appropedia · прості технології",
+"Energypedia: energy": "Energypedia · енергія",
+"Gardenology: growing food": "Gardenology · вирощування їжі",
+"Scoutwiki: buitenleven": "Scoutwiki · життя на природі",
+"Simple recipes": "Прості рецепти",
+"Recipes": "Рецепти",
+"TruePrepper: preparedness": "TruePrepper · підготовка",
+"iFixit: repair": "iFixit · ремонт",
+"Q&A: gardening": "Stack Exchange · садівництво",
+"Q&A: diy": "Stack Exchange · домашній ремонт",
+"Q&A: cooking": "Stack Exchange · кулінарія",
+"Q&A: outdoors": "Stack Exchange · відпочинок на природі",
+"Q&A: ham": "Stack Exchange · радіоаматорство",
+"Q&A: medicalsciences": "Stack Exchange · медицина",
+"Q&A: mechanics": "Stack Exchange · ремонт авто",
+"Q&A: electronics": "Stack Exchange · електроніка",
+"Q&A: woodworking": "Stack Exchange · робота з деревом",
+"Q&A: sustainability": "Stack Exchange · сталий спосіб життя",
+"MedlinePlus: salud": "MedlinePlus · здоров'я"
+}
 },
 "tr": {
 "t": [
@@ -798,7 +1001,36 @@
 "Tam otomatik: Noodkompas'ı Chrome veya Edge'de web sitesinden açın ve burada bir kez bellekteki klasörü seçin. Sonraki ziyarette “Şimdi güncelle”ye tıklayın ve her ziyarette erişime izin verin. Elinizin altında olması için siteyi uygulama olarak yükleyin.",
 "Güncelleniyor. Belleği bilgisayarda bırakın.",
 "Web sitesini aç"
-]
+],
+"b": {
+"Water: finding and purifying": "Su bulma ve arıtma",
+"Food preparation": "Yemek hazırlama",
+"Medicine guides": "Tıbbi rehberler",
+"After a disaster": "Afetten sonra",
+"Knots": "Düğümler",
+"NHS: medicines": "NHS · ilaçlar",
+"MedlinePlus: health": "MedlinePlus · sağlık",
+"Field medicine": "Saha tıbbı",
+"Appropedia: simple technology": "Appropedia · basit teknoloji",
+"Energypedia: energy": "Energypedia · enerji",
+"Gardenology: growing food": "Gardenology · gıda yetiştirme",
+"Scoutwiki: buitenleven": "Scoutwiki · açık hava yaşamı",
+"Simple recipes": "Basit tarifler",
+"Recipes": "Tarifler",
+"TruePrepper: preparedness": "TruePrepper · hazırlık",
+"iFixit: repair": "iFixit · tamir",
+"Q&A: gardening": "Stack Exchange · bahçecilik",
+"Q&A: diy": "Stack Exchange · ev tamiri",
+"Q&A: cooking": "Stack Exchange · yemek pişirme",
+"Q&A: outdoors": "Stack Exchange · açık hava",
+"Q&A: ham": "Stack Exchange · amatör telsiz",
+"Q&A: medicalsciences": "Stack Exchange · tıp",
+"Q&A: mechanics": "Stack Exchange · araba tamiri",
+"Q&A: electronics": "Stack Exchange · elektronik",
+"Q&A: woodworking": "Stack Exchange · ahşap işleri",
+"Q&A: sustainability": "Stack Exchange · sürdürülebilir yaşam",
+"MedlinePlus: salud": "MedlinePlus · sağlık"
+}
 }
 },
 "kort": {

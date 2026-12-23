@@ -5,8 +5,8 @@ const deel=()=>location.hash.slice(1).split(',');
 let taal=NAAM[deel()[0]]?deel()[0]:'nl';
 const $=id=>document.getElementById(id);
 function maak(tag,eig={},...kind){const e=document.createElement(tag);for(const k in eig){if(k==='op')for(const n in eig.op)e.addEventListener(n,eig.op[n]);else if(k in e&&k!=='list')e[k]=eig[k];else e.setAttribute(k,eig[k])}e.append(...kind.filter(x=>x!=null));return e}
-function kies(c){taal=c;const r=deel();r[0]=c;history.replaceState(null,'','#'+r.join(','));document.documentElement.lang=c;
- const b=$('talen');b.replaceChildren(...Object.keys(NAAM).map(x=>x===c?maak('b',{lang:x},NAAM[x]):maak('a',{lang:x,href:'#'+x,op:{click:e=>{e.preventDefault();kies(x)}}},NAAM[x])));
+function kies(c,zelf){taal=c;if(zelf)try{localStorage.setItem('noodkompas-taal',c)}catch{}const r=deel();r[0]=c;history.replaceState(null,'','#'+r.join(','));document.documentElement.lang=c;
+ const b=$('talen');b.replaceChildren(...Object.keys(NAAM).map(x=>x===c?maak('b',{lang:x},NAAM[x]):maak('a',{lang:x,href:'#'+x,op:{click:e=>{e.preventDefault();kies(x,true)}}},NAAM[x])));
  $('terug').href=c==='nl'?'START.html':'START.'+c+'.html';
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=H.talen[c].t[e.dataset.t]);document.querySelectorAll('[data-k]').forEach(e=>e.textContent=H.talen[c].k[e.dataset.k]);
  document.querySelectorAll('[data-u]').forEach(e=>e.textContent=H.talen[c].u[e.dataset.u]);

@@ -7,12 +7,18 @@ ROOT = Path(__file__).resolve().parents[1]
 TALEN = {'nl':'Nederlands','en':'English','de':'Deutsch','fr':'Français','es':'Español','pl':'Polski','uk':'Українська','tr':'Türkçe'}
 ZINNEN = ['Ik heb hulp nodig.', 'Bel een ambulance.', 'Waar is het ziekenhuis?', 'Waar kan ik drinkwater krijgen?', 'Ik spreek geen Nederlands.']
 # Namen van (Nederlandse) bronnen en vaste namen blijven zoals ze zijn.
-VAST = re.compile(r'^(NOODKOMPAS /|Noodkompas$|Kaart: CC-BY|\[1\](Denk vooruit|Rode Kruis|Kiwix Reader|Organic Maps /))')
+VAST = re.compile(r'^(NOODKOMPAS /|Noodkompas$|© CC-BY|\[1\](Denk vooruit|Rode Kruis|Kiwix Reader|Organic Maps /))')
 
+BR = json.loads((ROOT/'vertaling/bronnen.json').read_text(encoding='utf-8'))
+EIND = {'[1]Denk vooruit – samenstellen noodpakket[2]': ('Denk vooruit', 'Noodpakket'), '[1]Denk vooruit – origineel informatieboekje[2]': ('Denk vooruit', '📗 Officiële noodgids'), '[1]Rode Kruis – officiële EHBO-bronnen[2]': ('Rode Kruis', 'EHBO')}
+def uitgever(t, c):
+    # Naam van de bron zonder Nederlands onderwerp
+    n = t.split(' · ')[0]
+    return {'Rode Kruis': BR[c][0], 'verslikking bij kinderen': BR[c][0]+' (2)', 'Rijksoverheid': BR[c][1], 'Denk vooruit': 'Denk vooruit ('+BR[c][1]+')', 'Nederlandse Reanimatie Raad': 'NRR', 'Noordwest Ziekenhuisgroep': 'NWZ'}.get(n, n)
 def bestand(c): return 'START.html' if c == 'nl' else f'START.{c}.html'
 def balk(cur):
     x = ''.join(f'<b lang="{c}">{n}</b>' if c == cur else f'<a href="{bestand(c)}" lang="{c}" hreflang="{c}">{n}</a>' for c, n in TALEN.items())
-    return f'<!--talen--><nav class="talen" aria-label="Language">{x}<a href="TALEN.html">+ 24</a></nav><!--/talen-->'
+    return f'<!--talen--><nav class="talen" aria-label="Language">🌍 {x}<a href="TALEN.html">+ 24</a></nav><!--/talen-->'
 def noot(c):
     t = (ROOT/'talen.txt').read_text(encoding='utf-8').split(f'## {c}|')[1].split('\n## ')[0].strip().splitlines()
     return t[15]
@@ -26,11 +32,13 @@ def bouw(nl, c):
     mist = []
     def f(m):
         t, tags = pak_in(m[4])
+        if t.startswith('NOODKOMPAS /'): return m[1]+m[4].replace('NEDERLAND', BR[c][2])+m[5]
+        if t in EIND: return m[1]+pak_uit('[1]'+uitgever(EIND[t][0], c)+' – '+re.sub(r'^\W+', '', d[EIND[t][1]])+'[2]', tags)+m[5]
         if not re.search(r'[A-Za-z]{2}', t) or '@@' in t or VAST.match(t): return m[0]
         b = re.match(r'(Bron|Bronnen): ', t)
         if b:
             woord = d['Bron'] if b[1] == 'Bron' else d['Bronnen (bij kaart)']
-            return m[1]+pak_uit(woord+': '+t[b.end():].replace('] en [', '] · ['), tags)+m[5]
+            return m[1]+pak_uit(woord+': '+re.sub(r'\]([^\[]+)\[', lambda x: ']'+(' · ' if x[1] == ' en ' else uitgever(x[1], c))+'[', t[b.end():]), tags)+m[5]
         if '<td>' in m[4]: return m[0]
         if t not in d and BLOK.search(m[4]): return m[1]+BLOK.sub(f, m[4])+m[5]
         if t not in d: mist.append(t); return m[0]

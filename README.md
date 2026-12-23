@@ -72,6 +72,8 @@ Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scri
 
 ## Versie
 
+1.5.2 — 23 december 2026. Ook bronnamen, landen en boektitels vertaald; elke bezoeker krijgt zijn eigen taal of anders Engels.
+
 1.5.1 — 23 december 2026. Voortgangsbalk tijdens het bijwerken.
 
 1.5.0 — 23 december 2026. Een ingestoken USB-stick automatisch bijwerken via de website of app.

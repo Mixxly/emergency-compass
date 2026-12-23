@@ -30,7 +30,7 @@ def pagina(naam):
     extra = '<script>const TEGELS='+json.dumps(sorted('/'.join(p.with_suffix('').parts[-2:]) for p in (ROOT/'Kaarten/nl').rglob('*.webp')))+'</script>' if kaart else ''
     return f'''<!doctype html><html lang="nl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="{csp}"><title>Noodkompas</title>
 {CSS}</head><body><header><nav class="talen" id="talen" aria-label="Language"></nav>{kop}</header>
-<main><nav><a id="terug" href="START.html">← Noodkompas</a></nav><noscript><p class="alert">{H['talen']['nl']['t'][40]} · {H['talen']['en']['t'][40]}</p></noscript>
+<main><nav><a id="terug" href="START.html">← Noodkompas</a></nav><noscript><p class="alert">{'<br>'.join(x['t'][40] for x in H['talen'].values())}</p></noscript>
 {body}</main>
 <script src="hulp/teksten.js"></script><script src="hulp/basis.js"></script>{extra}{'<script src="hulp/stick.js"></script>' if naam == 'BIJWERKEN' else ''}<script src="hulp/{js}.js"></script><script>kies(taal)</script></body></html>
 '''
