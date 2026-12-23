@@ -12,7 +12,7 @@ Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez
 
 - **Wybierz kraj niezależnie od języka:** numery alarmowe, opieka medyczna, gaz, prąd i ostrzeżenia dla 11 krajów: Holandii, Turcji, Niemiec, Belgii, Francji, Hiszpanii, Polski, Ukrainy, Wielkiej Brytanii, Austrii i Szwajcarii. Karty z ✓ porównano ze źródłem z danego kraju. Karty z ⚠ nie zostały jeszcze sprawdzone i podają wytyczne holenderskie.
 - 15 kart kryzysowych: awaria prądu, tlenek węgla, pożar, burza, syrena, ewakuacja, brak połączenia z 112 i inne.
-- 15 kart pierwszej pomocy, w tym 10 z rysunkami: resuscytacja, zadławienie, udar, zatrucie i inne.
+- 24 kart pierwszej pomocy, w tym 17 z rysunkami: resuscytacja, zadławienie, udar, zatrucie i inne.
 - Wyszukiwarka, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny do wypełnienia. Dla Holandii także stacje radiowe nadające w razie katastrofy, z częstotliwością FM.
 - Cały poradnik z PDF w 8 językach oraz krótkie informacje alarmowe w 24 innych (`LANGUAGES.html`).
 - `MAPA.pl.html`: mapa z twoją pozycją GPS. Zawiera przegląd Europy i Holandii. Ulice, budynki i szpitale 44 krajów Europy pobierzesz według kraju, regionu lub widocznego obszaru (OpenStreetMap).

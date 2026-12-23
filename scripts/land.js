@@ -12,7 +12,7 @@ const vast=[],wt=$('water').parentElement.lastChild,wtekst=wt.data;const loop=do
 const kaart=[...document.querySelectorAll('.nlr[data-search]')],alle=[...document.querySelectorAll('article')].slice(0,30);
 const nr=(d,s)=>{const n=(d[s]||d.alles)[0][1];return n==='112'?n:n+'/112'};
 // Medische kaarten noemen het ambulancenummer, brandkaarten het brandweernummer van het gekozen land.
-const alarm=(n,o,d)=>{const i=alle.indexOf(n.parentElement.closest('article'));return i>14||i===8?o.replace(/\b112\b/g,nr(d,'ambulance')):i===3||i===12?o.replace(/\b112\b/g,nr(d,'brand')):o};
+const alarm=(n,o,d)=>{const a=n.parentElement.closest('article'),i=alle.indexOf(a);return a.classList.contains('eu')||i>14||i===8?o.replace(/\b112\b/g,nr(d,'ambulance')):i===3||i===12?o.replace(/\b112\b/g,nr(d,'brand')):o};
 // Per kaart: eigen tekst van het land, of dezelfde tekst met een bron uit dat land, of een waarschuwing dat dit nog niet is gecontroleerd.
 function kaarten(d,nl){alle.forEach((a,i)=>{a.querySelectorAll('.landkaart').forEach(x=>x.remove());a.classList.remove('eigenkaart');const oud=[...a.children],k=d&&!nl?(D.kaart[c]||{})[i]:null;
 for(const x of oud)x.classList.remove('verberg');if(nl||a.classList.contains('nlr'))return;

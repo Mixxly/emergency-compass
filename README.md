@@ -23,7 +23,7 @@ An emergency guide in several languages that you keep yourself. It works without
 
 - **Choose your country, separately from your language:** emergency numbers, medical care, gas, power and warnings for 11 countries: the Netherlands, Türkiye, Germany, Belgium, France, Spain, Poland, Ukraine, the United Kingdom, Austria and Switzerland. Cards marked ✓ were compared with a source from that country. Cards marked ⚠ have not been checked yet and follow the Dutch guideline.
 - 15 emergency cards, from power cuts, carbon monoxide and fire to storms, sirens, evacuation and 112 being unreachable.
-- 15 first-aid cards, 10 of them with drawings, covering CPR, choking, stroke, poisoning and more.
+- 24 first-aid cards, 17 of them with drawings, covering CPR, choking, stroke, poisoning and more.
 - Search, a 72-hour supply calculator, a checklist and an emergency plan you fill in yourself. For the Netherlands also the emergency radio stations with FM frequencies.
 - The complete guide with PDF in 8 languages, and short emergency information in 24 more (`LANGUAGES.html`).
 - `MAP.html`: map with your GPS position. An overview of Europe and the Netherlands is included. Streets, buildings and hospitals of 44 European countries can be added per country, region or screen area (OpenStreetMap).

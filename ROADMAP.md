@@ -20,6 +20,7 @@
 
 ### Klaar
 
+- 1.10: negen extra EHBO-kaarten (NHS en Europese richtlijn 2025) en zeven tekeningen.
 - 1.9: straatkaarten van 44 landen (OpenStreetMap), vertaler zonder internet, bestanden rechtstreeks op de USB-stick en een stroomalarm. Mapnamen in het Engels.
 - 1.7: eigen nood- en EHBO-kaarten per land.
 - 1.6: landkeuze voor 11 landen, los van de taal. Website via GitHub Pages.
@@ -48,6 +49,7 @@
 
 ### Done
 
+- 1.10: nine extra first-aid cards (NHS and European guidelines 2025) and seven drawings.
 - 1.9: street maps of 44 countries (OpenStreetMap), offline translator, downloads directly to the USB stick and a power cut alarm. Folder names in English.
 - 1.7: country-specific emergency and first-aid cards.
 - 1.6: country selection for 11 countries, separate from language. Website through GitHub Pages.

@@ -17,7 +17,7 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/emergency-compass/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.9.0"));
+assert.ok(h.includes("noodkompas-offline-1.10.0"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls.map("));
@@ -39,7 +39,7 @@ for(const c of Object.keys(H.talen)){assert.equal(H.talen[c].t.length,41);assert
 const PD=JSON.parse(lees('translations/bestanden.json'));for(const [tl,ns] of Object.entries(PD))for(const n of Object.values(ns)){const x=lees(n);assert.ok(worker.includes("'./"+n+"'"));assert.ok(x.includes('<html lang="'+tl+'"'));assert.ok(lees(tl==='nl'?'START.html':'START.'+tl+'.html').includes('href="'+n+'"'),n);for(const m of x.matchAll(/<script src="([^"]+)"/g)){new vm.Script(lees(m[1]));assert.ok(worker.includes('./'+m[1])||m[1]==='tools/vertaalmotor.js',m[1])}for(const m of x.matchAll(/data-t="(\\d+)"/g))assert.ok(+m[1]<41)}
 for(const l of ['NL','BE','DE','LU','FR','ES','PL','DK','SE']){let d;vm.runInNewContext(lees('places/'+l+'.js'),{ZD:(a,b)=>{assert.equal(a,l);d=b}});assert.ok(d.p.length>400&&[0,1,2].every(k=>d.i.some(x=>x[0]===k)),l)}
 const vj=JSON.parse(lees('versie.json'));const goed=new RegExp(/GOED=\/(.*?)\/;/.exec(lees('tools/stick.js'))[1]);assert.deepEqual(Object.keys(vj.bestanden).filter(f=>!goed.test(f)),[]);assert.ok(h.includes("VERSIE='"+vj.versie+"'")&&worker.includes("'"+vj.versie+"'"));const {createHash}=await import('node:crypto');for(const [f,[s]] of Object.entries(vj.bestanden))assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+f,import.meta.url))).digest('hex'),s,f);
-assert.equal((h.match(/class="tek"/g)||[]).length,13);assert.equal((h.match(/<tr>/g)||[]).length,13);assert.ok(lees('tools/kluis.js').includes('iterations:600000'));
+assert.equal((h.match(/class="tek"/g)||[]).length,20);assert.equal((h.match(/<tr>/g)||[]).length,13);assert.ok(lees('tools/kluis.js').includes('iterations:600000'));
 const LL=JSON.parse(lees('translations/landen.json'));for(const c of Object.keys(LL.t)){assert.equal(Object.values(LL.t[c]).filter(Boolean).length,22);const x=lees(c==='nl'?'START.html':'START.'+c+'.html');assert.ok(x.includes('id="landkeus"')&&x.includes(LL.t[c].noot));for(const k in LL.land)assert.ok(x.includes('<option value="'+k+'">'+LL.namen[c][k]))}
 assert.equal((lees('sitemap.xml').match(/<url>/g)||[]).length,9);
 const KK=JSON.parse(lees('translations/kaarten.json'));for(const c of Object.keys(LL.t))assert.equal(Object.keys(KK.tekst[c]).length,Object.keys(KK.tekst.nl).length);for(const [c,ks] of Object.entries(KK.land)){assert.ok(LL.land[c]);for(const [i,k] of Object.entries(ks))assert.ok(+i<30&&/^https:/.test(k.u),c+i)}

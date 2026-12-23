@@ -12,7 +12,7 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 
 - **Ülkenizi dilden bağımsız seçin:** 11 ülke için acil numaralar, sağlık hizmetleri, gaz, elektrik ve uyarılar: Hollanda, Türkiye, Almanya, Belçika, Fransa, İspanya, Polonya, Ukrayna, Birleşik Krallık, Avusturya ve İsviçre. ✓ işaretli kartlar o ülkeden bir kaynakla karşılaştırıldı. ⚠ işaretli kartlar henüz kontrol edilmedi ve Hollanda kuralına dayanır.
 - 15 acil durum kartı: elektrik kesintisi, karbonmonoksit, yangın, fırtına, siren, tahliye, 112'ye ulaşılamaması ve diğerleri.
-- 15 ilk yardım kartı, 10'u çizimli: canlandırma, solunum yolu tıkanması, inme, zehirlenme ve diğerleri.
+- 24 ilk yardım kartı, 17'si çizimli: canlandırma, solunum yolu tıkanması, inme, zehirlenme ve diğerleri.
 - Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
 - PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`LANGUAGES.html`).
 - `HARITA.tr.html`: GPS konumunuzla harita. Avrupa ve Hollanda genel haritası hazırdır. 44 Avrupa ülkesinin sokaklarını, binalarını ve hastanelerini ülke, bölge veya ekran alanı olarak ekleyebilirsiniz (OpenStreetMap).

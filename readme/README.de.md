@@ -12,7 +12,7 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 
 - **Land unabhängig von der Sprache wählen:** Notrufnummern, medizinische Hilfe, Gas, Strom und Warnungen für 11 Länder: Niederlande, Türkei, Deutschland, Belgien, Frankreich, Spanien, Polen, Ukraine, Vereinigtes Königreich, Österreich und Schweiz. Karten mit ✓ wurden mit einer Quelle aus dem Land verglichen. Karten mit ⚠ sind noch nicht geprüft und folgen der niederländischen Richtlinie.
 - 15 Notfallkarten, von Stromausfall, Kohlenmonoxid und Brand bis Sturm, Sirene, Evakuierung und nicht erreichbarem Notruf 112.
-- 15 Erste-Hilfe-Karten, 10 davon mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Schlaganfall und Vergiftung.
+- 24 Erste-Hilfe-Karten, 17 davon mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Schlaganfall und Vergiftung.
 - Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
 - Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`LANGUAGES.html`).
 - `KARTE.de.html`: Karte mit Ihrer GPS-Position. Eine Übersicht von Europa und den Niederlanden ist enthalten. Straßen, Gebäude und Krankenhäuser von 44 europäischen Ländern laden Sie je Land, Region oder Bildausschnitt (OpenStreetMap).

@@ -12,7 +12,7 @@ Un guide d'urgence en plusieurs langues que vous gardez vous-même. Il fonctionn
 
 - **Choisissez votre pays, indépendamment de la langue :** numéros d'urgence, soins, gaz, électricité et alertes pour 11 pays : Pays-Bas, Turquie, Allemagne, Belgique, France, Espagne, Pologne, Ukraine, Royaume-Uni, Autriche et Suisse. Les fiches ✓ ont été comparées à une source du pays. Les fiches ⚠ ne sont pas encore vérifiées et suivent la consigne néerlandaise.
 - 15 fiches d'urgence : panne d'électricité, monoxyde de carbone, incendie, tempête, sirène, évacuation, 112 injoignable, etc.
-- 15 fiches de premiers secours, dont 10 avec dessins : réanimation, étouffement, AVC, intoxication, etc.
+- 24 fiches de premiers secours, dont 17 avec dessins : réanimation, étouffement, AVC, intoxication, etc.
 - Recherche, calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence à remplir. Pour les Pays-Bas, aussi les radios d'urgence avec leur fréquence FM.
 - Le guide complet avec PDF en 8 langues, et des informations d'urgence courtes dans 24 autres (`LANGUAGES.html`).
 - `CARTE.fr.html` : carte avec votre position GPS. Une vue d'ensemble de l'Europe et des Pays-Bas est incluse. Les rues, bâtiments et hôpitaux de 44 pays européens s'ajoutent par pays, région ou zone affichée (OpenStreetMap).
