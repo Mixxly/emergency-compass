@@ -4,6 +4,8 @@
 
 ## English
 
+1.13.0 — 23 December 2026. Drawings on all 41 cards, new cards for broken bones and eye injuries, 20 guides with sources, ten more translator languages (18 in total), a menu in 25 more languages and a recommended package on `FILL-STICK.html`.
+
 1.12.0 — 23 December 2026. Car navigation (trial): with internet through routing.openstreetmap.de, without internet on the device, up to 50 km. Roundabout exits are announced. Share the whole guide over Wi-Fi with Kiwix (`emergency-compass.zim`).
 
 1.11.0 — 23 December 2026. Spoken offline navigation for walking and cycling up to 25 km, on the map page. Share button for the PDF.
@@ -37,6 +39,8 @@
 1.2.0 — 22 December 2026. New emergency cards (carbon monoxide, 112 unreachable), more first aid, a fill-in emergency plan, 32 languages and the map of the Netherlands included. All cmd and PowerShell files replaced by ordinary download links.
 
 ## Nederlands
+
+1.13.0 — 23 december 2026. Tekeningen bij alle 41 kaarten, nieuwe kaarten voor botbreuk en oogletsel, 20 gidsen met bron, tien extra vertaaltalen (18 in totaal), een menu in 25 extra talen en een aanbevolen pakket op `STICK-VULLEN.nl.html`.
 
 1.12.0 — 23 december 2026. Navigatie voor de auto (proef): met internet via routing.openstreetmap.de, zonder internet op het toestel, tot 50 km. Afslagen op rotondes worden genoemd. De hele gids delen via wifi met Kiwix (`emergency-compass.zim`).
 

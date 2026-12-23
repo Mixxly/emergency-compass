@@ -30,9 +30,14 @@ P['UPDATE'] = (u(2, 'h1', ' id="titel"'), 'bijwerken', f'''<section class="panel
 w = lambda i, tag='span', x='': f'<{tag}{x} data-w="{i}"></{tag}>'
 wveld = lambda i, inp: f'<label>{w(i)}{inp}</label>'
 P['TRANSLATOR'] = (w(0, 'h1', ' id="titel"'), 'vertaler', f'''<p>{w(1)}</p><section class="panel"><form id="vorm"><div class="fieldrow">{wveld(2, '<select id="van"></select>')}{wveld(3, '<select id="naar"></select>')}</div><div><button type="button" id="wissel" aria-label="⇄">⇄</button></div>{wveld(4, '<textarea id="tekst" rows="4" maxlength="5000"></textarea>')}<div class="tools">{w(5, 'button', ' id="vertaal" class="primary"')}{w(8, 'button', ' type="button" id="haal" hidden')}</div></form><p id="melding" role="status"></p><progress id="balk" max="100" value="0" aria-labelledby="melding" hidden></progress><div id="uit" hidden><pre id="resultaat"></pre>{w(6, 'button', ' type="button" id="toon"')}</div></section><br><div class="alert"><p>{w(9)}</p></div><p class="small">Bergamot · Firefox Translations (Mozilla), MPL-2.0</p><dialog id="groot"><p id="grootzin"></p></dialog>''', '')
-P['FILL-STICK'] = (w(12, 'h1', ' id="titel"'), 'vullen', f'''<p>{w(13)}</p><section class="panel"><div class="tools">{w(14, 'button', ' type="button" id="kies"')}{w(15, 'button', ' type="button" id="start" class="primary" disabled')}{w(19, 'button', ' type="button" id="stop" hidden')}</div><p id="totaal"></p><p id="melding" role="status"></p><progress id="balk" max="100" value="0" aria-labelledby="melding" hidden></progress><p class="small">{w(17)}</p></section><br><div id="lijst"></div>''', '')
+P['FILL-STICK'] = (w(12, 'h1', ' id="titel"'), 'vullen', f'''<p>{w(13)}</p><section class="panel"><div class="tools">{w(14, 'button', ' type="button" id="kies"')}{w(15, 'button', ' type="button" id="start" class="primary" disabled')}{w(19, 'button', ' type="button" id="stop" hidden')}</div><div class="tools">{w(87, 'button', ' type="button" id="pakket"')}</div><p class="small">{w(88)}</p><p id="totaal"></p><p id="melding" role="status"></p><progress id="balk" max="100" value="0" aria-labelledby="melding" hidden></progress><p class="small">{w(17)}</p></section><br><div id="lijst"></div>''', '')
 P['POWER-ALARM'] = (w(22, 'h1', ' id="titel"'), 'stroom', f'''<p>{w(23)}</p><section class="panel"><p id="stand" role="status"></p><div class="tools">{w(24, 'button', ' type="button" id="knop" class="primary"')}{w(31, 'button', ' type="button" id="test"')}</div><p id="melding" role="status"></p><p class="small">{w(30)}</p><ul id="log"></ul></section>''', '')
 P['SHARE-WIFI'] = (w(72, 'h1', ' id="titel"'), 'wifi', f'''<p>{w(73)}</p><section class="panel">{w(74, 'h2')}<ol><li><a href="https://raw.githubusercontent.com/Mixxly/emergency-compass/downloads/emergency-compass.zim" download data-w="75"></a></li><li><a href="https://get.kiwix.org/solutions/applications/kiwix-reader/" data-w="76"></a></li>{w(77, 'li')}</ol></section><br><section class="panel">{w(78, 'h2')}<ol>{w(79, 'li')}{w(80, 'li')}{w(81, 'li')}{w(82, 'li')}</ol></section><br><p class="small">{w(83)}</p>''', '')
+GIDS = json.loads((ROOT/'translations/gidsen.json').read_text(encoding='utf-8'))
+P['GUIDES'] = (w(85, 'h1', ' id="titel"'), 'wifi', f'''<p>{w(86)}</p>@@GIDS@@<br><div class="alert"><p>112</p></div>''', '')
+def gidsen(c):
+    e = lambda t: t.replace('&', '&amp;').replace('<', '&lt;')
+    return '<nav class="tools" aria-labelledby="titel">'+''.join(f'<a class="button" href="#g-{g["id"]}">{g["icon"]} {e(g["titel"][c])}</a>' for g in GIDS)+'</nav><br>'+''.join(f'<section class="panel" id="g-{g["id"]}"><h2>{g["icon"]} {e(g["titel"][c])}</h2><ol>'+''.join(f'<li>{e(s[c])}</li>' for s in g['stap'])+f'</ol><p class="small">{H["talen"][c]["w"][89]}: <a href="{g["url"]}">{g["bron"]}</a></p></section><br>' for g in GIDS)
 def pagina(naam, c):
     kop, js, body, _ = P[naam]
     kaart = naam == 'MAP'
@@ -50,6 +55,7 @@ def pagina(naam, c):
 '''
 def vul(s, c):
     # Zet de tekst er ook zonder JavaScript in de juiste taal in.
+    s = s.replace('@@GIDS@@', gidsen(c))
     s = s.replace('@@UPDATE@@', BESTAND[c]['UPDATE'])
     s = re.sub(r'(data-([tkuw])="(\d+)"[^>]*>)(?=</)', lambda m: m[1]+H['talen'][c][m[2]][int(m[3])].replace('&', '&amp;').replace('<', '&lt;'), s)
     return s.replace('@@TITEL@@', re.search(r'<h1[^>]*>([^<]*)', s)[1])

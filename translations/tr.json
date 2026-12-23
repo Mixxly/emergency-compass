@@ -263,7 +263,7 @@
  "Bijwerken": "Güncelle",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "İnternet varsa START.html açılırken GitHub'da yeni sürüm olup olmadığına bakar. Kişisel veri gönderilmez.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Güncelleniyor. Belleği bilgisayarda bırakın.",
- "Versie 1.12.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Sürüm 1.12.0, 23 Aralık 2026. Açık kaynaklı çevrimdışı rehber. Özetler Hollanda'nın kamuya açık acil durum bilgilerine ve ilk yardım kaynaklarına dayanır. Kaynak bağlantıları internet gerektirir ve çoğu Felemenkçedir. Gerçek bir afette güncel talimatlara uyun.",
+ "Versie 1.13.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Sürüm 1.13.0, 23 Aralık 2026. Açık kaynaklı çevrimdışı rehber. Özetler Hollanda'nın kamuya açık acil durum bilgilerine ve ilk yardım kaynaklarına dayanır. Kaynak bağlantıları internet gerektirir ve çoğu Felemenkçedir. Gerçek bir afette güncel talimatlara uyun.",
  "🌐 Vertaler": "🌐 Çevirmen",
  "💾 Stick vullen": "💾 USB belleği doldur",
  "🔋 Stroomalarm": "🔋 Elektrik kesintisi alarmı",
@@ -314,5 +314,18 @@
  "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Mavi sprey: düzelene kadar 30–60 saniyede 1 püskürtme, en fazla 10. Kendi astım planı farklıysa plana uyun.",
  "📤 Deel de noodgids": "📤 Rehberi paylaş",
  "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "PDF’yi yakındaki bir telefona gönderin; örneğin AirDrop veya Quick Share ile. İnternetsiz çalışır.",
- "📶 Delen via wifi": "📶 Wi-Fi ile paylaş"
+ "📶 Delen via wifi": "📶 Wi-Fi ile paylaş",
+ "Botbreuk of ernstige kneuzing": "Kırık veya ağır burkulma",
+ "Bel 112 bij een gebroken been, heup of rug, als je bot ziet, of als de persoon niet te verplaatsen is zonder veel pijn.": "Bacak, kalça veya sırt kırığında, kemik görünüyorsa ya da kişi çok ağrı olmadan taşınamıyorsa 112’yi arayın.",
+ "Laat het lichaamsdeel zoals het ligt. Probeer het niet recht te zetten.": "Uzvu olduğu gibi bırakın. Düzeltmeye çalışmayın.",
+ "Arm of pols: steun hem met een handdoek of doek als mitella. Been: leg er opgerolde dekens naast.": "Kol veya bilek: havluyu askı gibi kullanıp destekleyin. Bacak: yanlarına rulo battaniye koyun.",
+ "Bloedt het? Dek de wond af en druk ernaast, niet op het bot.": "Kanıyor mu? Yarayı örtüp kemiğe değil yanına bastırın.",
+ "Geef niets te eten of te drinken. Misschien is een operatie nodig.": "Yiyecek içecek vermeyin. Ameliyat gerekebilir.",
+ "Iets in het oog": "Göze bir şey kaçması",
+ "Bijtende stof, zoals gootsteenontstopper of bleekmiddel? Spoel meteen minstens 20 minuten met veel lauw, schoon water. Bel intussen 112.": "Lavabo açıcı veya çamaşır suyu gibi yakıcı madde mi? Hemen bol ılık temiz suyla en az 20 dakika yıkayın. Bu sırada 112’yi arayın.",
+ "Houd het oog open. Laat het water van de neus naar buiten lopen, zodat het niet in het andere oog komt.": "Gözü açık tutun. Diğer göze gitmesin diye su burundan dışa doğru aksın.",
+ "Steekt er iets in het oog? Laat het zitten, wrijf niet en bel 112.": "Göze bir şey mi saplandı? Çıkarmayın, ovmayın, 112’yi arayın.",
+ "Stofje of zand? Niet wrijven. Spoel met schoon water.": "Toz veya kum mu? Ovmayın. Temiz suyla yıkayın.",
+ "Ga dezelfde dag naar een arts als je slechter ziet, het oog pijn blijft doen of er bloed of pus uit komt. Neem de verpakking van de stof mee.": "Görme bozulursa, ağrı sürerse veya kan ya da irin gelirse aynı gün doktora gidin. Maddenin ambalajını götürün.",
+ "📖 Gidsen": "📖 Kılavuzlar"
 }

@@ -12,13 +12,14 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 
 - **Ülkenizi dilden bağımsız seçin:** 11 ülke için acil numaralar, sağlık hizmetleri, gaz, elektrik ve uyarılar: Hollanda, Türkiye, Almanya, Belçika, Fransa, İspanya, Polonya, Ukrayna, Birleşik Krallık, Avusturya ve İsviçre. ✓ işaretli kartlar o ülkeden bir kaynakla karşılaştırıldı. ⚠ işaretli kartlar henüz kontrol edilmedi ve Hollanda kuralına dayanır.
 - 15 acil durum kartı: elektrik kesintisi, karbonmonoksit, yangın, fırtına, siren, tahliye, 112'ye ulaşılamaması ve diğerleri.
-- 24 ilk yardım kartı, 17'si çizimli: canlandırma, solunum yolu tıkanması, inme, zehirlenme ve diğerleri.
+- Çizimli 26 ilk yardım kartı: canlandırma, solunum yolu tıkanması, kırık, inme, zehirlenme ve diğerleri. 41 kartın hepsinde çizim var.
+- `KILAVUZLAR.tr.html`: uzun süren acil durum için 20 kısa kılavuz: su arıtma, sıcak kalma, susuz tuvalet, radyasyon ve ilaçlar; kaynaklı.
 - Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
-- PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`LANGUAGES.html`).
+- PDF’li tam rehber 8 dilde. 25 başka dilde kısa acil bilgi ve menü (`LANGUAGES.html`). Araçlar o zaman İngilizce açılır.
 - `HARITA.tr.html`: GPS konumunuzla harita. Avrupa ve Hollanda genel haritası hazırdır. 44 Avrupa ülkesinin sokaklarını, binalarını ve hastanelerini ülke, bölge veya ekran alanı olarak ekleyebilirsiniz (OpenStreetMap).
 - `HARITA.tr.html` üzerinde rota: internetsiz sesli yönergeler, yürüyüş ve bisiklette 25 km’ye kadar. Araba 50 km’ye kadar denemedir: internetsiz dönüş yasakları eksiktir. İnternet varken, kapatmazsanız araba rotasını routing.openstreetmap.de hesaplar; bu hizmet o zaman başlangıcı ve varışı görür.
 - `USB-DOLDUR.tr.html`: haritaları, çevirmeni ve kitapları ilerleme çubuğuyla doğrudan USB belleğe koyar (bilgisayarda Chrome veya Edge).
-- `CEVIRMEN.tr.html`: dil başına bir kez 30–52 MB indirdikten sonra 8 dil arasında internetsiz metin çevirir. Çeviri, özellikle tıbbi sözcüklerde yanlış olabilir.
+- `CEVIRMEN.tr.html`: dil başına bir kez 30–53 MB indirdikten sonra 18 dil arasında internetsiz metin çevirir. Çeviri, özellikle tıbbi sözcüklerde yanlış olabilir.
 - `ELEKTRIK-ALARMI.tr.html`: şarja takılı bir dizüstünde (Chrome veya Edge) elektrik kesilince alarm çalar.
 - Başlangıç sayfasındaki paylaş düğmesi: PDF’yi AirDrop veya Quick Share gibi bir yolla yakındaki telefona gönderir, internetsiz de.
 - `WIFI-PAYLAS.tr.html`: ücretsiz Kiwix uygulamasıyla tüm rehberi kendi Wi-Fi’niz üzerinden internetsiz paylaşın. Alıcıya yalnızca tarayıcı gerekir.

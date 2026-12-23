@@ -1,0 +1,1502 @@
+[
+ {
+  "id": "water",
+  "icon": "💧",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/water-emergency/about/",
+  "titel": {
+   "nl": "Water veilig maken",
+   "en": "Make water safe",
+   "de": "Wasser sicher machen",
+   "fr": "Rendre l’eau potable",
+   "es": "Hacer segura el agua",
+   "pl": "Bezpieczna woda",
+   "uk": "Безпечна вода",
+   "tr": "Suyu güvenli hale getirme"
+  },
+  "stap": [
+   {
+    "nl": "Flessenwater is het veiligst. Heb je dat niet, dan is koken de beste manier om ziektekiemen te doden.",
+    "en": "Bottled water is safest. If you have none, boiling is the best way to kill germs.",
+    "de": "Flaschenwasser ist am sichersten. Sonst tötet Abkochen Keime am besten.",
+    "fr": "L’eau en bouteille est la plus sûre. Sinon, faire bouillir est le meilleur moyen de tuer les microbes.",
+    "es": "El agua embotellada es la más segura. Si no hay, hervir es la mejor forma de matar gérmenes.",
+    "pl": "Najbezpieczniejsza jest woda butelkowana. Jeśli jej nie masz, najlepiej zabija zarazki gotowanie.",
+    "uk": "Найбезпечніша вода — бутильована. Якщо її немає, найкраще вбиває мікроби кип’ятіння.",
+    "tr": "En güvenlisi şişe suyudur. Yoksa mikropları öldürmenin en iyi yolu kaynatmaktır."
+   },
+   {
+    "nl": "Is het water troebel? Laat het bezinken of giet het door een schone doek. Gebruik het heldere water.",
+    "en": "Is the water cloudy? Let it settle or pour it through a clean cloth. Use the clear water.",
+    "de": "Ist das Wasser trüb? Lass es absetzen oder gieß es durch ein sauberes Tuch. Nimm das klare Wasser.",
+    "fr": "L’eau est trouble ? Laissez-la reposer ou filtrez-la dans un linge propre. Prenez l’eau claire.",
+    "es": "¿El agua está turbia? Déjala reposar o fíltrala con un paño limpio. Usa el agua clara.",
+    "pl": "Woda jest mętna? Odstaw ją lub przelej przez czystą ściereczkę. Użyj czystej wody.",
+    "uk": "Вода каламутна? Дайте їй відстоятися або процідіть крізь чисту тканину. Беріть прозору воду.",
+    "tr": "Su bulanık mı? Bekletin veya temiz bezden süzün. Berrak suyu kullanın."
+   },
+   {
+    "nl": "Laat het water minstens 1 minuut flink doorkoken, boven 2000 meter hoogte 3 minuten. Noemt je overheid een langere tijd, volg die dan.",
+    "en": "Keep the water at a rolling boil for at least 1 minute, or 3 minutes above 2,000 metres. If your government advises longer, follow that.",
+    "de": "Lass das Wasser mindestens 1 Minute sprudelnd kochen, über 2000 Meter Höhe 3 Minuten. Nennen die Behörden mehr, halte dich daran.",
+    "fr": "Faites bouillir à gros bouillons au moins 1 minute, 3 minutes au-dessus de 2 000 mètres. Si les autorités demandent plus, suivez-les.",
+    "es": "Hierve el agua a borbotones al menos 1 minuto, 3 minutos por encima de 2000 metros. Si las autoridades piden más, síguelas.",
+    "pl": "Gotuj wodę mocno co najmniej 1 minutę, powyżej 2000 metrów 3 minuty. Jeśli władze zalecają dłużej, zastosuj się.",
+    "uk": "Кип’ятіть воду на сильному вогні щонайменше 1 хвилину, вище 2000 метрів — 3 хвилини. Якщо влада радить довше, дотримуйтеся.",
+    "tr": "Suyu en az 1 dakika fokurdatarak kaynatın; 2000 metrenin üstünde 3 dakika. Yetkililer daha uzun süre derse ona uyun."
+   },
+   {
+    "nl": "Kun je niet koken? Gebruik bleekmiddel zonder geur of toevoegingen, met 5 tot 9% natriumhypochloriet: 2 druppels per liter helder water, 4 bij troebel of heel koud water. Roer en wacht 30 minuten.",
+    "en": "Cannot boil? Use unscented bleach without additives, with 5 to 9% sodium hypochlorite: 2 drops per litre of clear water, 4 if it is cloudy or very cold. Stir and wait 30 minutes.",
+    "de": "Kein Abkochen möglich? Nimm Bleichmittel ohne Duft und Zusätze mit 5 bis 9 % Natriumhypochlorit: 2 Tropfen je Liter klares Wasser, 4 bei trübem oder sehr kaltem. Umrühren, 30 Minuten warten.",
+    "fr": "Impossible de faire bouillir ? Prenez de l’eau de Javel sans parfum ni additif, à 5–9 % d’hypochlorite de sodium : 2 gouttes par litre d’eau claire, 4 si elle est trouble ou très froide. Remuez et attendez 30 minutes.",
+    "es": "¿No puedes hervir? Usa lejía sin perfume ni aditivos, con 5 a 9 % de hipoclorito de sodio: 2 gotas por litro de agua clara, 4 si está turbia o muy fría. Remueve y espera 30 minutos.",
+    "pl": "Nie możesz gotować? Użyj wybielacza bez zapachu i dodatków, z 5–9% podchlorynu sodu: 2 krople na litr czystej wody, 4 przy mętnej lub bardzo zimnej. Zamieszaj i odczekaj 30 minut.",
+    "uk": "Не можете кип’ятити? Візьміть відбілювач без запаху й добавок, 5–9 % гіпохлориту натрію: 2 краплі на літр прозорої води, 4 — якщо каламутна або дуже холодна. Розмішайте й зачекайте 30 хвилин.",
+    "tr": "Kaynatamıyor musunuz? Kokusuz ve katkısız, %5–9 sodyum hipokloritli çamaşır suyu kullanın: berrak suyun litresine 2 damla, bulanık veya çok soğuksa 4 damla. Karıştırıp 30 dakika bekleyin."
+   },
+   {
+    "nl": "Ruikt het water naar brandstof of chemicaliën? Niet gebruiken. Koken en bleekmiddel halen die er niet uit.",
+    "en": "Does the water smell of fuel or chemicals? Do not use it. Boiling and bleach do not remove them.",
+    "de": "Riecht das Wasser nach Kraftstoff oder Chemikalien? Nicht verwenden. Abkochen und Bleichmittel entfernen sie nicht.",
+    "fr": "L’eau sent le carburant ou un produit chimique ? Ne l’utilisez pas. Ni l’ébullition ni la Javel ne les enlèvent.",
+    "es": "¿El agua huele a combustible o productos químicos? No la uses. Hervir o echar lejía no los elimina.",
+    "pl": "Woda pachnie paliwem lub chemią? Nie używaj jej. Gotowanie ani wybielacz tego nie usuną.",
+    "uk": "Вода пахне пальним або хімікатами? Не використовуйте її. Кип’ятіння й відбілювач їх не усувають.",
+    "tr": "Su yakıt veya kimyasal mı kokuyor? Kullanmayın. Kaynatmak ve çamaşır suyu bunları gidermez."
+   },
+   {
+    "nl": "Bewaar het in een schone fles of jerrycan met deksel.",
+    "en": "Store it in a clean, closed bottle or jerrycan.",
+    "de": "Bewahre es in einer sauberen, verschlossenen Flasche oder einem Kanister auf.",
+    "fr": "Conservez-la dans une bouteille ou un bidon propre et fermé.",
+    "es": "Guárdala en una botella o bidón limpio y cerrado.",
+    "pl": "Przechowuj ją w czystej, zamkniętej butelce lub kanistrze.",
+    "uk": "Зберігайте її в чистій закритій пляшці чи каністрі.",
+    "tr": "Temiz, kapalı bir şişe veya bidonda saklayın."
+   }
+  ]
+ },
+ {
+  "id": "eten",
+  "icon": "🥫",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/food-safety/foods/keep-food-safe-after-emergency.html",
+  "titel": {
+   "nl": "Eten bewaren zonder stroom",
+   "en": "Keeping food without power",
+   "de": "Essen ohne Strom lagern",
+   "fr": "Garder les aliments sans courant",
+   "es": "Conservar comida sin luz",
+   "pl": "Żywność bez prądu",
+   "uk": "Їжа без світла",
+   "tr": "Elektriksiz yiyecek saklama"
+  },
+  "stap": [
+   {
+    "nl": "Houd koelkast en vriezer dicht. Schrijf op hoe laat de stroom uitviel.",
+    "en": "Keep the fridge and freezer closed. Write down when the power went out.",
+    "de": "Lass Kühlschrank und Gefrierfach zu. Notier, wann der Strom ausfiel.",
+    "fr": "Gardez le réfrigérateur et le congélateur fermés. Notez l’heure de la coupure.",
+    "es": "Mantén cerrados la nevera y el congelador. Apunta a qué hora se fue la luz.",
+    "pl": "Nie otwieraj lodówki ani zamrażarki. Zapisz, kiedy zabrakło prądu.",
+    "uk": "Не відкривайте холодильник і морозильник. Запишіть, коли зникло світло.",
+    "tr": "Buzdolabını ve dondurucuyu kapalı tutun. Elektriğin kesildiği saati yazın."
+   },
+   {
+    "nl": "Dicht blijft eten veilig: tot 4 uur in de koelkast, 48 uur in een volle vriezer, 24 uur in een halfvolle.",
+    "en": "Kept closed, food stays safe up to 4 hours in the fridge, 48 hours in a full freezer, 24 hours in a half-full one.",
+    "de": "Geschlossen bleibt Essen sicher: bis 4 Stunden im Kühlschrank, 48 Stunden im vollen, 24 Stunden im halb vollen Gefrierfach.",
+    "fr": "Fermés, les aliments restent sûrs 4 heures au réfrigérateur, 48 heures dans un congélateur plein, 24 heures s’il est à moitié plein.",
+    "es": "Cerrados, la comida aguanta hasta 4 horas en la nevera, 48 horas en un congelador lleno y 24 horas si está medio lleno.",
+    "pl": "Zamknięte utrzymują bezpieczną żywność: do 4 godzin w lodówce, 48 godzin w pełnej zamrażarce, 24 godziny w pełnej do połowy.",
+    "uk": "Якщо не відкривати, їжа безпечна до 4 годин у холодильнику, 48 годин у повному морозильнику, 24 години в напівповному.",
+    "tr": "Kapalı kalırsa yiyecek buzdolabında 4 saate, dolu dondurucuda 48 saate, yarı dolu dondurucuda 24 saate kadar güvenlidir."
+   },
+   {
+    "nl": "Eet eerst wat in de koelkast ligt, daarna uit de vriezer en als laatste de houdbare voorraad.",
+    "en": "Eat what is in the fridge first, then the freezer, and the long-life food last.",
+    "de": "Iss zuerst aus dem Kühlschrank, dann aus dem Gefrierfach und zuletzt die haltbaren Vorräte.",
+    "fr": "Mangez d’abord ce qui est au réfrigérateur, puis au congélateur, et enfin les réserves longue durée.",
+    "es": "Come primero lo de la nevera, luego lo del congelador y al final las reservas de larga duración.",
+    "pl": "Najpierw jedz z lodówki, potem z zamrażarki, a na końcu trwałe zapasy.",
+    "uk": "Спершу їжте те, що в холодильнику, потім із морозильника, а тривалі запаси — в кінці.",
+    "tr": "Önce buzdolabındakileri, sonra dondurucudakileri, en son uzun ömürlü yiyecekleri yiyin."
+   },
+   {
+    "nl": "Koelkast langer dan 4 uur uit? Gooi vlees, vis, eieren, melk en restjes weg.",
+    "en": "Fridge off for more than 4 hours? Throw away meat, fish, eggs, milk and leftovers.",
+    "de": "Kühlschrank über 4 Stunden aus? Wirf Fleisch, Fisch, Eier, Milch und Reste weg.",
+    "fr": "Réfrigérateur arrêté plus de 4 heures ? Jetez viande, poisson, œufs, lait et restes.",
+    "es": "¿Más de 4 horas sin nevera? Tira carne, pescado, huevos, leche y sobras.",
+    "pl": "Lodówka nie działa ponad 4 godziny? Wyrzuć mięso, ryby, jajka, mleko i resztki.",
+    "uk": "Холодильник не працює понад 4 години? Викиньте м’ясо, рибу, яйця, молоко й залишки їжі.",
+    "tr": "Buzdolabı 4 saatten uzun kapalı mı kaldı? Et, balık, yumurta, süt ve artıkları atın."
+   },
+   {
+    "nl": "Zitten er nog ijskristallen in, dan mag je het weer invriezen of koken.",
+    "en": "If it still contains ice crystals, you can refreeze or cook it.",
+    "de": "Sind noch Eiskristalle darin, darfst du es wieder einfrieren oder kochen.",
+    "fr": "S’il reste des cristaux de glace, vous pouvez recongeler ou cuire.",
+    "es": "Si aún tiene cristales de hielo, puedes volver a congelarlo o cocinarlo.",
+    "pl": "Jeśli są w niej jeszcze kryształki lodu, możesz ją znów zamrozić lub ugotować.",
+    "uk": "Якщо в продукті ще є кристалики льоду, його можна знову заморозити або приготувати.",
+    "tr": "İçinde hâlâ buz kristali varsa yeniden dondurabilir veya pişirebilirsiniz."
+   },
+   {
+    "nl": "Twijfel je? Gooi het weg. Proef niet om te kijken of het nog goed is.",
+    "en": "In doubt? Throw it out. Never taste food to check if it is safe.",
+    "de": "Unsicher? Wegwerfen. Probier nicht, ob es noch gut ist.",
+    "fr": "Un doute ? Jetez. Ne goûtez jamais pour vérifier.",
+    "es": "¿Dudas? Tíralo. No lo pruebes para comprobarlo.",
+    "pl": "Masz wątpliwości? Wyrzuć. Nie próbuj, czy jest dobre.",
+    "uk": "Сумніваєтеся? Викиньте. Не куштуйте, щоб перевірити.",
+    "tr": "Emin değil misiniz? Atın. Güvenli mi diye tadına bakmayın."
+   }
+  ]
+ },
+ {
+  "id": "koken",
+  "icon": "🔥",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/natural-disasters/psa-toolkit/avoiding-carbon-monoxide-poisoning.html",
+  "titel": {
+   "nl": "Koken en stroom maken zonder gevaar",
+   "en": "Cooking and generators without danger",
+   "de": "Sicher kochen und Strom erzeugen",
+   "fr": "Cuisiner et utiliser un groupe sans danger",
+   "es": "Cocinar y usar un generador sin peligro",
+   "pl": "Bezpieczne gotowanie i agregat",
+   "uk": "Готування й генератор без небезпеки",
+   "tr": "Tehlikesiz pişirme ve jeneratör"
+  },
+  "stap": [
+   {
+    "nl": "Gebruik een barbecue, campingbrander of aggregaat nooit binnen. Ook niet in een tent, garage, schuur of kelder. Je kunt sterven door koolmonoxide.",
+    "en": "Never use a barbecue, camping stove or generator indoors. Not in a tent, garage, shed or basement either. Carbon monoxide can kill you.",
+    "de": "Benutze Grill, Campingkocher oder Stromerzeuger nie drinnen. Auch nicht in Zelt, Garage, Schuppen oder Keller. Kohlenmonoxid kann töten.",
+    "fr": "N’utilisez jamais un barbecue, un réchaud ou un groupe électrogène à l’intérieur. Ni dans une tente, un garage, un abri ou une cave. Le monoxyde de carbone peut tuer.",
+    "es": "Nunca uses una barbacoa, un hornillo o un generador dentro. Tampoco en una tienda, garaje, cobertizo o sótano. El monóxido de carbono puede matar.",
+    "pl": "Nigdy nie używaj grilla, kuchenki turystycznej ani agregatu w pomieszczeniu. Także w namiocie, garażu, szopie czy piwnicy. Tlenek węgla może zabić.",
+    "uk": "Ніколи не користуйтеся грилем, туристичним пальником чи генератором у приміщенні. Також у наметі, гаражі, сараї чи підвалі. Чадний газ може вбити.",
+    "tr": "Mangal, kamp ocağı veya jeneratörü asla içeride kullanmayın. Çadır, garaj, kulübe veya bodrumda da. Karbonmonoksit öldürebilir."
+   },
+   {
+    "nl": "Zet een aggregaat buiten, minstens 6 meter van ramen, deuren en roosters.",
+    "en": "Put a generator outside, at least 6 metres from windows, doors and vents.",
+    "de": "Stell den Stromerzeuger draußen auf, mindestens 6 Meter von Fenstern, Türen und Lüftungen entfernt.",
+    "fr": "Placez le groupe dehors, à au moins 6 mètres des fenêtres, portes et aérations.",
+    "es": "Pon el generador fuera, al menos a 6 metros de ventanas, puertas y rejillas.",
+    "pl": "Agregat ustaw na zewnątrz, co najmniej 6 metrów od okien, drzwi i kratek.",
+    "uk": "Ставте генератор надворі, щонайменше за 6 метрів від вікон, дверей і вентиляції.",
+    "tr": "Jeneratörü dışarıya, pencere, kapı ve havalandırmadan en az 6 metre uzağa koyun."
+   },
+   {
+    "nl": "Kies eten dat je koud kunt eten. Dan spaar je brandstof en water.",
+    "en": "Choose food you can eat cold. That saves fuel and water.",
+    "de": "Wähl Essen, das du kalt essen kannst. Das spart Brennstoff und Wasser.",
+    "fr": "Choisissez des aliments à manger froids. Vous économisez combustible et eau.",
+    "es": "Elige comida que se pueda comer fría. Ahorras combustible y agua.",
+    "pl": "Wybieraj jedzenie, które można zjeść na zimno. Oszczędzisz paliwo i wodę.",
+    "uk": "Обирайте їжу, яку можна їсти холодною. Так ви заощадите пальне й воду.",
+    "tr": "Soğuk yenebilen yiyecekler seçin. Yakıt ve su tasarrufu sağlar."
+   },
+   {
+    "nl": "Verwarm je huis niet met een gasfornuis of oven.",
+    "en": "Do not heat your home with a gas hob or oven.",
+    "de": "Heiz deine Wohnung nicht mit Gasherd oder Backofen.",
+    "fr": "Ne chauffez pas votre logement avec une cuisinière ou un four à gaz.",
+    "es": "No calientes la casa con la cocina o el horno de gas.",
+    "pl": "Nie ogrzewaj domu kuchenką gazową ani piekarnikiem.",
+    "uk": "Не обігрівайте дім газовою плитою чи духовкою.",
+    "tr": "Evi gaz ocağı veya fırınla ısıtmayın."
+   },
+   {
+    "nl": "Hoofdpijn, misselijk of duizelig? Ga meteen naar buiten en bel 112. Een koolmonoxidemelder op batterijen waarschuwt je.",
+    "en": "Headache, nausea or dizziness? Go outside at once and call 112. A battery-powered carbon monoxide alarm warns you.",
+    "de": "Kopfschmerzen, Übelkeit oder Schwindel? Geh sofort nach draußen und ruf 112 an. Ein CO-Melder mit Batterie warnt dich.",
+    "fr": "Mal de tête, nausée ou vertige ? Sortez tout de suite et appelez le 112. Un détecteur de CO à piles vous avertit.",
+    "es": "¿Dolor de cabeza, náuseas o mareo? Sal enseguida y llama al 112. Un detector de CO a pilas te avisa.",
+    "pl": "Ból głowy, nudności lub zawroty? Natychmiast wyjdź na zewnątrz i zadzwoń pod 112. Ostrzeże cię czujnik czadu na baterie.",
+    "uk": "Болить голова, нудить чи паморочиться? Одразу вийдіть надвір і телефонуйте 112. Вас попередить датчик чадного газу на батарейках.",
+    "tr": "Baş ağrısı, bulantı veya baş dönmesi mi var? Hemen dışarı çıkın ve 112’yi arayın. Pilli karbonmonoksit alarmı sizi uyarır."
+   }
+  ]
+ },
+ {
+  "id": "warm",
+  "icon": "🧣",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/winter-weather/safety/stay-safe-during-after-a-winter-storm-safety.html",
+  "titel": {
+   "nl": "Warm blijven zonder verwarming",
+   "en": "Staying warm without heating",
+   "de": "Warm bleiben ohne Heizung",
+   "fr": "Rester au chaud sans chauffage",
+   "es": "Mantener el calor sin calefacción",
+   "pl": "Ciepło bez ogrzewania",
+   "uk": "Як зігрітися без опалення",
+   "tr": "Isıtma olmadan sıcak kalma"
+  },
+  "stap": [
+   {
+    "nl": "Kies één kamer en blijf daar samen. Sluit de deuren, doe gordijnen dicht en leg een handdoek voor de kier.",
+    "en": "Choose one room and stay there together. Close doors and curtains and put a towel along the gap.",
+    "de": "Wählt einen Raum und bleibt dort zusammen. Türen und Vorhänge zu, ein Handtuch vor den Spalt.",
+    "fr": "Choisissez une pièce et restez-y ensemble. Fermez portes et rideaux, mettez une serviette devant l’interstice.",
+    "es": "Elegid una habitación y quedaos juntos. Cerrad puertas y cortinas y poned una toalla en la rendija.",
+    "pl": "Wybierzcie jeden pokój i bądźcie tam razem. Zamknijcie drzwi i zasłony, połóżcie ręcznik przy szparze.",
+    "uk": "Оберіть одну кімнату й будьте там разом. Зачиніть двері та штори, покладіть рушник біля щілини.",
+    "tr": "Bir oda seçip birlikte kalın. Kapı ve perdeleri kapatın, aralığa havlu koyun."
+   },
+   {
+    "nl": "Draag meerdere lagen, een muts en droge sokken. Gebruik dekens en slaapzakken.",
+    "en": "Wear several layers, a hat and dry socks. Use blankets and sleeping bags.",
+    "de": "Trag mehrere Schichten, Mütze und trockene Socken. Nutze Decken und Schlafsäcke.",
+    "fr": "Portez plusieurs couches, un bonnet et des chaussettes sèches. Utilisez couvertures et sacs de couchage.",
+    "es": "Lleva varias capas, gorro y calcetines secos. Usa mantas y sacos de dormir.",
+    "pl": "Noś kilka warstw, czapkę i suche skarpety. Używaj koców i śpiworów.",
+    "uk": "Вдягніть кілька шарів, шапку й сухі шкарпетки. Користуйтеся ковдрами та спальниками.",
+    "tr": "Birkaç kat giyinin, bere ve kuru çorap kullanın. Battaniye ve uyku tulumu kullanın."
+   },
+   {
+    "nl": "Eet en drink genoeg, het liefst warm. Drink geen alcohol: daardoor verlies je warmte.",
+    "en": "Eat and drink enough, preferably warm. Do not drink alcohol: it makes you lose heat.",
+    "de": "Iss und trink genug, am besten warm. Kein Alkohol: Er lässt dich Wärme verlieren.",
+    "fr": "Mangez et buvez assez, chaud de préférence. Pas d’alcool : il fait perdre de la chaleur.",
+    "es": "Come y bebe lo suficiente, mejor caliente. Nada de alcohol: hace perder calor.",
+    "pl": "Jedz i pij wystarczająco, najlepiej ciepłe. Nie pij alkoholu: przez niego tracisz ciepło.",
+    "uk": "Їжте й пийте достатньо, краще тепле. Не пийте алкоголю: через нього ви втрачаєте тепло.",
+    "tr": "Yeterince yiyip için, tercihen sıcak. Alkol içmeyin: ısı kaybettirir."
+   },
+   {
+    "nl": "Laat een baby jonger dan 1 jaar nooit in een koude kamer slapen. Is het te koud, ga dan naar familie, buren of een opvangplek.",
+    "en": "Never let a baby under 1 year sleep in a cold room. If it is too cold, go to family, neighbours or a shelter.",
+    "de": "Lass ein Baby unter 1 Jahr nie in einem kalten Raum schlafen. Ist es zu kalt, geh zu Familie, Nachbarn oder in eine Notunterkunft.",
+    "fr": "Ne laissez jamais un bébé de moins d’un an dormir dans une pièce froide. S’il fait trop froid, allez chez des proches, des voisins ou dans un centre d’accueil.",
+    "es": "Nunca dejes dormir a un bebé menor de 1 año en una habitación fría. Si hace demasiado frío, ve con familia, vecinos o a un refugio.",
+    "pl": "Dziecko poniżej 1 roku nigdy nie powinno spać w zimnym pokoju. Gdy jest za zimno, idź do rodziny, sąsiadów lub schronienia.",
+    "uk": "Немовля до 1 року ніколи не має спати в холодній кімнаті. Якщо надто холодно, йдіть до рідних, сусідів або в пункт обігріву.",
+    "tr": "1 yaşından küçük bebeği asla soğuk odada uyutmayın. Çok soğuksa ailenize, komşunuza veya barınağa gidin."
+   },
+   {
+    "nl": "Laat een kaars nooit alleen branden. Een zaklamp is veiliger.",
+    "en": "Never leave a candle burning unattended. A torch is safer.",
+    "de": "Lass eine Kerze nie unbeaufsichtigt brennen. Eine Taschenlampe ist sicherer.",
+    "fr": "Ne laissez jamais une bougie sans surveillance. Une lampe de poche est plus sûre.",
+    "es": "Nunca dejes una vela encendida sin vigilar. Una linterna es más segura.",
+    "pl": "Nigdy nie zostawiaj palącej się świecy bez opieki. Latarka jest bezpieczniejsza.",
+    "uk": "Ніколи не залишайте свічку без нагляду. Ліхтарик безпечніший.",
+    "tr": "Yanan mumu asla yalnız bırakmayın. El feneri daha güvenlidir."
+   },
+   {
+    "nl": "Rilt iemand erg, is hij suf of praat hij onduidelijk? Zie de kaart Onderkoeling en bel 112.",
+    "en": "Is someone shivering badly, drowsy or slurring? See the Hypothermia card and call 112.",
+    "de": "Zittert jemand stark, ist benommen oder spricht undeutlich? Siehe Karte Unterkühlung und ruf 112 an.",
+    "fr": "Quelqu’un tremble fort, somnole ou parle mal ? Voyez la fiche Hypothermie et appelez le 112.",
+    "es": "¿Alguien tirita mucho, está somnoliento o habla mal? Mira la ficha Hipotermia y llama al 112.",
+    "pl": "Ktoś mocno drży, jest senny lub mówi niewyraźnie? Zobacz kartę Wychłodzenie i dzwoń pod 112.",
+    "uk": "Хтось сильно тремтить, сонливий чи нерозбірливо говорить? Див. картку «Переохолодження» й телефонуйте 112.",
+    "tr": "Biri çok titriyor, uyuşuk veya peltek mi konuşuyor? Hipotermi kartına bakın ve 112’yi arayın."
+   }
+  ]
+ },
+ {
+  "id": "koel",
+  "icon": "🌡",
+  "bron": "WHO",
+  "url": "https://www.who.int/news-room/q-a-detail/heatwaves-how-to-stay-cool",
+  "titel": {
+   "nl": "Koel blijven bij hitte",
+   "en": "Staying cool in the heat",
+   "de": "Kühl bleiben bei Hitze",
+   "fr": "Rester au frais",
+   "es": "Mantenerse fresco",
+   "pl": "Ochłoda w upale",
+   "uk": "Як не перегрітися",
+   "tr": "Sıcakta serin kalma"
+  },
+  "stap": [
+   {
+    "nl": "Sluit overdag ramen en gordijnen als het buiten warmer is dan binnen. Zet ze ’s nachts open.",
+    "en": "Close windows and curtains by day when it is hotter outside than inside. Open them at night.",
+    "de": "Schließ tagsüber Fenster und Vorhänge, wenn es draußen wärmer ist als drinnen. Öffne sie nachts.",
+    "fr": "Fermez fenêtres et rideaux le jour s’il fait plus chaud dehors que dedans. Ouvrez la nuit.",
+    "es": "Cierra ventanas y cortinas de día si fuera hace más calor que dentro. Ábrelas de noche.",
+    "pl": "W dzień zamknij okna i zasłony, gdy na zewnątrz jest cieplej niż w domu. Otwórz je nocą.",
+    "uk": "Удень зачиняйте вікна й штори, якщо надворі спекотніше, ніж удома. Уночі відчиняйте.",
+    "tr": "Dışarısı içeriden sıcaksa gündüz pencere ve perdeleri kapatın. Gece açın."
+   },
+   {
+    "nl": "Drink elk uur een glas water, minstens 2 tot 3 liter per dag. Moet je van je arts weinig drinken, volg dan dat advies.",
+    "en": "Drink a glass of water every hour, at least 2 to 3 litres a day. If your doctor told you to drink little, follow that advice.",
+    "de": "Trink jede Stunde ein Glas Wasser, mindestens 2 bis 3 Liter am Tag. Sollst du laut Arzt wenig trinken, halte dich daran.",
+    "fr": "Buvez un verre d’eau par heure, au moins 2 à 3 litres par jour. Si votre médecin limite les boissons, suivez son avis.",
+    "es": "Bebe un vaso de agua cada hora, al menos 2 o 3 litros al día. Si tu médico te ha limitado los líquidos, sigue su consejo.",
+    "pl": "Pij szklankę wody co godzinę, co najmniej 2–3 litry dziennie. Jeśli lekarz kazał pić mało, trzymaj się tego.",
+    "uk": "Пийте склянку води щогодини, щонайменше 2–3 літри на день. Якщо лікар обмежив рідину, дотримуйтеся його поради.",
+    "tr": "Her saat bir bardak, günde en az 2–3 litre su için. Doktorunuz sıvıyı kısıtladıysa ona uyun."
+   },
+   {
+    "nl": "Maak je huid nat, neem een koele douche of leg een natte doek in je nek. Draag lichte, losse kleding.",
+    "en": "Wet your skin, take a cool shower or put a wet cloth on your neck. Wear light, loose clothes.",
+    "de": "Befeuchte die Haut, dusch kühl oder leg ein nasses Tuch in den Nacken. Trag leichte, weite Kleidung.",
+    "fr": "Mouillez votre peau, prenez une douche fraîche ou posez un linge humide sur la nuque. Portez des vêtements légers et amples.",
+    "es": "Mójate la piel, dúchate con agua fresca o pon un paño húmedo en la nuca. Lleva ropa ligera y holgada.",
+    "pl": "Zwilżaj skórę, weź chłodny prysznic lub połóż mokrą ściereczkę na karku. Noś lekkie, luźne ubrania.",
+    "uk": "Змочуйте шкіру, прийміть прохолодний душ або покладіть вологу тканину на шию. Носіть легкий вільний одяг.",
+    "tr": "Cildinizi ıslatın, serin duş alın veya ensenize ıslak bez koyun. Hafif, bol giysiler giyin."
+   },
+   {
+    "nl": "Boven 40 °C helpt een ventilator niet: die maakt je dan juist warmer.",
+    "en": "Above 40 °C a fan does not help: it makes you hotter.",
+    "de": "Über 40 °C hilft ein Ventilator nicht: Er macht dich dann wärmer.",
+    "fr": "Au-dessus de 40 °C, un ventilateur n’aide pas : il vous réchauffe.",
+    "es": "Por encima de 40 °C un ventilador no ayuda: te calienta más.",
+    "pl": "Powyżej 40 °C wentylator nie pomaga: wtedy cię ogrzewa.",
+    "uk": "Понад 40 °C вентилятор не допомагає: він вас нагріває.",
+    "tr": "40 °C’nin üstünde vantilatör işe yaramaz: sizi daha çok ısıtır."
+   },
+   {
+    "nl": "Laat kinderen of dieren nooit achter in een auto. Kijk een paar keer per dag bij ouderen en zieken.",
+    "en": "Never leave children or animals in a car. Check on older and sick people a few times a day.",
+    "de": "Lass Kinder und Tiere nie im Auto. Schau mehrmals am Tag nach älteren und kranken Menschen.",
+    "fr": "Ne laissez jamais d’enfants ou d’animaux dans une voiture. Passez voir les personnes âgées et malades plusieurs fois par jour.",
+    "es": "Nunca dejes niños ni animales en un coche. Visita a mayores y enfermos varias veces al día.",
+    "pl": "Nigdy nie zostawiaj dzieci ani zwierząt w samochodzie. Kilka razy dziennie zaglądaj do starszych i chorych.",
+    "uk": "Ніколи не залишайте дітей чи тварин в авто. Кілька разів на день навідуйте літніх і хворих.",
+    "tr": "Çocukları veya hayvanları asla arabada bırakmayın. Yaşlı ve hastaları günde birkaç kez yoklayın."
+   },
+   {
+    "nl": "Suf, verward of flauw? Zie de kaart Hitteberoerte en bel 112.",
+    "en": "Drowsy, confused or faint? See the Heatstroke card and call 112.",
+    "de": "Benommen, verwirrt oder ohnmächtig? Siehe Karte Hitzschlag und ruf 112 an.",
+    "fr": "Somnolence, confusion ou malaise ? Voyez la fiche Coup de chaleur et appelez le 112.",
+    "es": "¿Somnolencia, confusión o desmayo? Mira la ficha Golpe de calor y llama al 112.",
+    "pl": "Senność, splątanie lub omdlenie? Zobacz kartę Udar cieplny i dzwoń pod 112.",
+    "uk": "Сонливість, сплутаність чи непритомність? Див. картку «Тепловий удар» і телефонуйте 112.",
+    "tr": "Uyuşukluk, kafa karışıklığı veya baygınlık mı var? Sıcak çarpması kartına bakın ve 112’yi arayın."
+   }
+  ]
+ },
+ {
+  "id": "toilet",
+  "icon": "🚽",
+  "bron": "Oregon State University",
+  "url": "https://extension.oregonstate.edu/catalog/pub/em9334",
+  "titel": {
+   "nl": "Toilet zonder water",
+   "en": "Toilet without water",
+   "de": "Toilette ohne Wasser",
+   "fr": "Toilettes sans eau",
+   "es": "Baño sin agua",
+   "pl": "Toaleta bez wody",
+   "uk": "Туалет без води",
+   "tr": "Susuz tuvalet"
+  },
+  "stap": [
+   {
+    "nl": "Neem twee emmers met deksel: één voor plas en één voor poep. Gescheiden stinkt het minder en is het veiliger.",
+    "en": "Take two buckets with lids: one for pee and one for poo. Kept apart, it smells less and is safer.",
+    "de": "Nimm zwei Eimer mit Deckel: einen für Urin, einen für Kot. Getrennt riecht es weniger und ist sicherer.",
+    "fr": "Prenez deux seaux avec couvercle : un pour l’urine, un pour les selles. Séparés, ils sentent moins et sont plus sûrs.",
+    "es": "Coge dos cubos con tapa: uno para el pis y otro para la caca. Separados huelen menos y son más seguros.",
+    "pl": "Weź dwa wiadra z pokrywą: jedno na mocz, drugie na kał. Oddzielnie mniej śmierdzi i jest bezpieczniej.",
+    "uk": "Візьміть два відра з кришками: одне для сечі, друге для калу. Окремо менше запаху й безпечніше.",
+    "tr": "Kapaklı iki kova alın: biri idrar, biri dışkı için. Ayrı olunca daha az kokar ve daha güvenlidir."
+   },
+   {
+    "nl": "Doe een stevige vuilniszak in de poep-emmer. Wc-papier gaat ook daarin.",
+    "en": "Put a strong bin bag in the poo bucket. Toilet paper goes in there too.",
+    "de": "Leg einen festen Müllsack in den Kot-Eimer. Auch das Klopapier kommt dort hinein.",
+    "fr": "Mettez un sac-poubelle solide dans le seau à selles. Le papier toilette y va aussi.",
+    "es": "Pon una bolsa de basura resistente en el cubo de la caca. El papel también va ahí.",
+    "pl": "Do wiadra na kał włóż mocny worek na śmieci. Papier też tam trafia.",
+    "uk": "У відро для калу вставте міцний мішок. Туди ж кидайте папір.",
+    "tr": "Dışkı kovasına sağlam bir çöp torbası koyun. Tuvalet kâğıdı da oraya."
+   },
+   {
+    "nl": "Strooi na elke keer een halve kop zaagsel, versnipperd papier of houtkrullen over de poep.",
+    "en": "After each use, cover the poo with half a cup of sawdust, shredded paper or wood shavings.",
+    "de": "Streu nach jedem Mal eine halbe Tasse Sägemehl, Papierschnipsel oder Holzspäne darüber.",
+    "fr": "Après chaque usage, couvrez avec une demi-tasse de sciure, de papier déchiré ou de copeaux.",
+    "es": "Después de cada uso, cubre con media taza de serrín, papel triturado o virutas.",
+    "pl": "Po każdym użyciu zasyp pół szklanki trocin, ścinków papieru lub wiórów.",
+    "uk": "Після кожного разу засипайте пів склянки тирси, подрібненого паперу чи стружки.",
+    "tr": "Her kullanımdan sonra yarım fincan talaş, kıyılmış kâğıt veya yonga serpin."
+   },
+   {
+    "nl": "Vul de zak hooguit half. Doe hem in een tweede zak en bewaar hem apart, ver van eten, water en dieren.",
+    "en": "Fill the bag no more than half. Put it in a second bag and store it apart, away from food, water and animals.",
+    "de": "Füll den Sack höchstens halb. Steck ihn in einen zweiten und lagere ihn getrennt, weit weg von Essen, Wasser und Tieren.",
+    "fr": "Remplissez le sac à moitié au plus. Mettez-le dans un second sac, à part, loin de la nourriture, de l’eau et des animaux.",
+    "es": "Llena la bolsa hasta la mitad como mucho. Métela en otra y guárdala aparte, lejos de comida, agua y animales.",
+    "pl": "Napełniaj worek najwyżej do połowy. Włóż go do drugiego i trzymaj osobno, z dala od jedzenia, wody i zwierząt.",
+    "uk": "Наповнюйте мішок щонайбільше наполовину. Вкладіть у другий і тримайте окремо від їжі, води й тварин.",
+    "tr": "Torbayı en fazla yarıya kadar doldurun. İkinci torbaya koyup yiyecek, su ve hayvanlardan uzakta saklayın."
+   },
+   {
+    "nl": "Was daarna altijd je handen. Volg het advies van je gemeente over waar het afval heen mag.",
+    "en": "Always wash your hands afterwards. Follow your local authority’s advice on where to take the waste.",
+    "de": "Wasch dir danach immer die Hände. Halte dich an den Rat der Gemeinde, wohin der Abfall darf.",
+    "fr": "Lavez-vous toujours les mains ensuite. Suivez les consignes de votre commune pour les déchets.",
+    "es": "Lávate siempre las manos después. Sigue las indicaciones de tu ayuntamiento sobre los residuos.",
+    "pl": "Potem zawsze myj ręce. Stosuj się do zaleceń gminy, gdzie oddać odpady.",
+    "uk": "Після цього завжди мийте руки. Дотримуйтеся порад місцевої влади, куди подіти відходи.",
+    "tr": "Sonra mutlaka ellerinizi yıkayın. Atığın nereye bırakılacağı için belediyenin tavsiyesine uyun."
+   }
+  ]
+ },
+ {
+  "id": "handen",
+  "icon": "🧼",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/water-emergency/safety/guidelines-for-personal-hygiene-during-an-emergency.html",
+  "titel": {
+   "nl": "Handen wassen met weinig water",
+   "en": "Washing hands with little water",
+   "de": "Hände waschen mit wenig Wasser",
+   "fr": "Se laver les mains avec peu d’eau",
+   "es": "Lavarse las manos con poca agua",
+   "pl": "Mycie rąk małą ilością wody",
+   "uk": "Мити руки малою кількістю води",
+   "tr": "Az suyla el yıkama"
+  },
+  "stap": [
+   {
+    "nl": "Zet een schone jerrycan met kraantje op een tafel en een emmer eronder. Leg zeep en papier erbij.",
+    "en": "Put a clean jerrycan with a tap on a table and a bucket below. Add soap and paper towels.",
+    "de": "Stell einen sauberen Kanister mit Hahn auf einen Tisch und einen Eimer darunter. Leg Seife und Papier dazu.",
+    "fr": "Posez un bidon propre à robinet sur une table et un seau dessous. Ajoutez savon et papier.",
+    "es": "Pon un bidón limpio con grifo en una mesa y un cubo debajo. Añade jabón y papel.",
+    "pl": "Postaw na stole czysty kanister z kranikiem, a pod nim wiadro. Dodaj mydło i ręczniki papierowe.",
+    "uk": "Поставте на стіл чисту каністру з краником, а під неї — відро. Додайте мило й паперові рушники.",
+    "tr": "Masaya musluklu temiz bir bidon, altına kova koyun. Sabun ve kâğıt havlu ekleyin."
+   },
+   {
+    "nl": "Maak je handen nat en doe de kraan dicht. Wrijf 20 seconden met zeep, ook tussen je vingers. Spoel kort af.",
+    "en": "Wet your hands and close the tap. Rub with soap for 20 seconds, also between your fingers. Rinse briefly.",
+    "de": "Hände anfeuchten, Hahn zu. 20 Sekunden mit Seife reiben, auch zwischen den Fingern. Kurz abspülen.",
+    "fr": "Mouillez vos mains et fermez le robinet. Frottez 20 secondes avec du savon, aussi entre les doigts. Rincez vite.",
+    "es": "Mójate las manos y cierra el grifo. Frota con jabón 20 segundos, también entre los dedos. Aclara rápido.",
+    "pl": "Zwilż ręce i zakręć kranik. Trzyj mydłem 20 sekund, także między palcami. Krótko spłucz.",
+    "uk": "Змочіть руки й закрутіть кран. Тріть із милом 20 секунд, також між пальцями. Швидко сполосніть.",
+    "tr": "Ellerinizi ıslatıp musluğu kapatın. Parmak araları dahil 20 saniye sabunla ovun. Kısaca durulayın."
+   },
+   {
+    "nl": "Doe dit altijd na de wc, voor het koken en eten en voor je een wond verzorgt.",
+    "en": "Always do this after the toilet, before cooking and eating, and before treating a wound.",
+    "de": "Mach das immer nach der Toilette, vor dem Kochen und Essen und vor der Wundversorgung.",
+    "fr": "Faites-le toujours après les toilettes, avant de cuisiner et de manger et avant de soigner une plaie.",
+    "es": "Hazlo siempre después del baño, antes de cocinar y comer y antes de curar una herida.",
+    "pl": "Rób to zawsze po toalecie, przed gotowaniem i jedzeniem oraz przed opatrywaniem rany.",
+    "uk": "Робіть це завжди після туалету, перед готуванням і їжею та перед обробкою рани.",
+    "tr": "Bunu tuvaletten sonra, yemek yapmadan ve yemeden önce ve yara bakımından önce mutlaka yapın."
+   },
+   {
+    "nl": "Geen water? Gebruik handgel met minstens 60% alcohol. Dat werkt niet goed op zichtbaar vuile handen.",
+    "en": "No water? Use hand gel with at least 60% alcohol. It does not work well on visibly dirty hands.",
+    "de": "Kein Wasser? Nimm Handgel mit mindestens 60 % Alkohol. Bei sichtbar schmutzigen Händen wirkt es schlecht.",
+    "fr": "Pas d’eau ? Utilisez un gel à 60 % d’alcool au moins. Il agit mal sur des mains visiblement sales.",
+    "es": "¿Sin agua? Usa gel con al menos un 60 % de alcohol. No funciona bien con manos visiblemente sucias.",
+    "pl": "Brak wody? Użyj żelu z co najmniej 60% alkoholu. Słabo działa na widocznie brudne ręce.",
+    "uk": "Немає води? Візьміть гель із щонайменше 60 % спирту. На видимо брудних руках він діє погано.",
+    "tr": "Su yok mu? En az %60 alkollü jel kullanın. Gözle görülür kirli ellerde iyi çalışmaz."
+   },
+   {
+    "nl": "Houd wonden schoon en dek ze af met een waterdichte pleister.",
+    "en": "Keep wounds clean and cover them with a waterproof plaster.",
+    "de": "Halte Wunden sauber und deck sie mit einem wasserfesten Pflaster ab.",
+    "fr": "Gardez les plaies propres et couvrez-les d’un pansement imperméable.",
+    "es": "Mantén limpias las heridas y cúbrelas con una tirita impermeable.",
+    "pl": "Utrzymuj rany w czystości i zakryj je wodoodpornym plastrem.",
+    "uk": "Тримайте рани чистими й закривайте водонепроникним пластирем.",
+    "tr": "Yaraları temiz tutun ve su geçirmez bantla kapatın."
+   }
+  ]
+ },
+ {
+  "id": "baby",
+  "icon": "🍼",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/infant-feeding-emergencies-toolkit/php/special-considerations.html",
+  "titel": {
+   "nl": "Baby voeden in een noodsituatie",
+   "en": "Feeding a baby in an emergency",
+   "de": "Baby im Notfall füttern",
+   "fr": "Nourrir un bébé en situation d’urgence",
+   "es": "Alimentar a un bebé en una emergencia",
+   "pl": "Karmienie niemowlęcia w kryzysie",
+   "uk": "Годування немовляти в надзвичайній ситуації",
+   "tr": "Acil durumda bebek besleme"
+  },
+  "stap": [
+   {
+    "nl": "Geef je borstvoeding? Ga door. Dat is de veiligste voeding in een noodsituatie.",
+    "en": "Are you breastfeeding? Carry on. It is the safest food in an emergency.",
+    "de": "Stillst du? Mach weiter. Das ist im Notfall die sicherste Nahrung.",
+    "fr": "Vous allaitez ? Continuez. C’est l’alimentation la plus sûre en situation d’urgence.",
+    "es": "¿Das el pecho? Sigue. Es la alimentación más segura en una emergencia.",
+    "pl": "Karmisz piersią? Nie przerywaj. To najbezpieczniejsze jedzenie w kryzysie.",
+    "uk": "Годуєте грудьми? Продовжуйте. Це найбезпечніше харчування в надзвичайній ситуації.",
+    "tr": "Emziriyor musunuz? Devam edin. Acil durumda en güvenli beslenme budur."
+   },
+   {
+    "nl": "Flesvoeding: kant-en-klare vloeibare melk is het veiligst, vooral voor een baby jonger dan 2 maanden, te vroeg geboren of met weinig weerstand.",
+    "en": "Formula: ready-to-feed liquid is safest, especially for a baby under 2 months, born early or with weak immunity.",
+    "de": "Flaschennahrung: Fertige Flüssignahrung ist am sichersten, vor allem bei Babys unter 2 Monaten, Frühgeborenen oder schwacher Abwehr.",
+    "fr": "Biberon : le lait liquide prêt à l’emploi est le plus sûr, surtout avant 2 mois, pour un prématuré ou un bébé fragile.",
+    "es": "Biberón: la leche líquida lista para usar es la más segura, sobre todo en menores de 2 meses, prematuros o con defensas bajas.",
+    "pl": "Mleko modyfikowane: najbezpieczniejsze jest gotowe w płynie, zwłaszcza dla dziecka poniżej 2 miesięcy, wcześniaka lub ze słabą odpornością.",
+    "uk": "Суміш: найбезпечніша готова рідка, особливо до 2 місяців, для недоношених або з ослабленим імунітетом.",
+    "tr": "Mama: en güvenlisi hazır sıvı mamadır; özellikle 2 aydan küçük, erken doğmuş veya bağışıklığı zayıf bebekler için."
+   },
+   {
+    "nl": "Poedermelk: gebruik flessenwater of veilig gemaakt water. Meet water en poeder precies af zoals op het pak staat. Verdun de melk nooit extra.",
+    "en": "Powdered formula: use bottled or treated water. Measure water and powder exactly as the pack says. Never dilute it further.",
+    "de": "Milchpulver: Nimm Flaschenwasser oder sicher gemachtes Wasser. Miss Wasser und Pulver genau nach Packung ab. Verdünn nie zusätzlich.",
+    "fr": "Lait en poudre : utilisez de l’eau en bouteille ou rendue potable. Dosez exactement comme sur la boîte. Ne diluez jamais davantage.",
+    "es": "Leche en polvo: usa agua embotellada o tratada. Mide agua y polvo exactamente como indica el envase. Nunca la diluyas más.",
+    "pl": "Mleko w proszku: użyj wody butelkowanej lub uzdatnionej. Odmierz wodę i proszek dokładnie według opakowania. Nigdy nie rozcieńczaj bardziej.",
+    "uk": "Суха суміш: беріть бутильовану або знезаражену воду. Відміряйте воду й порошок точно за інструкцією. Ніколи не розводьте більше.",
+    "tr": "Toz mama: şişe suyu veya arıtılmış su kullanın. Suyu ve tozu paketteki gibi tam ölçün. Asla fazla sulandırmayın."
+   },
+   {
+    "nl": "Gebruik gemaakte melk binnen 2 uur en binnen 1 uur nadat de baby begon te drinken. Gooi restjes weg.",
+    "en": "Use prepared formula within 2 hours, and within 1 hour after the baby starts drinking. Throw away leftovers.",
+    "de": "Verbrauch fertige Milch innerhalb von 2 Stunden und innerhalb von 1 Stunde nach Trinkbeginn. Reste wegwerfen.",
+    "fr": "Utilisez le lait préparé dans les 2 heures, et dans l’heure après le début du repas. Jetez les restes.",
+    "es": "Usa la leche preparada en 2 horas, y en 1 hora desde que empieza a beber. Tira lo que sobre.",
+    "pl": "Zużyj przygotowane mleko w ciągu 2 godzin, a po rozpoczęciu karmienia w ciągu 1 godziny. Resztki wyrzuć.",
+    "uk": "Використайте готову суміш за 2 години, а після початку годування — за 1 годину. Залишки вилийте.",
+    "tr": "Hazırlanan mamayı 2 saat içinde, bebek içmeye başladıktan sonra 1 saat içinde kullanın. Artanı atın."
+   },
+   {
+    "nl": "Kun je de fles niet schoonmaken? Geef de melk uit een schoon wegwerpbekertje, met kleine slokjes.",
+    "en": "Cannot clean the bottle? Give the milk from a clean disposable cup, in small sips.",
+    "de": "Kannst du die Flasche nicht reinigen? Gib die Milch in kleinen Schlucken aus einem sauberen Einwegbecher.",
+    "fr": "Impossible de laver le biberon ? Donnez le lait dans un gobelet jetable propre, par petites gorgées.",
+    "es": "¿No puedes limpiar el biberón? Da la leche en un vasito desechable limpio, a sorbitos.",
+    "pl": "Nie możesz umyć butelki? Podaj mleko z czystego jednorazowego kubeczka, małymi łykami.",
+    "uk": "Не можете вимити пляшечку? Давайте суміш із чистого одноразового стаканчика маленькими ковтками.",
+    "tr": "Biberonu temizleyemiyor musunuz? Mamayı temiz, tek kullanımlık bardaktan küçük yudumlarla verin."
+   }
+  ]
+ },
+ {
+  "id": "medicijn",
+  "icon": "💊",
+  "bron": "FDA · CDC",
+  "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/safe-drug-use-after-natural-disaster",
+  "titel": {
+   "nl": "Medicijnen in een noodsituatie",
+   "en": "Medicines in an emergency",
+   "de": "Medikamente im Notfall",
+   "fr": "Médicaments en situation d’urgence",
+   "es": "Medicinas en una emergencia",
+   "pl": "Leki w kryzysie",
+   "uk": "Ліки в надзвичайній ситуації",
+   "tr": "Acil durumda ilaçlar"
+  },
+  "stap": [
+   {
+    "nl": "Maak een lijst van je medicijnen: naam, sterkte, hoeveel en wanneer. Zet er ziektes en allergieën bij en bewaar hem op papier.",
+    "en": "Make a list of your medicines: name, strength, how much and when. Add illnesses and allergies and keep it on paper.",
+    "de": "Mach eine Liste deiner Medikamente: Name, Stärke, Menge und Zeitpunkt. Ergänze Krankheiten und Allergien, auf Papier.",
+    "fr": "Faites la liste de vos médicaments : nom, dosage, quantité et moment. Ajoutez maladies et allergies, sur papier.",
+    "es": "Haz una lista de tus medicinas: nombre, dosis, cantidad y hora. Añade enfermedades y alergias, en papel.",
+    "pl": "Zrób listę leków: nazwa, moc, ile i kiedy. Dodaj choroby i alergie i trzymaj ją na papierze.",
+    "uk": "Складіть список ліків: назва, доза, скільки й коли. Додайте хвороби й алергії, зберігайте на папері.",
+    "tr": "İlaçlarınızın listesini yapın: adı, dozu, ne kadar ve ne zaman. Hastalık ve alerjileri ekleyip kâğıtta saklayın."
+   },
+   {
+    "nl": "Vraag je apotheek of je een kleine reserve in huis kunt hebben. Let op de houdbaarheid.",
+    "en": "Ask your pharmacy if you can keep a small reserve at home. Check the expiry date.",
+    "de": "Frag deine Apotheke, ob du einen kleinen Vorrat zu Hause haben kannst. Achte auf das Verfallsdatum.",
+    "fr": "Demandez à votre pharmacie si vous pouvez garder une petite réserve. Surveillez la date de péremption.",
+    "es": "Pregunta en la farmacia si puedes tener una pequeña reserva. Vigila la caducidad.",
+    "pl": "Zapytaj w aptece, czy możesz mieć w domu mały zapas. Sprawdzaj datę ważności.",
+    "uk": "Запитайте в аптеці, чи можна мати вдома невеликий запас. Стежте за терміном придатності.",
+    "tr": "Eczanenize evde küçük bir yedek bulundurup bulunduramayacağınızı sorun. Son kullanma tarihine bakın."
+   },
+   {
+    "nl": "Medicijnen uit de koelkast: houd ze koel, maar laat ze niet bevriezen of tegen ijs liggen.",
+    "en": "Refrigerated medicines: keep them cool, but do not let them freeze or touch ice.",
+    "de": "Medikamente aus dem Kühlschrank: kühl halten, aber nicht einfrieren lassen oder direkt auf Eis legen.",
+    "fr": "Médicaments du réfrigérateur : gardez-les au frais, sans les congeler ni les poser contre la glace.",
+    "es": "Medicinas de nevera: mantenlas frescas, sin que se congelen ni toquen hielo.",
+    "pl": "Leki z lodówki: trzymaj w chłodzie, ale nie zamrażaj i nie kładź na lodzie.",
+    "uk": "Ліки з холодильника: тримайте в прохолоді, але не заморожуйте й не кладіть на лід.",
+    "tr": "Buzdolabı ilaçları: serin tutun, ama dondurmayın ve buza değdirmeyin."
+   },
+   {
+    "nl": "Stroom langer dan een dag weg? Bel je apotheek of je ze nog mag gebruiken. Hangt je leven ervan af, gebruik ze dan tot je nieuwe hebt.",
+    "en": "Power out for more than a day? Ask your pharmacy if you can still use them. If your life depends on them, use them until you have new ones.",
+    "de": "Strom länger als einen Tag weg? Frag die Apotheke, ob du sie noch nehmen darfst. Hängt dein Leben davon ab, nimm sie, bis du neue hast.",
+    "fr": "Plus de courant depuis plus d’un jour ? Demandez à la pharmacie s’ils sont encore bons. Si votre vie en dépend, utilisez-les jusqu’à en avoir de nouveaux.",
+    "es": "¿Más de un día sin luz? Pregunta en la farmacia si aún sirven. Si tu vida depende de ellas, úsalas hasta tener nuevas.",
+    "pl": "Brak prądu ponad dobę? Zapytaj w aptece, czy możesz ich jeszcze używać. Jeśli zależy od nich życie, używaj do czasu otrzymania nowych.",
+    "uk": "Світла немає понад добу? Запитайте в аптеці, чи можна ще вживати їх. Якщо від них залежить життя, вживайте, доки не отримаєте нові.",
+    "tr": "Elektrik bir günden uzun mu kesik? Eczaneye hâlâ kullanılıp kullanılamayacağını sorun. Hayatınız bağlıysa yenisini alana dek kullanın."
+   },
+   {
+    "nl": "Insuline blijft volgens de FDA meestal tot 28 dagen goed tussen 15 en 30 °C. Kijk in de bijsluiter en gebruik nooit bevroren insuline.",
+    "en": "According to the FDA, insulin usually keeps for up to 28 days between 15 and 30 °C. Check the leaflet and never use insulin that has been frozen.",
+    "de": "Laut FDA hält Insulin bei 15 bis 30 °C meist bis zu 28 Tage. Sieh in die Packungsbeilage und verwende nie gefrorenes Insulin.",
+    "fr": "Selon la FDA, l’insuline se garde en général jusqu’à 28 jours entre 15 et 30 °C. Lisez la notice et n’utilisez jamais une insuline qui a gelé.",
+    "es": "Según la FDA, la insulina suele durar hasta 28 días entre 15 y 30 °C. Mira el prospecto y no uses nunca insulina congelada.",
+    "pl": "Według FDA insulina zwykle zachowuje działanie do 28 dni w 15–30 °C. Sprawdź ulotkę i nigdy nie używaj zamrożonej insuliny.",
+    "uk": "За даними FDA, інсулін зазвичай придатний до 28 днів за 15–30 °C. Перевірте інструкцію й ніколи не вживайте замерзлий.",
+    "tr": "FDA’ya göre insülin 15–30 °C’de genellikle 28 güne kadar dayanır. Prospektüse bakın ve donmuş insülini asla kullanmayın."
+   },
+   {
+    "nl": "Gooi medicijnen weg die nat werden door overstromingswater.",
+    "en": "Throw away medicines that got wet from flood water.",
+    "de": "Wirf Medikamente weg, die durch Hochwasser nass wurden.",
+    "fr": "Jetez les médicaments mouillés par une inondation.",
+    "es": "Tira las medicinas mojadas por una inundación.",
+    "pl": "Wyrzuć leki zamoczone wodą powodziową.",
+    "uk": "Викиньте ліки, що намокли від паводкової води.",
+    "tr": "Sel suyuyla ıslanan ilaçları atın."
+   }
+  ]
+ },
+ {
+  "id": "contact",
+  "icon": "📍",
+  "bron": "Ready.gov",
+  "url": "https://www.ready.gov/plan",
+  "titel": {
+   "nl": "Elkaar terugvinden",
+   "en": "Finding each other",
+   "de": "Einander wiederfinden",
+   "fr": "Se retrouver",
+   "es": "Reencontrarse",
+   "pl": "Jak się odnaleźć",
+   "uk": "Як знайти одне одного",
+   "tr": "Birbirinizi bulma"
+  },
+  "stap": [
+   {
+    "nl": "Spreek twee plekken af: één dicht bij huis en één buiten de wijk.",
+    "en": "Agree on two places: one near home and one outside the neighbourhood.",
+    "de": "Vereinbart zwei Orte: einen nahe am Haus und einen außerhalb des Viertels.",
+    "fr": "Convenez de deux lieux : un près de chez vous et un hors du quartier.",
+    "es": "Acordad dos lugares: uno cerca de casa y otro fuera del barrio.",
+    "pl": "Ustalcie dwa miejsca: jedno blisko domu, drugie poza dzielnicą.",
+    "uk": "Домовтеся про два місця: одне біля дому, друге поза районом.",
+    "tr": "İki yer belirleyin: biri eve yakın, biri mahalle dışında."
+   },
+   {
+    "nl": "Kies één contactpersoon die ver weg woont. Iedereen laat daar weten hoe het gaat.",
+    "en": "Choose one contact who lives far away. Everyone reports there.",
+    "de": "Wählt eine Kontaktperson, die weit weg wohnt. Alle melden sich dort.",
+    "fr": "Choisissez un contact qui habite loin. Chacun lui donne des nouvelles.",
+    "es": "Elegid una persona de contacto que viva lejos. Todos le avisan.",
+    "pl": "Wybierzcie jedną osobę mieszkającą daleko. Wszyscy dają jej znać.",
+    "uk": "Оберіть одну контактну особу, що живе далеко. Усі повідомляють їй, як справи.",
+    "tr": "Uzakta oturan bir irtibat kişisi seçin. Herkes ona haber versin."
+   },
+   {
+    "nl": "Stuur een kort bericht in plaats van bellen, zoals: \"Ik ben oké. Bij de bibliotheek.\" Dat komt vaak eerder aan.",
+    "en": "Send a short text instead of calling, such as: \"I’m OK. At the library.\" It often gets through sooner.",
+    "de": "Schreib kurz, statt anzurufen, zum Beispiel: „Mir geht’s gut. Bin an der Bücherei.“ Das kommt oft eher an.",
+    "fr": "Envoyez un court message au lieu d’appeler, par exemple : « Je vais bien. À la bibliothèque. » Il passe souvent mieux.",
+    "es": "Manda un mensaje corto en vez de llamar, por ejemplo: «Estoy bien. En la biblioteca». Suele llegar antes.",
+    "pl": "Wyślij krótką wiadomość zamiast dzwonić, na przykład: „Jestem cały. Przy bibliotece”. Często szybciej dociera.",
+    "uk": "Надішліть коротке повідомлення замість дзвінка, наприклад: «Я в порядку. Біля бібліотеки». Воно часто доходить швидше.",
+    "tr": "Aramak yerine kısa mesaj gönderin, örneğin: “İyiyim. Kütüphanedeyim.” Çoğu zaman daha çabuk ulaşır."
+   },
+   {
+    "nl": "Schrijf nummers op papier. Geef iedereen een kaartje voor in de portemonnee of schooltas.",
+    "en": "Write numbers on paper. Give everyone a card for their wallet or school bag.",
+    "de": "Schreib Nummern auf Papier. Gib allen ein Kärtchen für Geldbeutel oder Schultasche.",
+    "fr": "Notez les numéros sur papier. Donnez à chacun une carte pour son portefeuille ou son cartable.",
+    "es": "Apunta los números en papel. Dale a cada uno una tarjeta para la cartera o la mochila.",
+    "pl": "Zapisz numery na papierze. Daj każdemu kartkę do portfela lub plecaka.",
+    "uk": "Запишіть номери на папері. Дайте кожному картку в гаманець чи рюкзак.",
+    "tr": "Numaraları kâğıda yazın. Herkese cüzdanı veya okul çantası için bir kart verin."
+   },
+   {
+    "nl": "Weet wat school en opvang doen in een noodsituatie en wie je kind mag ophalen.",
+    "en": "Know what school and childcare do in an emergency and who may collect your child.",
+    "de": "Wisst, was Schule und Kita im Notfall tun und wer euer Kind abholen darf.",
+    "fr": "Sachez ce que font l’école et la crèche en cas d’urgence et qui peut venir chercher votre enfant.",
+    "es": "Infórmate de qué hacen el colegio y la guardería en una emergencia y quién puede recoger a tu hijo.",
+    "pl": "Dowiedz się, co robi szkoła i przedszkole w kryzysie i kto może odebrać dziecko.",
+    "uk": "Дізнайтеся, що роблять школа й садок у надзвичайній ситуації та хто може забрати дитину.",
+    "tr": "Okul ve kreşin acil durumda ne yaptığını ve çocuğunuzu kimin alabileceğini öğrenin."
+   },
+   {
+    "nl": "Oefen het plan twee keer per jaar en werk de nummers bij.",
+    "en": "Practise the plan twice a year and update the numbers.",
+    "de": "Übt den Plan zweimal im Jahr und aktualisiert die Nummern.",
+    "fr": "Entraînez-vous deux fois par an et mettez les numéros à jour.",
+    "es": "Practicad el plan dos veces al año y actualizad los números.",
+    "pl": "Ćwiczcie plan dwa razy w roku i aktualizujcie numery.",
+    "uk": "Відпрацьовуйте план двічі на рік і оновлюйте номери.",
+    "tr": "Planı yılda iki kez deneyin ve numaraları güncelleyin."
+   }
+  ]
+ },
+ {
+  "id": "schoon",
+  "icon": "🧹",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/mold/cleanup-guide.html",
+  "titel": {
+   "nl": "Opruimen na een overstroming",
+   "en": "Cleaning up after a flood",
+   "de": "Aufräumen nach einem Hochwasser",
+   "fr": "Nettoyer après une inondation",
+   "es": "Limpiar tras una inundación",
+   "pl": "Sprzątanie po powodzi",
+   "uk": "Прибирання після повені",
+   "tr": "Selden sonra temizlik"
+  },
+  "stap": [
+   {
+    "nl": "Ga pas naar binnen als hulpdiensten zeggen dat het veilig is. Raak geen elektra aan als je in het water staat.",
+    "en": "Only go in when the emergency services say it is safe. Do not touch electrics while standing in water.",
+    "de": "Geh erst hinein, wenn die Einsatzkräfte es freigeben. Fass keine Elektrik an, wenn du im Wasser stehst.",
+    "fr": "N’entrez que si les secours disent que c’est sûr. Ne touchez pas à l’électricité les pieds dans l’eau.",
+    "es": "Entra solo cuando los servicios de emergencia digan que es seguro. No toques nada eléctrico si estás en el agua.",
+    "pl": "Wejdź dopiero, gdy służby uznają to za bezpieczne. Nie dotykaj instalacji elektrycznej, stojąc w wodzie.",
+    "uk": "Заходьте лише тоді, коли рятувальники скажуть, що безпечно. Не торкайтеся електрики, стоячи у воді.",
+    "tr": "Ancak ekipler güvenli dediğinde girin. Suyun içindeyken elektriğe dokunmayın."
+   },
+   {
+    "nl": "Draag rubberen handschoenen, laarzen, een veiligheidsbril en bij schimmel een N95- of FFP2-masker.",
+    "en": "Wear rubber gloves, boots, goggles and, with mould, an N95 or FFP2 mask.",
+    "de": "Trag Gummihandschuhe, Stiefel, Schutzbrille und bei Schimmel eine FFP2-Maske.",
+    "fr": "Portez gants en caoutchouc, bottes, lunettes de protection et, s’il y a des moisissures, un masque FFP2.",
+    "es": "Usa guantes de goma, botas, gafas protectoras y, si hay moho, mascarilla FFP2.",
+    "pl": "Noś gumowe rękawice, kalosze, okulary ochronne, a przy pleśni maskę FFP2.",
+    "uk": "Вдягніть гумові рукавиці, чоботи, захисні окуляри, а за плісняви — маску FFP2.",
+    "tr": "Lastik eldiven, çizme, koruyucu gözlük ve küf varsa FFP2 maske takın."
+   },
+   {
+    "nl": "Maak alles binnen 24 tot 48 uur droog. Zet ramen en deuren open. Anders groeit er schimmel.",
+    "en": "Dry everything within 24 to 48 hours. Open windows and doors. Otherwise mould will grow.",
+    "de": "Trockne alles innerhalb von 24 bis 48 Stunden. Fenster und Türen auf. Sonst wächst Schimmel.",
+    "fr": "Séchez tout en 24 à 48 heures. Ouvrez portes et fenêtres. Sinon, les moisissures apparaissent.",
+    "es": "Sécalo todo en 24 a 48 horas. Abre ventanas y puertas. Si no, saldrá moho.",
+    "pl": "Osusz wszystko w ciągu 24–48 godzin. Otwórz okna i drzwi. Inaczej pojawi się pleśń.",
+    "uk": "Висушіть усе за 24–48 годин. Відчиніть вікна й двері. Інакше з’явиться пліснява.",
+    "tr": "Her şeyi 24–48 saat içinde kurutun. Pencere ve kapıları açın. Yoksa küf oluşur."
+   },
+   {
+    "nl": "Maak harde oppervlakken schoon met heet water en afwasmiddel. Gooi weg wat je niet kunt wassen en drogen.",
+    "en": "Clean hard surfaces with hot water and washing-up liquid. Throw away what you cannot wash and dry.",
+    "de": "Reinige harte Flächen mit heißem Wasser und Spülmittel. Wirf weg, was du nicht waschen und trocknen kannst.",
+    "fr": "Nettoyez les surfaces dures à l’eau chaude et au liquide vaisselle. Jetez ce qui ne peut être lavé et séché.",
+    "es": "Limpia las superficies duras con agua caliente y lavavajillas. Tira lo que no puedas lavar y secar.",
+    "pl": "Twarde powierzchnie myj gorącą wodą z płynem do naczyń. Wyrzuć to, czego nie da się umyć i wysuszyć.",
+    "uk": "Тверді поверхні мийте гарячою водою із засобом для посуду. Викиньте те, що не можна вимити й висушити.",
+    "tr": "Sert yüzeyleri sıcak su ve bulaşık deterjanıyla temizleyin. Yıkanıp kurutulamayanları atın."
+   },
+   {
+    "nl": "Meng bleekmiddel nooit met ammoniak of een ander schoonmaakmiddel. Dan komt er giftig gas vrij.",
+    "en": "Never mix bleach with ammonia or another cleaner. It releases toxic gas.",
+    "de": "Misch Bleichmittel nie mit Ammoniak oder anderen Reinigern. Dabei entsteht giftiges Gas.",
+    "fr": "Ne mélangez jamais la Javel avec de l’ammoniaque ou un autre produit. Un gaz toxique se dégage.",
+    "es": "Nunca mezcles lejía con amoníaco u otro limpiador. Suelta gas tóxico.",
+    "pl": "Nigdy nie mieszaj wybielacza z amoniakiem ani innym środkiem. Powstaje trujący gaz.",
+    "uk": "Ніколи не змішуйте відбілювач з аміаком чи іншим засобом. Виділяється отруйний газ.",
+    "tr": "Çamaşır suyunu asla amonyak veya başka temizleyiciyle karıştırmayın. Zehirli gaz çıkar."
+   },
+   {
+    "nl": "Maak foto’s van de schade voor de verzekering voordat je iets weggooit.",
+    "en": "Take photos of the damage for the insurance before you throw anything away.",
+    "de": "Fotografier den Schaden für die Versicherung, bevor du etwas wegwirfst.",
+    "fr": "Photographiez les dégâts pour l’assurance avant de jeter quoi que ce soit.",
+    "es": "Haz fotos de los daños para el seguro antes de tirar nada.",
+    "pl": "Zanim coś wyrzucisz, zrób zdjęcia szkód dla ubezpieczyciela.",
+    "uk": "Перш ніж щось викидати, сфотографуйте збитки для страхової.",
+    "tr": "Bir şey atmadan önce sigorta için hasarın fotoğrafını çekin."
+   }
+  ]
+ },
+ {
+  "id": "steun",
+  "icon": "🤝",
+  "bron": "WHO",
+  "url": "https://www.who.int/publications/i/item/9789241548205",
+  "titel": {
+   "nl": "Iemand steunen na een schok",
+   "en": "Supporting someone after a shock",
+   "de": "Jemandem nach einem Schock beistehen",
+   "fr": "Soutenir quelqu’un après un choc",
+   "es": "Apoyar a alguien tras un golpe duro",
+   "pl": "Jak wesprzeć kogoś po wstrząsie",
+   "uk": "Як підтримати людину після потрясіння",
+   "tr": "Sarsıcı olay sonrası destek olma"
+  },
+  "stap": [
+   {
+    "nl": "Kijk: is het hier veilig? Wie heeft dringend hulp nodig? Wie is erg van streek?",
+    "en": "Look: is it safe here? Who needs urgent help? Who is very upset?",
+    "de": "Schau: Ist es hier sicher? Wer braucht dringend Hilfe? Wer ist sehr aufgewühlt?",
+    "fr": "Regardez : est-ce sûr ici ? Qui a un besoin urgent ? Qui est bouleversé ?",
+    "es": "Mira: ¿es seguro? ¿Quién necesita ayuda urgente? ¿Quién está muy afectado?",
+    "pl": "Patrz: czy tu jest bezpiecznie? Kto pilnie potrzebuje pomocy? Kto jest bardzo wzburzony?",
+    "uk": "Дивіться: чи тут безпечно? Кому терміново потрібна допомога? Хто дуже схвильований?",
+    "tr": "Bakın: burası güvenli mi? Kimin acil yardıma ihtiyacı var? Kim çok sarsılmış?"
+   },
+   {
+    "nl": "Luister: stel je voor en vraag wat iemand nodig heeft. Blijf rustig en dichtbij. Dwing niemand om te praten.",
+    "en": "Listen: introduce yourself and ask what they need. Stay calm and close. Do not force anyone to talk.",
+    "de": "Hör zu: Stell dich vor und frag, was gebraucht wird. Bleib ruhig und in der Nähe. Dräng niemanden zum Reden.",
+    "fr": "Écoutez : présentez-vous et demandez de quoi la personne a besoin. Restez calme et proche. Ne forcez personne à parler.",
+    "es": "Escucha: preséntate y pregunta qué necesita. Mantén la calma y quédate cerca. No obligues a nadie a hablar.",
+    "pl": "Słuchaj: przedstaw się i zapytaj, czego potrzeba. Zachowaj spokój i bądź blisko. Nie zmuszaj do rozmowy.",
+    "uk": "Слухайте: назвіться й запитайте, що потрібно. Будьте спокійні й поруч. Не змушуйте говорити.",
+    "tr": "Dinleyin: kendinizi tanıtın ve neye ihtiyacı olduğunu sorun. Sakin ve yakın kalın. Kimseyi konuşmaya zorlamayın."
+   },
+   {
+    "nl": "Breng in contact: help met water, informatie en het bereiken van familie of hulp.",
+    "en": "Link: help with water, information and reaching family or services.",
+    "de": "Verbinde: Hilf mit Wasser, Informationen und dem Kontakt zu Familie oder Hilfsstellen.",
+    "fr": "Reliez : aidez à trouver de l’eau, des informations, la famille ou des services.",
+    "es": "Conecta: ayuda con agua, información y a contactar con familia o servicios.",
+    "pl": "Połącz: pomóż z wodą, informacjami i dotarciem do rodziny lub służb.",
+    "uk": "З’єднайте: допоможіть із водою, інформацією та зв’язком із рідними чи службами.",
+    "tr": "Bağlantı kurun: su, bilgi ve aileye ya da yardıma ulaşma konusunda destek olun."
+   },
+   {
+    "nl": "Beloof niets wat je niet zeker weet. Oordeel niet en vertel het verhaal niet door.",
+    "en": "Do not promise what you are not sure of. Do not judge, and do not pass on their story.",
+    "de": "Versprich nichts, was du nicht sicher weißt. Urteile nicht und erzähl die Geschichte nicht weiter.",
+    "fr": "Ne promettez rien d’incertain. Ne jugez pas et ne répétez pas son histoire.",
+    "es": "No prometas nada de lo que no estés seguro. No juzgues ni cuentes su historia a otros.",
+    "pl": "Nie obiecuj tego, czego nie jesteś pewien. Nie oceniaj i nie powtarzaj czyjejś historii.",
+    "uk": "Не обіцяйте того, в чому не певні. Не засуджуйте й не переказуйте чужу історію.",
+    "tr": "Emin olmadığınız şeyi söz vermeyin. Yargılamayın, anlattıklarını başkalarına aktarmayın."
+   },
+   {
+    "nl": "Laat kinderen bij hun ouders of verzorgers. Vertel in simpele woorden wat er gebeurt.",
+    "en": "Keep children with their parents or carers. Explain in simple words what is happening.",
+    "de": "Lass Kinder bei ihren Eltern oder Betreuern. Erklär mit einfachen Worten, was passiert.",
+    "fr": "Laissez les enfants avec leurs parents ou proches. Expliquez avec des mots simples ce qui se passe.",
+    "es": "Deja a los niños con sus padres o cuidadores. Explica con palabras sencillas lo que pasa.",
+    "pl": "Dzieci powinny być z rodzicami lub opiekunami. Prostymi słowami wyjaśnij, co się dzieje.",
+    "uk": "Діти мають бути з батьками чи опікунами. Простими словами поясніть, що відбувається.",
+    "tr": "Çocukları anne babasıyla veya bakıcısıyla bırakın. Olanları basit sözlerle anlatın."
+   },
+   {
+    "nl": "Denk ook aan jezelf: rust, eet en praat met iemand. Is iemand in gevaar of een gevaar voor anderen, bel dan 112.",
+    "en": "Look after yourself too: rest, eat and talk to someone. If someone is in danger or a danger to others, call 112.",
+    "de": "Denk auch an dich: ausruhen, essen, mit jemandem reden. Ist jemand in Gefahr oder eine Gefahr für andere, ruf 112 an.",
+    "fr": "Pensez aussi à vous : reposez-vous, mangez, parlez à quelqu’un. Si une personne est en danger ou dangereuse pour les autres, appelez le 112.",
+    "es": "Cuídate también: descansa, come y habla con alguien. Si alguien está en peligro o es un peligro para otros, llama al 112.",
+    "pl": "Zadbaj też o siebie: odpocznij, zjedz, porozmawiaj z kimś. Gdy ktoś jest w niebezpieczeństwie lub zagraża innym, dzwoń pod 112.",
+    "uk": "Подбайте й про себе: відпочиньте, поїжте, поговоріть із кимось. Якщо людина в небезпеці чи небезпечна для інших, телефонуйте 112.",
+    "tr": "Kendinizi de düşünün: dinlenin, yiyin, biriyle konuşun. Biri tehlikedeyse veya başkaları için tehlikeliyse 112’yi arayın."
+   }
+  ]
+ },
+ {
+  "id": "opslag",
+  "icon": "🛢",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/water-emergency/about/",
+  "titel": {
+   "nl": "Water bewaren",
+   "en": "Storing water",
+   "de": "Wasser lagern",
+   "fr": "Stocker l’eau",
+   "es": "Guardar agua",
+   "pl": "Przechowywanie wody",
+   "uk": "Зберігання води",
+   "tr": "Su saklama"
+  },
+  "stap": [
+   {
+    "nl": "Reken op minstens 3 liter drinkwater per persoon per dag. Neem meer voor hitte, zwangeren, zieken, wassen en huisdieren.",
+    "en": "Count on at least 3 litres of drinking water per person per day. Take more for heat, pregnancy, illness, washing and pets.",
+    "de": "Rechne mit mindestens 3 Litern Trinkwasser pro Person und Tag. Nimm mehr für Hitze, Schwangere, Kranke, Waschen und Haustiere.",
+    "fr": "Prévoyez au moins 3 litres d’eau potable par personne et par jour. Plus en cas de chaleur, grossesse, maladie, toilette et animaux.",
+    "es": "Calcula al menos 3 litros de agua potable por persona y día. Más con calor, embarazo, enfermedad, aseo y mascotas.",
+    "pl": "Licz co najmniej 3 litry wody pitnej na osobę dziennie. Więcej na upał, ciążę, chorobę, mycie i zwierzęta.",
+    "uk": "Розраховуйте щонайменше 3 літри питної води на людину на день. Більше — для спеки, вагітних, хворих, миття й тварин.",
+    "tr": "Kişi başı günde en az 3 litre içme suyu hesaplayın. Sıcak, hamilelik, hastalık, temizlik ve hayvanlar için daha fazla alın."
+   },
+   {
+    "nl": "Flessenwater in de dichte verpakking is het makkelijkst. Let op de datum.",
+    "en": "Bottled water in sealed packaging is easiest. Check the date.",
+    "de": "Flaschenwasser in geschlossener Verpackung ist am einfachsten. Achte auf das Datum.",
+    "fr": "L’eau en bouteille fermée est la plus simple. Vérifiez la date.",
+    "es": "El agua embotellada sin abrir es lo más fácil. Mira la fecha.",
+    "pl": "Najprościej trzymać wodę butelkowaną w zamkniętym opakowaniu. Sprawdzaj datę.",
+    "uk": "Найпростіше — бутильована вода в закритій упаковці. Стежте за датою.",
+    "tr": "En kolayı kapalı ambalajlı şişe suyudur. Tarihine bakın."
+   },
+   {
+    "nl": "Zelf vullen? Gebruik een schone jerrycan die voor drinkwater is gemaakt. Was en spoel hem eerst goed.",
+    "en": "Filling your own? Use a clean jerrycan made for drinking water. Wash and rinse it well first.",
+    "de": "Selbst abfüllen? Nimm einen sauberen Kanister für Trinkwasser. Wasch und spül ihn vorher gut.",
+    "fr": "Vous remplissez vous-même ? Prenez un bidon propre prévu pour l’eau potable. Lavez-le et rincez-le bien.",
+    "es": "¿Lo llenas tú? Usa un bidón limpio para agua potable. Lávalo y acláralo bien antes.",
+    "pl": "Napełniasz sam? Użyj czystego kanistra do wody pitnej. Najpierw dobrze go umyj i wypłucz.",
+    "uk": "Набираєте самі? Візьміть чисту каністру для питної води. Спершу добре вимийте й сполосніть.",
+    "tr": "Kendiniz mi dolduruyorsunuz? İçme suyu için yapılmış temiz bidon kullanın. Önce iyice yıkayıp durulayın."
+   },
+   {
+    "nl": "Zet de datum erop en bewaar het koel en donker. Ververs zelf gevuld water elk halfjaar.",
+    "en": "Write the date on it and keep it cool and dark. Replace self-filled water every six months.",
+    "de": "Schreib das Datum darauf und lagere es kühl und dunkel. Tausch selbst abgefülltes Wasser alle sechs Monate.",
+    "fr": "Notez la date et gardez-la au frais et à l’abri de la lumière. Renouvelez tous les six mois l’eau que vous avez mise en bidon.",
+    "es": "Pon la fecha y guárdala en un lugar fresco y oscuro. Cambia cada seis meses el agua que hayas llenado tú.",
+    "pl": "Zapisz datę i trzymaj w chłodzie i ciemności. Wodę nalaną samodzielnie wymieniaj co pół roku.",
+    "uk": "Напишіть дату й тримайте в прохолоді та темряві. Самостійно набрану воду міняйте кожні пів року.",
+    "tr": "Üzerine tarih yazın, serin ve karanlıkta saklayın. Kendi doldurduğunuz suyu altı ayda bir yenileyin."
+   },
+   {
+    "nl": "Waarschuwt de overheid voor een tekort en komt er nog schoon water uit de kraan? Vul dan flessen, pannen en emmers.",
+    "en": "Do the authorities warn of a shortage while clean water still runs? Fill bottles, pans and buckets.",
+    "de": "Warnen die Behörden vor Mangel und kommt noch sauberes Wasser? Füll Flaschen, Töpfe und Eimer.",
+    "fr": "Les autorités annoncent une pénurie et l’eau propre coule encore ? Remplissez bouteilles, casseroles et seaux.",
+    "es": "¿Avisan de escasez y aún sale agua limpia? Llena botellas, ollas y cubos.",
+    "pl": "Władze ostrzegają przed brakiem, a czysta woda jeszcze leci? Napełnij butelki, garnki i wiadra.",
+    "uk": "Влада попереджає про нестачу, а чиста вода ще тече? Наповніть пляшки, каструлі й відра.",
+    "tr": "Yetkililer kesinti uyarısı yaptı ve temiz su hâlâ akıyor mu? Şişe, tencere ve kovaları doldurun."
+   }
+  ]
+ },
+ {
+  "id": "straling",
+  "icon": "☢",
+  "bron": "CDC",
+  "url": "https://www.cdc.gov/radiation-emergencies/response/",
+  "titel": {
+   "nl": "Straling",
+   "en": "Radiation",
+   "de": "Strahlung",
+   "fr": "Radiations",
+   "es": "Radiación",
+   "pl": "Promieniowanie",
+   "uk": "Радіація",
+   "tr": "Radyasyon"
+  },
+  "stap": [
+   {
+    "nl": "Ga meteen een stevig gebouw in. Een auto beschermt niet goed.",
+    "en": "Go into a solid building at once. A car does not protect well.",
+    "de": "Geh sofort in ein festes Gebäude. Ein Auto schützt schlecht.",
+    "fr": "Entrez tout de suite dans un bâtiment solide. Une voiture protège mal.",
+    "es": "Entra enseguida en un edificio sólido. Un coche no protege bien.",
+    "pl": "Natychmiast wejdź do solidnego budynku. Samochód słabo chroni.",
+    "uk": "Негайно зайдіть у міцну будівлю. Авто захищає погано.",
+    "tr": "Hemen sağlam bir binaya girin. Araba iyi korumaz."
+   },
+   {
+    "nl": "Ga naar de kelder of naar het midden van het gebouw, ver van ramen, buitenmuren en dak.",
+    "en": "Go to the basement or the middle of the building, away from windows, outer walls and the roof.",
+    "de": "Geh in den Keller oder in die Mitte des Gebäudes, weg von Fenstern, Außenwänden und Dach.",
+    "fr": "Allez à la cave ou au centre du bâtiment, loin des fenêtres, des murs extérieurs et du toit.",
+    "es": "Ve al sótano o al centro del edificio, lejos de ventanas, paredes exteriores y tejado.",
+    "pl": "Idź do piwnicy lub na środek budynku, z dala od okien, ścian zewnętrznych i dachu.",
+    "uk": "Ідіть у підвал або в центр будівлі, подалі від вікон, зовнішніх стін і даху.",
+    "tr": "Bodruma veya binanın ortasına, pencere, dış duvar ve çatıdan uzağa gidin."
+   },
+   {
+    "nl": "Was je buiten? Trek je buitenste kleren voorzichtig uit en doe ze in een dichte zak. Was je huid en haar met water en zeep. Schrob niet.",
+    "en": "Were you outside? Take off your outer clothes carefully and seal them in a bag. Wash skin and hair with soap and water. Do not scrub.",
+    "de": "Warst du draußen? Zieh die äußere Kleidung vorsichtig aus und verschließ sie in einem Beutel. Wasch Haut und Haare mit Wasser und Seife. Nicht schrubben.",
+    "fr": "Vous étiez dehors ? Retirez doucement vos vêtements extérieurs et fermez-les dans un sac. Lavez peau et cheveux à l’eau et au savon, sans frotter fort.",
+    "es": "¿Estabas fuera? Quítate con cuidado la ropa exterior y ciérrala en una bolsa. Lava piel y pelo con agua y jabón. No frotes fuerte.",
+    "pl": "Byłeś na zewnątrz? Ostrożnie zdejmij wierzchnie ubranie i zamknij je w worku. Umyj skórę i włosy wodą z mydłem. Nie szoruj.",
+    "uk": "Були надворі? Обережно зніміть верхній одяг і закрийте в пакеті. Вимийте шкіру й волосся водою з милом. Не тріть сильно.",
+    "tr": "Dışarıda mıydınız? Dış giysilerinizi dikkatle çıkarıp torbada kapatın. Cildinizi ve saçınızı su ve sabunla yıkayın. Ovalamayın."
+   },
+   {
+    "nl": "Sluit ramen en deuren en zet de ventilatie uit. Blijf minstens 24 uur binnen, tot de overheid zegt dat je weg mag.",
+    "en": "Close windows and doors and turn off ventilation. Stay in for at least 24 hours, until the authorities say you may leave.",
+    "de": "Schließ Fenster und Türen und schalt die Lüftung aus. Bleib mindestens 24 Stunden drinnen, bis die Behörden Entwarnung geben.",
+    "fr": "Fermez fenêtres et portes, coupez la ventilation. Restez à l’intérieur au moins 24 heures, jusqu’à l’accord des autorités.",
+    "es": "Cierra ventanas y puertas y apaga la ventilación. Quédate dentro al menos 24 horas, hasta que las autoridades permitan salir.",
+    "pl": "Zamknij okna i drzwi, wyłącz wentylację. Zostań w środku co najmniej 24 godziny, aż władze pozwolą wyjść.",
+    "uk": "Зачиніть вікна й двері, вимкніть вентиляцію. Залишайтеся всередині щонайменше 24 години, доки влада не дозволить вийти.",
+    "tr": "Pencere ve kapıları kapatın, havalandırmayı durdurun. Yetkililer izin verene dek en az 24 saat içeride kalın."
+   },
+   {
+    "nl": "Neem jodiumtabletten alleen als de overheid dat zegt. Ze beschermen alleen je schildklier.",
+    "en": "Take iodine tablets only if the authorities tell you to. They only protect your thyroid.",
+    "de": "Nimm Jodtabletten nur, wenn die Behörden es sagen. Sie schützen nur die Schilddrüse.",
+    "fr": "Ne prenez des comprimés d’iode que sur consigne des autorités. Ils ne protègent que la thyroïde.",
+    "es": "Toma pastillas de yodo solo si lo dicen las autoridades. Solo protegen la tiroides.",
+    "pl": "Tabletki z jodem bierz tylko na polecenie władz. Chronią wyłącznie tarczycę.",
+    "uk": "Приймайте таблетки йоду лише за вказівкою влади. Вони захищають тільки щитоподібну залозу.",
+    "tr": "İyot tabletini yalnızca yetkililer söylerse alın. Sadece tiroidi korur."
+   },
+   {
+    "nl": "Eet en drink alleen uit dichte verpakkingen. Luister naar de radio.",
+    "en": "Eat and drink only from sealed packaging. Listen to the radio.",
+    "de": "Iss und trink nur aus verschlossenen Packungen. Hör Radio.",
+    "fr": "Mangez et buvez seulement des produits fermés. Écoutez la radio.",
+    "es": "Come y bebe solo de envases cerrados. Escucha la radio.",
+    "pl": "Jedz i pij tylko z zamkniętych opakowań. Słuchaj radia.",
+    "uk": "Їжте й пийте лише із закритих упаковок. Слухайте радіо.",
+    "tr": "Yalnızca kapalı ambalajdan yiyip için. Radyo dinleyin."
+   }
+  ]
+ },
+ {
+  "id": "onweer",
+  "icon": "⛈",
+  "bron": "NOAA",
+  "url": "https://www.weather.gov/safety/lightning-outdoors",
+  "titel": {
+   "nl": "Onweer buiten",
+   "en": "Thunderstorm outdoors",
+   "de": "Gewitter im Freien",
+   "fr": "Orage dehors",
+   "es": "Tormenta al aire libre",
+   "pl": "Burza na zewnątrz",
+   "uk": "Гроза просто неба",
+   "tr": "Dışarıda fırtına ve yıldırım"
+  },
+  "stap": [
+   {
+    "nl": "Hoor je onweer? Dan kan de bliksem je al raken. Ga meteen naar binnen.",
+    "en": "Can you hear thunder? Then lightning can already reach you. Go inside at once.",
+    "de": "Hörst du Donner? Dann kann dich der Blitz schon treffen. Geh sofort hinein.",
+    "fr": "Vous entendez le tonnerre ? La foudre peut déjà vous atteindre. Rentrez tout de suite.",
+    "es": "¿Oyes truenos? El rayo ya puede alcanzarte. Entra enseguida.",
+    "pl": "Słyszysz grzmot? Piorun może cię już dosięgnąć. Natychmiast wejdź do środka.",
+    "uk": "Чуєте грім? Блискавка вже може вас дістати. Негайно зайдіть у приміщення.",
+    "tr": "Gök gürültüsü mü duyuyorsunuz? Yıldırım size ulaşabilir. Hemen içeri girin."
+   },
+   {
+    "nl": "Veilig zijn een stevig gebouw of een auto met een dak en dichte ramen. Een tent, schuurtje of afdak is niet veilig.",
+    "en": "A solid building or a car with a hard roof and closed windows is safe. A tent, small shed or canopy is not.",
+    "de": "Sicher sind ein festes Gebäude oder ein Auto mit Dach und geschlossenen Fenstern. Zelt, Hütte oder Unterstand nicht.",
+    "fr": "Un bâtiment solide ou une voiture à toit rigide, vitres fermées, est sûr. Une tente, un cabanon ou un auvent ne l’est pas.",
+    "es": "Son seguros un edificio sólido o un coche con techo y ventanas cerradas. Una tienda, caseta o marquesina no.",
+    "pl": "Bezpieczny jest solidny budynek lub samochód z dachem i zamkniętymi oknami. Namiot, szopa czy wiata nie.",
+    "uk": "Безпечно в міцній будівлі або в авто з дахом і зачиненими вікнами. Намет, сарай чи навіс небезпечні.",
+    "tr": "Sağlam bina veya tavanlı, camları kapalı araba güvenlidir. Çadır, kulübe veya sundurma güvenli değildir."
+   },
+   {
+    "nl": "Kun je nergens naar binnen? Blijf weg van losse bomen, heuveltoppen, water en metalen hekken. Ga lager staan.",
+    "en": "Nowhere to go inside? Stay away from lone trees, hilltops, water and metal fences. Go lower.",
+    "de": "Kein Unterschlupf? Bleib weg von einzelnen Bäumen, Hügelkuppen, Wasser und Metallzäunen. Geh tiefer.",
+    "fr": "Aucun abri ? Éloignez-vous des arbres isolés, des sommets, de l’eau et des clôtures métalliques. Descendez.",
+    "es": "¿No hay refugio? Aléjate de árboles aislados, cimas, agua y vallas metálicas. Baja a una zona más baja.",
+    "pl": "Nie ma schronienia? Trzymaj się z dala od pojedynczych drzew, szczytów, wody i metalowych płotów. Zejdź niżej.",
+    "uk": "Немає укриття? Тримайтеся подалі від поодиноких дерев, вершин, води й металевих огорож. Спустіться нижче.",
+    "tr": "Sığınacak yer yok mu? Tek ağaçlardan, tepelerden, sudan ve metal çitlerden uzak durun. Daha alçağa inin."
+   },
+   {
+    "nl": "Met een groep? Ga ver uit elkaar staan.",
+    "en": "In a group? Spread out.",
+    "de": "In einer Gruppe? Verteilt euch.",
+    "fr": "En groupe ? Écartez-vous.",
+    "es": "¿En grupo? Separaos.",
+    "pl": "W grupie? Rozejdźcie się.",
+    "uk": "У групі? Розійдіться.",
+    "tr": "Grup halinde misiniz? Aranızı açın."
+   },
+   {
+    "nl": "Wacht 30 minuten na de laatste donder voordat je weer naar buiten gaat.",
+    "en": "Wait 30 minutes after the last thunder before going out again.",
+    "de": "Warte 30 Minuten nach dem letzten Donner, bevor du wieder hinausgehst.",
+    "fr": "Attendez 30 minutes après le dernier coup de tonnerre avant de ressortir.",
+    "es": "Espera 30 minutos tras el último trueno antes de salir.",
+    "pl": "Odczekaj 30 minut po ostatnim grzmocie, zanim wyjdziesz.",
+    "uk": "Зачекайте 30 хвилин після останнього грому, перш ніж виходити.",
+    "tr": "Tekrar çıkmadan önce son gök gürültüsünden sonra 30 dakika bekleyin."
+   },
+   {
+    "nl": "Iemand geraakt? Je kunt die persoon veilig aanraken. Bel 112 en begin zo nodig met reanimeren.",
+    "en": "Someone struck? You can safely touch them. Call 112 and start CPR if needed.",
+    "de": "Jemand getroffen? Du kannst die Person gefahrlos anfassen. Ruf 112 an und beginne bei Bedarf mit der Wiederbelebung.",
+    "fr": "Quelqu’un est foudroyé ? Vous pouvez le toucher sans danger. Appelez le 112 et réanimez si besoin.",
+    "es": "¿Alguien alcanzado? Puedes tocarlo sin peligro. Llama al 112 y empieza la RCP si hace falta.",
+    "pl": "Ktoś został porażony? Możesz go bezpiecznie dotykać. Dzwoń pod 112 i w razie potrzeby zacznij RKO.",
+    "uk": "Когось уразило? Торкатися людини безпечно. Телефонуйте 112 і за потреби починайте реанімацію.",
+    "tr": "Birine mi çarptı? Ona dokunmak güvenlidir. 112’yi arayın ve gerekirse kalp masajına başlayın."
+   }
+  ]
+ },
+ {
+  "id": "auto",
+  "icon": "🚗",
+  "bron": "NOAA",
+  "url": "https://www.weather.gov/safety/winter-during",
+  "titel": {
+   "nl": "Vast in de auto bij sneeuw",
+   "en": "Stuck in the car in snow",
+   "de": "Im Schnee im Auto festsitzen",
+   "fr": "Bloqué en voiture dans la neige",
+   "es": "Atrapado en el coche con nieve",
+   "pl": "Uwięziony w aucie w śniegu",
+   "uk": "Застрягли в авто в снігу",
+   "tr": "Karda arabada mahsur kalma"
+  },
+  "stap": [
+   {
+    "nl": "Blijf in de auto. In een sneeuwstorm verdwaal je snel. Bel om hulp en geef je locatie door.",
+    "en": "Stay in the car. You get lost quickly in a snowstorm. Call for help and give your location.",
+    "de": "Bleib im Auto. Im Schneesturm verirrst du dich schnell. Ruf Hilfe und gib deinen Standort durch.",
+    "fr": "Restez dans la voiture. On se perd vite dans une tempête de neige. Appelez à l’aide et donnez votre position.",
+    "es": "Quédate en el coche. En una nevada te pierdes enseguida. Pide ayuda y da tu ubicación.",
+    "pl": "Zostań w samochodzie. W śnieżycy łatwo się zgubić. Wezwij pomoc i podaj położenie.",
+    "uk": "Залишайтеся в авто. У хуртовину легко заблукати. Викличте допомогу й повідомте місце.",
+    "tr": "Arabada kalın. Kar fırtınasında çabuk kaybolursunuz. Yardım isteyip konumunuzu bildirin."
+   },
+   {
+    "nl": "Maak eerst de uitlaat sneeuwvrij en houd hem vrij. Anders komt er koolmonoxide in de auto.",
+    "en": "First clear the exhaust pipe of snow and keep it clear. Otherwise carbon monoxide gets into the car.",
+    "de": "Mach zuerst den Auspuff schneefrei und halt ihn frei. Sonst gelangt Kohlenmonoxid ins Auto.",
+    "fr": "Dégagez d’abord le pot d’échappement et gardez-le libre. Sinon le monoxyde de carbone entre dans la voiture.",
+    "es": "Quita primero la nieve del tubo de escape y mantenlo libre. Si no, entra monóxido de carbono.",
+    "pl": "Najpierw odśnież rurę wydechową i utrzymuj ją czystą. Inaczej do auta dostanie się tlenek węgla.",
+    "uk": "Спершу звільніть вихлопну трубу від снігу й тримайте її чистою. Інакше в авто потрапить чадний газ.",
+    "tr": "Önce egzozu kardan temizleyin ve açık tutun. Yoksa arabaya karbonmonoksit girer."
+   },
+   {
+    "nl": "Laat de motor ongeveer 10 minuten per uur draaien voor warmte. Zet daarbij een raam op een kier.",
+    "en": "Run the engine for about 10 minutes an hour for heat. Open a window slightly while you do.",
+    "de": "Lass den Motor etwa 10 Minuten pro Stunde laufen. Öffne dabei ein Fenster einen Spalt.",
+    "fr": "Faites tourner le moteur environ 10 minutes par heure pour chauffer. Entrouvrez une vitre.",
+    "es": "Enciende el motor unos 10 minutos por hora para calentarte. Abre un poco una ventanilla.",
+    "pl": "Włączaj silnik na około 10 minut co godzinę. Uchyl wtedy okno.",
+    "uk": "Вмикайте двигун приблизно на 10 хвилин щогодини. Трохи відчиніть вікно.",
+    "tr": "Isınmak için motoru saatte yaklaşık 10 dakika çalıştırın. Bu sırada camı aralayın."
+   },
+   {
+    "nl": "Bind een felgekleurde doek aan de deur. Doe ’s nachts de binnenlamp aan als de motor draait.",
+    "en": "Tie a bright cloth to the door. At night, turn on the inside light while the engine runs.",
+    "de": "Bind ein auffälliges Tuch an die Tür. Schalt nachts das Innenlicht ein, wenn der Motor läuft.",
+    "fr": "Attachez un tissu voyant à la portière. La nuit, allumez le plafonnier quand le moteur tourne.",
+    "es": "Ata un paño llamativo a la puerta. De noche, enciende la luz interior con el motor en marcha.",
+    "pl": "Przywiąż do drzwi jaskrawą szmatkę. W nocy włączaj lampkę, gdy silnik pracuje.",
+    "uk": "Прив’яжіть до дверей яскраву тканину. Уночі вмикайте світло в салоні, коли двигун працює.",
+    "tr": "Kapıya parlak renkli bir bez bağlayın. Gece motor çalışırken iç lambayı açın."
+   },
+   {
+    "nl": "Beweeg je armen en benen, kruip bij elkaar en slaap om de beurt.",
+    "en": "Move your arms and legs, huddle together and take turns sleeping.",
+    "de": "Beweg Arme und Beine, rückt zusammen und schlaft abwechselnd.",
+    "fr": "Bougez bras et jambes, serrez-vous et dormez à tour de rôle.",
+    "es": "Mueve brazos y piernas, juntaos y dormid por turnos.",
+    "pl": "Ruszaj rękami i nogami, przytulcie się i śpijcie na zmianę.",
+    "uk": "Рухайте руками й ногами, туліться одне до одного й спіть по черзі.",
+    "tr": "Kollarınızı ve bacaklarınızı hareket ettirin, birbirinize sokulun ve sırayla uyuyun."
+   },
+   {
+    "nl": "Leg in de winter klaar: deken, water, eten, zaklamp, powerbank, schep en warme kleren.",
+    "en": "In winter, keep ready: blanket, water, food, torch, power bank, shovel and warm clothes.",
+    "de": "Halte im Winter bereit: Decke, Wasser, Essen, Taschenlampe, Powerbank, Schaufel und warme Kleidung.",
+    "fr": "En hiver, prévoyez : couverture, eau, nourriture, lampe, batterie externe, pelle et vêtements chauds.",
+    "es": "En invierno lleva: manta, agua, comida, linterna, batería externa, pala y ropa de abrigo.",
+    "pl": "Zimą miej w aucie: koc, wodę, jedzenie, latarkę, powerbank, łopatę i ciepłe ubrania.",
+    "uk": "Узимку майте в авто: ковдру, воду, їжу, ліхтарик, павербанк, лопату й теплий одяг.",
+    "tr": "Kışın hazır bulundurun: battaniye, su, yiyecek, fener, powerbank, kürek ve sıcak giysi."
+   }
+  ]
+ },
+ {
+  "id": "vluchtplan",
+  "icon": "🚪",
+  "bron": "Ready.gov",
+  "url": "https://www.ready.gov/home-fire-escape-plan",
+  "titel": {
+   "nl": "Vluchtplan bij brand",
+   "en": "Fire escape plan",
+   "de": "Fluchtplan bei Feuer",
+   "fr": "Plan d’évacuation incendie",
+   "es": "Plan de escape en caso de incendio",
+   "pl": "Plan ucieczki przed pożarem",
+   "uk": "План евакуації під час пожежі",
+   "tr": "Yangın kaçış planı"
+  },
+  "stap": [
+   {
+    "nl": "Hang op elke verdieping en in elke slaapkamer een rookmelder. Test ze regelmatig.",
+    "en": "Fit a smoke alarm on every floor and in every bedroom. Test them regularly.",
+    "de": "Häng auf jeder Etage und in jedem Schlafzimmer einen Rauchmelder auf. Teste sie regelmäßig.",
+    "fr": "Installez un détecteur de fumée à chaque étage et dans chaque chambre. Testez-les régulièrement.",
+    "es": "Pon un detector de humo en cada planta y dormitorio. Pruébalos con regularidad.",
+    "pl": "Zamontuj czujnik dymu na każdym piętrze i w każdej sypialni. Regularnie je testuj.",
+    "uk": "Установіть датчик диму на кожному поверсі й у кожній спальні. Регулярно перевіряйте.",
+    "tr": "Her kata ve her yatak odasına duman alarmı takın. Düzenli olarak test edin."
+   },
+   {
+    "nl": "Bedenk twee manieren om uit elke kamer te komen. Leg de sleutels altijd op dezelfde plek.",
+    "en": "Think of two ways out of every room. Always keep the keys in the same place.",
+    "de": "Überleg dir zwei Wege aus jedem Raum. Leg die Schlüssel immer an denselben Platz.",
+    "fr": "Prévoyez deux issues pour chaque pièce. Gardez les clés toujours au même endroit.",
+    "es": "Piensa dos salidas para cada habitación. Deja las llaves siempre en el mismo sitio.",
+    "pl": "Zaplanuj dwie drogi wyjścia z każdego pokoju. Klucze trzymaj zawsze w tym samym miejscu.",
+    "uk": "Продумайте два виходи з кожної кімнати. Тримайте ключі завжди в одному місці.",
+    "tr": "Her odadan iki çıkış yolu belirleyin. Anahtarları hep aynı yerde tutun."
+   },
+   {
+    "nl": "Is er rook? Kruip laag over de grond. Voel met de rug van je hand of een deur heet is. Is hij heet, neem dan de andere weg.",
+    "en": "Smoke? Crawl low along the floor. Feel with the back of your hand if a door is hot. If so, use the other way.",
+    "de": "Rauch? Kriech tief am Boden. Fühl mit dem Handrücken, ob eine Tür heiß ist. Wenn ja, nimm den anderen Weg.",
+    "fr": "De la fumée ? Avancez à quatre pattes. Touchez la porte du dos de la main. Si elle est chaude, prenez l’autre issue.",
+    "es": "¿Hay humo? Gatea pegado al suelo. Toca la puerta con el dorso de la mano. Si quema, usa la otra salida.",
+    "pl": "Jest dym? Czołgaj się nisko. Sprawdź grzbietem dłoni, czy drzwi są gorące. Jeśli tak, wybierz drugą drogę.",
+    "uk": "Є дим? Повзіть низько по підлозі. Перевірте тильним боком долоні, чи двері гарячі. Якщо так, ідіть іншим шляхом.",
+    "tr": "Duman mı var? Yere yakın emekleyin. Kapının sıcak olup olmadığını elinizin tersiyle yoklayın. Sıcaksa diğer yolu kullanın."
+   },
+   {
+    "nl": "Doe deuren achter je dicht. Dat houdt vuur en rook tegen. Doe ook ’s nachts de deuren dicht.",
+    "en": "Close doors behind you. That holds back fire and smoke. Close doors at night too.",
+    "de": "Schließ Türen hinter dir. Das hält Feuer und Rauch auf. Schließ Türen auch nachts.",
+    "fr": "Fermez les portes derrière vous : cela freine le feu et la fumée. Fermez-les aussi la nuit.",
+    "es": "Cierra las puertas al salir. Eso frena el fuego y el humo. Ciérralas también de noche.",
+    "pl": "Zamykaj za sobą drzwi. To zatrzymuje ogień i dym. Zamykaj je też na noc.",
+    "uk": "Зачиняйте за собою двері: це стримує вогонь і дим. Зачиняйте їх і на ніч.",
+    "tr": "Arkanızdan kapıları kapatın. Ateşi ve dumanı yavaşlatır. Geceleri de kapatın."
+   },
+   {
+    "nl": "Spreek buiten een verzamelplek af. Bel daar 112 en ga niet terug naar binnen.",
+    "en": "Agree on a meeting point outside. Call 112 there and do not go back in.",
+    "de": "Vereinbart draußen einen Treffpunkt. Ruf dort 112 an und geh nicht zurück.",
+    "fr": "Convenez d’un point de rencontre dehors. Appelez-y le 112 et ne rentrez pas.",
+    "es": "Acordad un punto de encuentro fuera. Llama allí al 112 y no vuelvas a entrar.",
+    "pl": "Ustalcie miejsce zbiórki na zewnątrz. Tam zadzwoń pod 112 i nie wracaj do środka.",
+    "uk": "Домовтеся про місце збору надворі. Там телефонуйте 112 і не повертайтеся всередину.",
+    "tr": "Dışarıda bir toplanma yeri belirleyin. Oradan 112’yi arayın ve içeri dönmeyin."
+   },
+   {
+    "nl": "Oefen twee keer per jaar, ook in het donker. Probeer binnen 2 minuten buiten te zijn.",
+    "en": "Practise twice a year, also in the dark. Try to be out within 2 minutes.",
+    "de": "Übt zweimal im Jahr, auch im Dunkeln. Versucht, in 2 Minuten draußen zu sein.",
+    "fr": "Entraînez-vous deux fois par an, aussi dans le noir. Visez une sortie en 2 minutes.",
+    "es": "Practicad dos veces al año, también a oscuras. Intentad salir en 2 minutos.",
+    "pl": "Ćwiczcie dwa razy w roku, także po ciemku. Spróbujcie wyjść w 2 minuty.",
+    "uk": "Тренуйтеся двічі на рік, також у темряві. Спробуйте вийти за 2 хвилини.",
+    "tr": "Yılda iki kez, karanlıkta da deneyin. 2 dakikada dışarı çıkmaya çalışın."
+   }
+  ]
+ },
+ {
+  "id": "dieren",
+  "icon": "🐾",
+  "bron": "Ready.gov · CDC",
+  "url": "https://www.ready.gov/pets",
+  "titel": {
+   "nl": "Huisdieren in een noodsituatie",
+   "en": "Pets in an emergency",
+   "de": "Haustiere im Notfall",
+   "fr": "Animaux en situation d’urgence",
+   "es": "Mascotas en una emergencia",
+   "pl": "Zwierzęta w kryzysie",
+   "uk": "Домашні тварини в надзвичайній ситуації",
+   "tr": "Acil durumda evcil hayvanlar"
+  },
+  "stap": [
+   {
+    "nl": "Zet eten en water voor minstens een paar dagen klaar, in een dichte, waterdichte bak. Twee weken is beter.",
+    "en": "Keep food and water ready for at least several days, in a closed, waterproof container. Two weeks is better.",
+    "de": "Halte Futter und Wasser für mindestens einige Tage in einem dichten Behälter bereit. Zwei Wochen sind besser.",
+    "fr": "Prévoyez nourriture et eau pour plusieurs jours au moins, dans un bac étanche. Deux semaines, c’est mieux.",
+    "es": "Ten comida y agua para varios días como mínimo, en un recipiente hermético. Mejor dos semanas.",
+    "pl": "Przygotuj karmę i wodę na co najmniej kilka dni w szczelnym pojemniku. Lepiej na dwa tygodnie.",
+    "uk": "Підготуйте корм і воду щонайменше на кілька днів у герметичній ємності. Краще на два тижні.",
+    "tr": "En az birkaç günlük mama ve suyu kapalı, su geçirmez kapta hazır tutun. İki hafta daha iyidir."
+   },
+   {
+    "nl": "Leg een riem, reismand, medicijnen, poepzakjes en iets vertrouwds klaar.",
+    "en": "Keep a lead, carrier, medicines, waste bags and something familiar ready.",
+    "de": "Leg Leine, Transportbox, Medikamente, Kotbeutel und etwas Vertrautes bereit.",
+    "fr": "Préparez laisse, caisse de transport, médicaments, sacs et un objet familier.",
+    "es": "Prepara correa, transportín, medicinas, bolsas y algo familiar.",
+    "pl": "Przygotuj smycz, transporter, leki, woreczki i coś znajomego.",
+    "uk": "Підготуйте повідець, переноску, ліки, пакети й щось знайоме.",
+    "tr": "Tasma, taşıma kabı, ilaç, dışkı torbası ve tanıdık bir eşya hazırlayın."
+   },
+   {
+    "nl": "Laat je dier chippen en houd je telefoonnummer bij de registratie actueel. Zet het nummer ook op de halsband.",
+    "en": "Have your pet microchipped and keep your phone number in the register up to date. Put it on the collar too.",
+    "de": "Lass dein Tier chippen und halte deine Telefonnummer im Register aktuell. Schreib sie auch aufs Halsband.",
+    "fr": "Faites identifier votre animal par puce et tenez votre numéro à jour. Mettez-le aussi sur le collier.",
+    "es": "Ponle microchip y mantén tu teléfono actualizado en el registro. Ponlo también en el collar.",
+    "pl": "Zaczipuj zwierzę i aktualizuj numer telefonu w rejestrze. Umieść go też na obroży.",
+    "uk": "Чипуйте тварину й оновлюйте номер телефону в реєстрі. Напишіть його й на нашийнику.",
+    "tr": "Hayvanınıza çip taktırın ve kayıttaki telefonunuzu güncel tutun. Tasmasına da yazın."
+   },
+   {
+    "nl": "Bewaar een foto van jou samen met je dier. Dan kun je laten zien dat het van jou is.",
+    "en": "Keep a photo of you together with your pet. It shows that it is yours.",
+    "de": "Bewahr ein Foto von dir mit deinem Tier auf. So zeigst du, dass es dir gehört.",
+    "fr": "Gardez une photo de vous avec votre animal pour prouver qu’il est à vous.",
+    "es": "Guarda una foto tuya con tu mascota. Así demuestras que es tuya.",
+    "pl": "Miej zdjęcie swoje ze zwierzęciem. Pokaże, że należy do ciebie.",
+    "uk": "Зберігайте фото себе з твариною. Так ви доведете, що вона ваша.",
+    "tr": "Hayvanınızla birlikte bir fotoğrafınızı saklayın. Sizin olduğunu gösterir."
+   },
+   {
+    "nl": "Ga je weg? Neem je dier mee. Zoek nu al uit waar je samen terechtkunt, want niet elke opvang laat dieren toe.",
+    "en": "Leaving? Take your pet with you. Find out now where you can go together: not every shelter accepts animals.",
+    "de": "Musst du weg? Nimm dein Tier mit. Klär jetzt schon, wohin ihr könnt: Nicht jede Unterkunft nimmt Tiere.",
+    "fr": "Vous partez ? Emmenez votre animal. Renseignez-vous dès maintenant : tous les centres n’acceptent pas les animaux.",
+    "es": "¿Te vas? Llévate a tu mascota. Averigua ya adónde podéis ir: no todos los refugios admiten animales.",
+    "pl": "Wyjeżdżasz? Zabierz zwierzę. Już teraz sprawdź, dokąd możecie iść: nie każdy ośrodek przyjmuje zwierzęta.",
+    "uk": "Їдете? Беріть тварину із собою. Дізнайтеся зараз, куди можна разом: не кожен притулок приймає тварин.",
+    "tr": "Gidiyor musunuz? Hayvanınızı da alın. Birlikte nereye gidebileceğinizi şimdiden öğrenin: her barınak hayvan kabul etmez."
+   }
+  ]
+ },
+ {
+  "id": "diarree",
+  "icon": "🥤",
+  "bron": "Rehydration Project",
+  "url": "https://rehydrate.org/faq/how-to-prepare-ors.htm",
+  "titel": {
+   "nl": "Diarree en uitdroging",
+   "en": "Diarrhoea and dehydration",
+   "de": "Durchfall und Austrocknung",
+   "fr": "Diarrhée et déshydratation",
+   "es": "Diarrea y deshidratación",
+   "pl": "Biegunka i odwodnienie",
+   "uk": "Діарея та зневоднення",
+   "tr": "İshal ve susuz kalma"
+  },
+  "stap": [
+   {
+    "nl": "Drink vaker, steeds kleine slokjes. ORS uit de apotheek is het beste: volg de verpakking.",
+    "en": "Drink more often, in small sips. ORS from the pharmacy is best: follow the pack.",
+    "de": "Trink öfter in kleinen Schlucken. Am besten ist ORS aus der Apotheke: Halte dich an die Packung.",
+    "fr": "Buvez plus souvent, par petites gorgées. Le mieux est une solution de réhydratation de pharmacie : suivez la notice.",
+    "es": "Bebe más a menudo, a sorbos. Lo mejor es el suero oral de farmacia: sigue el envase.",
+    "pl": "Pij częściej, małymi łykami. Najlepszy jest płyn nawadniający z apteki: stosuj według opakowania.",
+    "uk": "Пийте частіше, маленькими ковтками. Найкраще — регідратаційна сіль з аптеки: дотримуйтеся інструкції.",
+    "tr": "Daha sık, küçük yudumlarla için. En iyisi eczaneden alınan ORS’dir: paketteki talimatı izleyin."
+   },
+   {
+    "nl": "Geen ORS? Los in 1 liter veilig water precies 6 afgestreken theelepels suiker en een halve afgestreken theelepel zout op.",
+    "en": "No ORS? In 1 litre of safe water, dissolve exactly 6 level teaspoons of sugar and half a level teaspoon of salt.",
+    "de": "Kein ORS? Lös in 1 Liter sicherem Wasser genau 6 gestrichene Teelöffel Zucker und einen halben gestrichenen Teelöffel Salz auf.",
+    "fr": "Pas de solution ? Dans 1 litre d’eau potable, dissolvez exactement 6 cuillères à café rases de sucre et une demi-cuillère à café rase de sel.",
+    "es": "¿No tienes? Disuelve en 1 litro de agua segura exactamente 6 cucharaditas rasas de azúcar y media cucharadita rasa de sal.",
+    "pl": "Nie masz? W 1 litrze bezpiecznej wody rozpuść dokładnie 6 płaskich łyżeczek cukru i pół płaskiej łyżeczki soli.",
+    "uk": "Немає? Розчиніть в 1 літрі безпечної води рівно 6 чайних ложок цукру без гірки та пів чайної ложки солі без гірки.",
+    "tr": "ORS yok mu? 1 litre güvenli suda tam 6 silme çay kaşığı şeker ve yarım silme çay kaşığı tuz eritin."
+   },
+   {
+    "nl": "Meet precies. Te veel zout is gevaarlijk, vooral voor kinderen. Te veel suiker maakt de diarree erger.",
+    "en": "Measure exactly. Too much salt is dangerous, especially for children. Too much sugar makes diarrhoea worse.",
+    "de": "Miss genau ab. Zu viel Salz ist gefährlich, besonders für Kinder. Zu viel Zucker verschlimmert den Durchfall.",
+    "fr": "Mesurez avec précision. Trop de sel est dangereux, surtout pour les enfants. Trop de sucre aggrave la diarrhée.",
+    "es": "Mide con exactitud. Demasiada sal es peligrosa, sobre todo en niños. Demasiado azúcar empeora la diarrea.",
+    "pl": "Odmierzaj dokładnie. Za dużo soli jest niebezpieczne, zwłaszcza dla dzieci. Za dużo cukru nasila biegunkę.",
+    "uk": "Відміряйте точно. Забагато солі небезпечно, особливо для дітей. Забагато цукру посилює діарею.",
+    "tr": "Tam ölçün. Fazla tuz özellikle çocuklar için tehlikelidir. Fazla şeker ishali artırır."
+   },
+   {
+    "nl": "Blijf een baby borstvoeding of flesvoeding geven. Eet weer gewoon zodra dat lukt.",
+    "en": "Keep breastfeeding or bottle-feeding a baby. Eat normally again as soon as you can.",
+    "de": "Still das Baby weiter oder gib ihm weiter die Flasche. Iss wieder normal, sobald es geht.",
+    "fr": "Continuez à allaiter ou à donner le biberon. Remangez normalement dès que possible.",
+    "es": "Sigue dando el pecho o el biberón al bebé. Vuelve a comer normal en cuanto puedas.",
+    "pl": "Nadal karm niemowlę piersią lub butelką. Jedz normalnie, gdy tylko możesz.",
+    "uk": "Продовжуйте годувати немовля грудьми чи з пляшечки. Їжте звичайно, щойно зможете.",
+    "tr": "Bebeği emzirmeye veya biberonla beslemeye devam edin. Mümkün olunca normal yiyin."
+   },
+   {
+    "nl": "Was vaak je handen en maak de wc goed schoon.",
+    "en": "Wash your hands often and clean the toilet well.",
+    "de": "Wasch dir oft die Hände und putz die Toilette gründlich.",
+    "fr": "Lavez-vous souvent les mains et nettoyez bien les toilettes.",
+    "es": "Lávate las manos a menudo y limpia bien el baño.",
+    "pl": "Często myj ręce i dokładnie czyść toaletę.",
+    "uk": "Часто мийте руки й добре чистьте туалет.",
+    "tr": "Ellerinizi sık yıkayın ve tuvaleti iyi temizleyin."
+   },
+   {
+    "nl": "Bel een arts bij een baby, bloed, hoge koorts, weinig plassen of als het na 3 dagen niet beter is. Bel 112 bij sufheid of verwardheid.",
+    "en": "Call a doctor for a baby, blood, high fever, little urine, or no improvement after 3 days. Call 112 for drowsiness or confusion.",
+    "de": "Ruf einen Arzt an bei einem Baby, Blut, hohem Fieber, wenig Urin oder wenn es nach 3 Tagen nicht besser ist. Ruf 112 an bei Benommenheit oder Verwirrtheit.",
+    "fr": "Appelez un médecin pour un bébé, du sang, une forte fièvre, peu d’urine ou sans amélioration après 3 jours. Appelez le 112 en cas de somnolence ou de confusion.",
+    "es": "Llama a un médico si es un bebé, hay sangre, fiebre alta, orina poco o no mejora en 3 días. Llama al 112 si hay somnolencia o confusión.",
+    "pl": "Dzwoń do lekarza, gdy to niemowlę, jest krew, wysoka gorączka, mało moczu lub brak poprawy po 3 dniach. Przy senności lub splątaniu dzwoń pod 112.",
+    "uk": "Телефонуйте лікарю, якщо це немовля, є кров, висока температура, мало сечі або немає покращення за 3 дні. За сонливості чи сплутаності — 112.",
+    "tr": "Bebekse, kan, yüksek ateş veya az idrar varsa ya da 3 günde düzelmezse doktoru arayın. Uyuşukluk veya kafa karışıklığında 112’yi arayın."
+   }
+  ]
+ },
+ {
+  "id": "apparaat",
+  "icon": "🔌",
+  "bron": "Larimer County · FDA",
+  "url": "https://larimer.gov/power-outage-safety",
+  "titel": {
+   "nl": "Medisch apparaat bij stroomuitval",
+   "en": "Medical device in a power cut",
+   "de": "Medizingerät bei Stromausfall",
+   "fr": "Appareil médical et panne de courant",
+   "es": "Aparato médico sin luz",
+   "pl": "Sprzęt medyczny bez prądu",
+   "uk": "Медичний прилад без світла",
+   "tr": "Elektrik kesintisinde tıbbi cihaz"
+  },
+  "stap": [
+   {
+    "nl": "Maak een lijst van apparaten die stroom nodig hebben, zoals zuurstof, slaapapneu-apparaat, tillift of pomp.",
+    "en": "List the devices that need power, such as oxygen, a sleep apnoea machine, a hoist or a pump.",
+    "de": "Schreib alle Geräte auf, die Strom brauchen, etwa Sauerstoff, CPAP, Lifter oder Pumpe.",
+    "fr": "Listez les appareils qui ont besoin de courant : oxygène, appareil d’apnée du sommeil, lève-personne, pompe.",
+    "es": "Haz una lista de los aparatos que necesitan luz: oxígeno, CPAP, grúa o bomba.",
+    "pl": "Zrób listę urządzeń na prąd, np. tlen, aparat na bezdech, podnośnik, pompa.",
+    "uk": "Складіть список приладів, яким потрібен струм: кисень, апарат від апное, підіймач, помпа.",
+    "tr": "Elektrik gerektiren cihazları yazın: oksijen, uyku apnesi cihazı, hasta kaldırma lifti veya pompa."
+   },
+   {
+    "nl": "Vraag je arts of leverancier wat je moet doen als de stroom lang wegblijft. Schrijf hun nummers op.",
+    "en": "Ask your doctor or supplier what to do in a long power cut. Write down their numbers.",
+    "de": "Frag Arzt oder Lieferant, was bei langem Ausfall zu tun ist. Notier ihre Nummern.",
+    "fr": "Demandez à votre médecin ou fournisseur que faire si la panne dure. Notez leurs numéros.",
+    "es": "Pregunta a tu médico o proveedor qué hacer si el corte es largo. Apunta sus números.",
+    "pl": "Zapytaj lekarza lub dostawcę, co robić przy długiej przerwie. Zapisz ich numery.",
+    "uk": "Запитайте лікаря або постачальника, що робити, якщо світла довго немає. Запишіть їхні номери.",
+    "tr": "Uzun kesintide ne yapacağınızı doktorunuza veya tedarikçiye sorun. Numaralarını yazın."
+   },
+   {
+    "nl": "Weet hoelang de accu meegaat. Zorg voor een opgeladen reserve-accu.",
+    "en": "Know how long the battery lasts. Keep a charged spare battery.",
+    "de": "Wisse, wie lange der Akku hält. Halte einen geladenen Ersatzakku bereit.",
+    "fr": "Sachez combien de temps tient la batterie. Gardez une batterie de rechange chargée.",
+    "es": "Averigua cuánto dura la batería. Ten otra cargada de repuesto.",
+    "pl": "Sprawdź, jak długo działa akumulator. Miej naładowany zapasowy.",
+    "uk": "Дізнайтеся, на скільки вистачає акумулятора. Майте заряджений запасний.",
+    "tr": "Pilin ne kadar dayandığını öğrenin. Dolu bir yedek pil bulundurun."
+   },
+   {
+    "nl": "Spreek af waar je heen kunt als er lang geen stroom is, zoals bij familie, een zorgpunt of een ziekenhuis.",
+    "en": "Agree where you can go in a long power cut, such as family, a care centre or a hospital.",
+    "de": "Klär, wohin du bei langem Ausfall kannst, etwa zu Familie, einer Pflegeeinrichtung oder ins Krankenhaus.",
+    "fr": "Prévoyez où aller si la panne dure : famille, centre de soins ou hôpital.",
+    "es": "Acuerda adónde puedes ir si el corte es largo: familia, centro de salud u hospital.",
+    "pl": "Ustal, dokąd możesz pójść przy długiej przerwie: do rodziny, placówki opieki lub szpitala.",
+    "uk": "Домовтеся, куди йти, якщо світла довго немає: до рідних, медпункту чи лікарні.",
+    "tr": "Uzun kesintide nereye gideceğinizi belirleyin: aile, sağlık merkezi veya hastane."
+   },
+   {
+    "nl": "Vertel buren dat je van stroom afhankelijk bent. Vraag of ze langskomen.",
+    "en": "Tell your neighbours you depend on power. Ask them to check on you.",
+    "de": "Sag deinen Nachbarn, dass du auf Strom angewiesen bist. Bitte sie, nach dir zu sehen.",
+    "fr": "Dites à vos voisins que vous dépendez du courant. Demandez-leur de passer.",
+    "es": "Di a tus vecinos que dependes de la luz. Pídeles que pasen a verte.",
+    "pl": "Powiedz sąsiadom, że zależysz od prądu. Poproś, by zaglądali.",
+    "uk": "Скажіть сусідам, що залежите від струму. Попросіть навідуватися.",
+    "tr": "Komşularınıza elektriğe bağımlı olduğunuzu söyleyin. Size uğramalarını isteyin."
+   },
+   {
+    "nl": "Stopt een apparaat waar je leven van afhangt? Bel meteen 112.",
+    "en": "Has a device your life depends on stopped? Call 112 at once.",
+    "de": "Fällt ein lebenswichtiges Gerät aus? Ruf sofort 112 an.",
+    "fr": "Un appareil vital s’arrête ? Appelez tout de suite le 112.",
+    "es": "¿Se para un aparato del que depende tu vida? Llama enseguida al 112.",
+    "pl": "Przestało działać urządzenie ratujące życie? Natychmiast dzwoń pod 112.",
+    "uk": "Зупинився прилад, від якого залежить життя? Негайно телефонуйте 112.",
+    "tr": "Hayatınızın bağlı olduğu cihaz durdu mu? Hemen 112’yi arayın."
+   }
+  ]
+ }
+]

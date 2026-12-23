@@ -10,13 +10,14 @@ Een noodgids in meerdere talen die je zelf bewaart. Hij werkt zonder internet, a
 
 - **Kies je land, los van je taal:** noodnummers, zorg, gas, stroom en waarschuwingen voor 11 landen: Nederland, Turkije, Duitsland, België, Frankrijk, Spanje, Polen, Oekraïne, het Verenigd Koninkrijk, Oostenrijk en Zwitserland. Kaarten met ✓ zijn vergeleken met een bron uit dat land. Kaarten met ⚠ zijn nog niet gecontroleerd en volgen de Nederlandse richtlijn.
 - 15 noodkaarten, van stroomuitval, koolmonoxide en brand tot storm, sirene, evacuatie en 112 onbereikbaar.
-- 24 EHBO-kaarten, waarvan 17 met tekeningen, onder andere over reanimatie, verslikking, beroerte en vergiftiging.
+- 26 EHBO-kaarten met tekeningen, onder andere over reanimatie, verslikking, botbreuk, beroerte en vergiftiging. Alle 41 kaarten hebben een tekening.
+- `GIDSEN.nl.html`: 20 korte gidsen voor een langere noodsituatie, zoals water zuiveren, warm blijven, toilet zonder water, straling en medicijnen, met bron.
 - Zoekfunctie, voorraadcalculator voor 72 uur, checklist en een noodplan dat je zelf invult. Voor Nederland ook de rampenzenders met FM-frequentie.
-- De hele gids met PDF in 8 talen, en korte noodinformatie in 24 andere talen (`LANGUAGES.html`).
+- De hele gids met PDF in 8 talen. In 25 andere talen: korte noodinformatie en een menu (`LANGUAGES.html`). De hulpmiddelen zelf openen dan in het Engels.
 - `KAART.nl.html`: kaart met je GPS-positie. Overzicht van Europa en Nederland zit erin. Straten, gebouwen en ziekenhuizen van 44 Europese landen haal je op per land, regio of schermgebied (OpenStreetMap).
 - Route op `KAART.nl.html`: gesproken aanwijzingen zonder internet, lopend en met de fiets tot 25 km. De auto is een proef tot 50 km: zonder internet ontbreken afslagverboden. Met internet rekent routing.openstreetmap.de de autoroute uit, tenzij je dat uitzet; die dienst ziet dan je start en bestemming.
 - `STICK-VULLEN.nl.html`: zet kaarten, vertaler en boeken rechtstreeks op je USB-stick, met voortgangsbalk (Chrome of Edge op een computer).
-- `VERTALER.nl.html`: vertaalt vrije tekst zonder internet tussen 8 talen, na één download van 30 tot 52 MB per taal. Een vertaling kan fout zijn, vooral bij medische woorden.
+- `VERTALER.nl.html`: vertaalt vrije tekst zonder internet tussen 18 talen, na één download van 30 tot 53 MB per taal. Een vertaling kan fout zijn, vooral bij medische woorden.
 - `STROOMALARM.nl.html`: geeft geluid als de stroom uitvalt, op een laptop aan de lader (Chrome of Edge).
 - Deelknop op de startpagina: stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share, ook zonder internet.
 - `WIFI-DELEN.nl.html`: deel de hele gids zonder internet via je eigen wifi, met de gratis app Kiwix. De ontvanger heeft alleen een browser nodig.

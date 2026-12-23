@@ -263,7 +263,7 @@
  "Bijwerken": "Update",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "When online, START.html checks GitHub for a new version when you open it. No personal data is sent.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Updating. Leave the stick in the computer.",
- "Versie 1.12.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.12.0, 23 December 2026. Open-source offline guide. The summaries are based on Dutch public emergency information and first-aid sources. The source links need internet and are mostly in Dutch. In a real disaster, follow current instructions.",
+ "Versie 1.13.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.13.0, 23 December 2026. Open-source offline guide. The summaries are based on Dutch public emergency information and first-aid sources. The source links need internet and are mostly in Dutch. In a real disaster, follow current instructions.",
  "🌐 Vertaler": "🌐 Translator",
  "💾 Stick vullen": "💾 Fill the USB stick",
  "🔋 Stroomalarm": "🔋 Power cut alarm",
@@ -314,5 +314,18 @@
  "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Blue inhaler: 1 puff every 30 to 60 seconds until it gets better, 10 at most. Follow their own asthma plan if it says otherwise.",
  "📤 Deel de noodgids": "📤 Share the emergency guide",
  "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Send the PDF to a phone nearby, for example with AirDrop or Quick Share. This works without internet.",
- "📶 Delen via wifi": "📶 Share over Wi-Fi"
+ "📶 Delen via wifi": "📶 Share over Wi-Fi",
+ "Botbreuk of ernstige kneuzing": "Broken bone or bad sprain",
+ "Bel 112 bij een gebroken been, heup of rug, als je bot ziet, of als de persoon niet te verplaatsen is zonder veel pijn.": "Call 112 for a broken leg, hip or back, if you can see bone, or if moving the person causes severe pain.",
+ "Laat het lichaamsdeel zoals het ligt. Probeer het niet recht te zetten.": "Leave the limb as you find it. Do not try to straighten it.",
+ "Arm of pols: steun hem met een handdoek of doek als mitella. Been: leg er opgerolde dekens naast.": "Arm or wrist: support it with a towel or cloth as a sling. Leg: place rolled blankets beside it.",
+ "Bloedt het? Dek de wond af en druk ernaast, niet op het bot.": "Is it bleeding? Cover the wound and press beside it, not on the bone.",
+ "Geef niets te eten of te drinken. Misschien is een operatie nodig.": "Give nothing to eat or drink. Surgery may be needed.",
+ "Iets in het oog": "Something in the eye",
+ "Bijtende stof, zoals gootsteenontstopper of bleekmiddel? Spoel meteen minstens 20 minuten met veel lauw, schoon water. Bel intussen 112.": "Corrosive chemical, such as drain cleaner or bleach? Rinse at once for at least 20 minutes with plenty of lukewarm clean water. Call 112 meanwhile.",
+ "Houd het oog open. Laat het water van de neus naar buiten lopen, zodat het niet in het andere oog komt.": "Hold the eye open. Let the water run from the nose outwards, so it does not reach the other eye.",
+ "Steekt er iets in het oog? Laat het zitten, wrijf niet en bel 112.": "Is something stuck in the eye? Leave it, do not rub, and call 112.",
+ "Stofje of zand? Niet wrijven. Spoel met schoon water.": "Dust or sand? Do not rub. Rinse with clean water.",
+ "Ga dezelfde dag naar een arts als je slechter ziet, het oog pijn blijft doen of er bloed of pus uit komt. Neem de verpakking van de stof mee.": "See a doctor the same day if your sight is worse, the pain continues, or there is blood or pus. Take the packaging of the chemical with you.",
+ "📖 Gidsen": "📖 Guides"
 }

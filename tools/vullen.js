@@ -3,13 +3,14 @@
 const w=i=>H.talen[taal].w[i],BOEK='https://mirror.download.kiwix.org/zim/',EIGEN='https://raw.githubusercontent.com/Mixxly/emergency-compass/downloads/';
 const mb=s=>{const m=/([\d.]+)([KMG])/.exec(s);return+m[1]*{K:.001,M:1,G:1024}[m[2]]},gr=n=>n>=1000?(n/1024).toFixed(1)+' GB':Math.round(n)+' MB',NM=c=>NAAM[c]||(H.kort[c]||[c])[0];
 const B=H.boeken,mijn=x=>x[0]===taal||x[0]==='en',boek=(x,naam)=>({naam,mb:mb(x[2]),url:BOEK+x[1],pad:'books/'+x[1].split('/').pop()});
+const boek2=(x,n)=>Object.assign(boek(x,n),{best:x[0]===taal||x[0]==='en'&&!B.med.some(y=>y[0]===taal)&&B.med.includes(x)||x[0]==='en'&&B.prak.includes(x)&&mb(x[2])<300});
 const vol=l=>[...l].sort((a,b)=>(b[0]===taal)-(a[0]===taal)||(b[0]==='en')-(a[0]==='en'));
 const landnu=(()=>{try{return localStorage.getItem('noodkompas-land')}catch{}})(),osm=(naam,mb,r)=>({naam,mb:mb*1.4,r});
-const GROEP=[[w(39),[...GEBIED].sort((a,b)=>(b.c&&b.c===landnu)-(a.c&&a.c===landnu)||a.n[taal].localeCompare(b.n[taal],taal)).map(g=>g.d.length?{naam:g.n[taal],onder:g.d.map(d=>osm(d[0],d[1],d[2]))}:osm(g.n[taal],g.mb,g.r))],
+const GROEP=[[w(39),[...GEBIED].sort((a,b)=>(b.c&&b.c===landnu)-(a.c&&a.c===landnu)||a.n[taal].localeCompare(b.n[taal],taal)).map(g=>g.d.length?{naam:g.n[taal],onder:g.d.map(d=>osm(d[0],d[1],d[2]))}:Object.assign(osm(g.n[taal],g.mb,g.r),{land:g.c}))],
  [w(72),[{naam:'Emergency Compass · Kiwix (ZIM)',mb:41,url:EIGEN+'emergency-compass.zim',pad:'emergency-compass.zim',altijd:true}]],
- [w(20),KAARTEN.map(k=>({naam:k.eu?w(32):k.naam,mb:k.mb,url:EIGEN+k.bestand,kaart:true}))],
- [w(0),['nl','de','fr','es','pl','uk','tr'].map(l=>({naam:NAAM[l]+' ↔ '+NAAM.en,mb:{nl:52,de:51,fr:52,es:52,pl:51,uk:40,tr:30}[l],url:EIGEN+'emergency-compass-translator-'+l+'.zip',vertaler:true}))],
- [w(21)+' · '+T(35),vol(B.med).map(x=>boek(x,'Wikipedia '+T(35)+' · '+NM(x[0])))],[T(36),B.prak.filter(mijn).map(x=>boek(x,(H.talen[taal].b[x[3]]||x[3])+' · '+NM(x[0])))],['Wikipedia',vol(B.wiki).map(x=>boek(x,NM(x[0])))],['Wikivoyage',vol(B.reis).map(x=>boek(x,NM(x[0])))]];
+ [w(20),KAARTEN.map(k=>({naam:k.eu?w(32):k.naam,mb:k.mb,url:EIGEN+k.bestand,kaart:true,eu:k.eu}))],
+ [w(0),Object.keys(VMB).map(l=>({naam:VNAAM[l]+' ↔ '+NAAM.en,taal:l,mb:VMB[l],url:EIGEN+'emergency-compass-translator-'+l+'.zip',vertaler:true}))],
+ [w(21)+' · '+T(35),vol(B.med).map(x=>boek2(x,'Wikipedia '+T(35)+' · '+NM(x[0])))],[T(36),B.prak.filter(mijn).map(x=>boek2(x,(H.talen[taal].b[x[3]]||x[3])+' · '+NM(x[0])))],['Wikipedia',vol(B.wiki).map(x=>boek(x,NM(x[0])))],['Wikivoyage',vol(B.reis).map(x=>boek(x,NM(x[0])))]];
 const alles=[];let map=null,stop=null;const zeg=(t,p)=>{$('melding').textContent=t;$('balk').hidden=p===undefined;$('balk').value=p||0};
 const keus=()=>alles.filter(x=>x.vak.checked);const tel=()=>{$('totaal').textContent=w(33)+': '+gr(keus().reduce((a,x)=>a+x.mb,0));$('start').disabled=!map||!keus().length||!!stop};
 async function plek(m,pad){const d=pad.split('/'),n=d.pop();for(const x of d)m=await m.getDirectoryHandle(x,{create:true});return m.getFileHandle(n,{create:true})}
@@ -31,3 +32,5 @@ $('kies').addEventListener('click',async()=>{let m;try{m=await showDirectoryPick
 $('start').addEventListener('click',async()=>{const l=keus(),tot=l.reduce((a,x)=>a+x.mb,0);let voor=0;stop=new AbortController();$('stop').hidden=false;tel();try{for(const x of l){await doe(x,n=>{const p=Math.min(99,Math.floor((voor+n/1048576)/tot*100));zeg(x.naam+' · '+gr(n/1048576)+' · '+p+'%',p)});voor+=x.mb;x.vak.checked=false;x.vak.parentElement.append(' ✓')}zeg('✓ '+w(18))}catch(e){zeg(e.name==='AbortError'?'':w(11))}stop=null;$('stop').hidden=true;tel()});
 $('stop').addEventListener('click',()=>stop?.abort());addEventListener('beforeunload',e=>{if(stop)e.preventDefault()});
 window.vernieuw=()=>{$('lijst').replaceChildren(...GROEP.map(([t,l],i)=>maak('details',{className:'panel',open:i===0},maak('summary',{},t),...l.map(function rij(x){if(x.onder)return maak('details',{},maak('summary',{},x.naam),...x.onder.map(rij));x.vak=maak('input',{type:'checkbox',op:{change:tel}});alles.push(x);return maak('label',{className:'kies'},x.vak,x.naam+' · '+gr(x.mb))}))));if(!window.showDirectoryPicker){$('kies').hidden=$('start').hidden=true;zeg(w(16))}tel()};
+
+$('pakket').addEventListener('click',()=>{for(const x of alles)x.vak.checked=!!(x.best||x.eu||x.land&&x.land===landnu||x.taal&&(x.taal===taal||taal==='en'&&['fr','de','es'].includes(x.taal))||x.altijd);tel()});

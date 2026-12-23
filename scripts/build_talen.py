@@ -5,6 +5,9 @@ import re
 ROOT = Path(__file__).resolve().parents[1]
 import json
 NAAM = json.loads((ROOT/'translations/naam.json').read_text(encoding='utf-8'))
+MENU = json.loads((ROOT/'translations/menu.json').read_text(encoding='utf-8'))
+ENG = json.loads((ROOT/'translations/bestanden.json').read_text(encoding='utf-8'))['en']
+ICOON = dict(zip('START MAP SEARCH TRANSLATOR PHRASES GUIDES LIBRARY VAULT POWER-ALARM FILL-STICK SHARE-WIFI UPDATE'.split(), '🧭 🗺 🏥 🌐 💬 📖 📚 🔒 🔋 💾 📶 🔄'.split()))
 VOLLEDIG = {'en': 'Full guide in English', 'de': 'Vollständiger Ratgeber auf Deutsch', 'fr': 'Guide complet en français', 'es': 'Guía completa en español', 'pl': 'Pełny poradnik po polsku', 'uk': 'Повний посібник українською', 'tr': 'Türkçe tam rehber'}
 NL = ('Ik heb hulp nodig.', 'Bel een ambulance.', 'Ik spreek geen Nederlands.')
 
@@ -33,6 +36,8 @@ def html(talen):
         for eigen, nl in zip(x[11:14], NL):
             blok += f'<div class="zin">{escape(eigen)}<br><b lang="nl">{nl}</b></div>'
         vol = f'<p><a class="button primary" href="START.{code}.html">{VOLLEDIG[code]}</a></p>' if code in VOLLEDIG else ''
+        if code in MENU:
+            m = MENU[code]; blok += f'<h2>{escape(m["menu"])}</h2><div class="tools">'+''.join(f'<a class="button" href="{ENG.get(k, "START.en.html")}">{ICOON[k]} {escape(m[k])}</a>' for k in ICOON)+f'</div><p class="small">{escape(m["noot"])}</p>'
         d.append(f'<details id="{code}" lang="{code}"><summary>{escape(naam)}</summary>{vol}<p><b>🧭 {escape(NAAM[code])}</b></p><h2>{escape(x[0])}</h2>{blok}<p class="small">{escape(x[14])}</p></details>')
     (ROOT/'LANGUAGES.html').write_text(f'''<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; base-uri 'none'; form-action 'none'"><title>Noodkompas · Emergency Compass</title>
 {css}</head><body>
@@ -57,7 +62,7 @@ def pdf(talen):
     b = S('b', fontName='DV', fontSize=10, leading=13, spaceAfter=5)
     a = S('a', parent=b, fontName='DVB', textColor=rood, backColor=colors.HexColor('#ffeded'), borderPadding=6, spaceBefore=4, spaceAfter=11)
     k = S('k', parent=b, fontSize=8.5, leading=11, textColor=groen)
-    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.12.0', b)]
+    st = [Paragraph('NOODKOMPAS', t), Paragraph('Emergency information for the Netherlands · 1.13.0', b)]
     st += [Paragraph(f'<a href="#{c}" color="#126b66">{escape(n)}</a>', S('i', parent=b, leading=14, spaceAfter=0)) for c, n, _ in talen]
     for c, n, x in talen:
         st += [PageBreak(), Paragraph(f'<a name="{c}"/>{escape(n)}', k), Paragraph(escape(x[0]), t), Paragraph(escape(x[1]), a), Paragraph(escape(x[2]), b), Paragraph(escape(x[3]), b)]

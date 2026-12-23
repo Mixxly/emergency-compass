@@ -12,13 +12,14 @@ Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin 
 
 - **Elija su país, aparte del idioma:** números de emergencia, atención médica, gas, electricidad y avisos para 11 países: Países Bajos, Turquía, Alemania, Bélgica, Francia, España, Polonia, Ucrania, Reino Unido, Austria y Suiza. Las fichas con ✓ se han comparado con una fuente de ese país. Las fichas con ⚠ aún no se han comprobado y siguen la directriz neerlandesa.
 - 15 fichas de emergencia: corte de luz, monóxido de carbono, incendio, tormenta, sirena, evacuación, 112 no disponible y otras.
-- 24 fichas de primeros auxilios, 17 de ellas con dibujos: reanimación, atragantamiento, ictus, intoxicación y otras.
+- 26 fichas de primeros auxilios con dibujos: reanimación, atragantamiento, fractura, ictus, intoxicación y otras. Las 41 fichas tienen dibujo.
+- `GUIAS.es.html`: 20 guías cortas para una emergencia larga: potabilizar agua, mantener el calor, baño sin agua, radiación y medicinas, con fuentes.
 - Búsqueda, calculadora de reservas para 72 horas, lista de comprobación y un plan de emergencia para rellenar. Para los Países Bajos, también las emisoras de emergencia con su frecuencia FM.
-- La guía completa con PDF en 8 idiomas e información breve de emergencia en otros 24 (`LANGUAGES.html`).
+- La guía completa con PDF en 8 idiomas. En otros 25 idiomas: información breve de emergencia y un menú (`LANGUAGES.html`). Las herramientas se abren entonces en inglés.
 - `MAPA.es.html`: mapa con su posición GPS. Incluye una vista general de Europa y los Países Bajos. Las calles, edificios y hospitales de 44 países europeos se añaden por país, región o zona visible (OpenStreetMap).
 - Ruta en `MAPA.es.html`: indicaciones habladas sin internet, a pie y en bici hasta 25 km. El coche es una prueba hasta 50 km: sin internet faltan las prohibiciones de giro. Con internet, routing.openstreetmap.de calcula la ruta en coche salvo que lo desactives; ese servicio ve entonces inicio y destino.
 - `LLENAR-USB.es.html`: guarda mapas, traductor y libros directamente en su memoria USB, con barra de progreso (Chrome o Edge en un ordenador).
-- `TRADUCTOR.es.html`: traduce texto libre entre 8 idiomas sin internet, tras una descarga de 30 a 52 MB por idioma. Una traducción puede ser incorrecta, sobre todo con palabras médicas.
+- `TRADUCTOR.es.html`: traduce texto libre entre 18 idiomas sin internet, tras una descarga de 30 a 53 MB por idioma. Una traducción puede ser incorrecta, sobre todo con palabras médicas.
 - `ALARMA-LUZ.es.html`: suena cuando se va la luz, en un portátil enchufado (Chrome o Edge).
 - Botón de compartir en la página de inicio: envía el PDF a un teléfono cercano, por ejemplo con AirDrop o Quick Share, también sin internet.
 - `COMPARTIR-WIFI.es.html`: comparte toda la guía sin internet por tu propia wifi, con la aplicación gratuita Kiwix. Quien la recibe solo necesita un navegador.

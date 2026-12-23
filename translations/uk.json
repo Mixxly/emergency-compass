@@ -263,7 +263,7 @@
  "Bijwerken": "Оновити",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Якщо є інтернет, START.html під час відкриття перевіряє на GitHub, чи є нова версія. Особисті дані не надсилаються.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Триває оновлення. Залиште флешку в комп'ютері.",
- "Versie 1.12.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Версія 1.12.0, 23 грудня 2026 року. Офлайн-посібник із відкритим кодом. Короткі тексти спираються на нідерландську публічну інформацію та джерела з першої допомоги. Посилання потребують інтернету й переважно нідерландською. У справжній катастрофі виконуйте актуальні вказівки.",
+ "Versie 1.13.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Версія 1.13.0, 23 грудня 2026 року. Офлайн-посібник із відкритим кодом. Короткі тексти спираються на нідерландську публічну інформацію та джерела з першої допомоги. Посилання потребують інтернету й переважно нідерландською. У справжній катастрофі виконуйте актуальні вказівки.",
  "🌐 Vertaler": "🌐 Перекладач",
  "💾 Stick vullen": "💾 Заповнити USB-накопичувач",
  "🔋 Stroomalarm": "🔋 Сигнал про відключення світла",
@@ -314,5 +314,18 @@
  "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Синій інгалятор: 1 вдих кожні 30–60 секунд, доки не стане краще, не більше 10. Якщо особистий план лікування астми каже інакше, дотримуйтеся плану.",
  "📤 Deel de noodgids": "📤 Поділитися посібником",
  "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Надішліть PDF на телефон поруч, наприклад через AirDrop або Quick Share. Це працює без інтернету.",
- "📶 Delen via wifi": "📶 Поділитися через Wi-Fi"
+ "📶 Delen via wifi": "📶 Поділитися через Wi-Fi",
+ "Botbreuk of ernstige kneuzing": "Перелом або сильний забій",
+ "Bel 112 bij een gebroken been, heup of rug, als je bot ziet, of als de persoon niet te verplaatsen is zonder veel pijn.": "Телефонуйте 112, якщо зламано ногу, стегно чи спину, видно кістку або рух завдає сильного болю.",
+ "Laat het lichaamsdeel zoals het ligt. Probeer het niet recht te zetten.": "Залиште кінцівку як є. Не намагайтеся випрямити.",
+ "Arm of pols: steun hem met een handdoek of doek als mitella. Been: leg er opgerolde dekens naast.": "Рука чи зап’ястя: підтримайте рушником як перев’яззю. Нога: покладіть поруч згорнуті ковдри.",
+ "Bloedt het? Dek de wond af en druk ernaast, niet op het bot.": "Кровоточить? Накрийте рану й притискайте поруч, не на кістку.",
+ "Geef niets te eten of te drinken. Misschien is een operatie nodig.": "Не давайте їсти й пити. Може знадобитися операція.",
+ "Iets in het oog": "Щось потрапило в око",
+ "Bijtende stof, zoals gootsteenontstopper of bleekmiddel? Spoel meteen minstens 20 minuten met veel lauw, schoon water. Bel intussen 112.": "Їдка речовина, як-от засіб для труб чи відбілювач? Негайно промивайте щонайменше 20 хвилин великою кількістю теплої чистої води. Водночас телефонуйте 112.",
+ "Houd het oog open. Laat het water van de neus naar buiten lopen, zodat het niet in het andere oog komt.": "Тримайте око відкритим. Лийте воду від носа назовні, щоб не потрапило в друге око.",
+ "Steekt er iets in het oog? Laat het zitten, wrijf niet en bel 112.": "Щось устромилося в око? Не виймайте, не тріть, телефонуйте 112.",
+ "Stofje of zand? Niet wrijven. Spoel met schoon water.": "Пил чи пісок? Не тріть. Промийте чистою водою.",
+ "Ga dezelfde dag naar een arts als je slechter ziet, het oog pijn blijft doen of er bloed of pus uit komt. Neem de verpakking van de stof mee.": "Того ж дня йдіть до лікаря, якщо зір погіршився, біль не минає або є кров чи гній. Візьміть упаковку речовини.",
+ "📖 Gidsen": "📖 Поради"
 }

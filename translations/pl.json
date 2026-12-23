@@ -263,7 +263,7 @@
  "Bijwerken": "Aktualizuj",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Przy dostępie do internetu START.html po otwarciu sprawdza na GitHubie, czy jest nowa wersja. Dane osobowe nie są wysyłane.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Trwa aktualizacja. Zostaw pendrive w komputerze.",
- "Versie 1.12.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Wersja 1.12.0, 23 grudnia 2026. Poradnik offline o otwartym kodzie. Streszczenia opierają się na holenderskich publicznych informacjach kryzysowych i źródłach pierwszej pomocy. Linki wymagają internetu i są głównie po niderlandzku. W prawdziwej katastrofie stosuj się do aktualnych poleceń.",
+ "Versie 1.13.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Wersja 1.13.0, 23 grudnia 2026. Poradnik offline o otwartym kodzie. Streszczenia opierają się na holenderskich publicznych informacjach kryzysowych i źródłach pierwszej pomocy. Linki wymagają internetu i są głównie po niderlandzku. W prawdziwej katastrofie stosuj się do aktualnych poleceń.",
  "🌐 Vertaler": "🌐 Tłumacz",
  "💾 Stick vullen": "💾 Zapełnij pendrive",
  "🔋 Stroomalarm": "🔋 Alarm braku prądu",
@@ -314,5 +314,18 @@
  "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Niebieski inhalator: 1 wdech co 30–60 sekund, aż będzie lepiej, najwyżej 10. Jeśli własny plan leczenia astmy mówi inaczej, stosuj plan.",
  "📤 Deel de noodgids": "📤 Udostępnij poradnik",
  "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Wyślij PDF na telefon w pobliżu, na przykład przez AirDrop lub Quick Share. Działa bez internetu.",
- "📶 Delen via wifi": "📶 Udostępnij przez Wi-Fi"
+ "📶 Delen via wifi": "📶 Udostępnij przez Wi-Fi",
+ "Botbreuk of ernstige kneuzing": "Złamanie lub ciężkie stłuczenie",
+ "Bel 112 bij een gebroken been, heup of rug, als je bot ziet, of als de persoon niet te verplaatsen is zonder veel pijn.": "Dzwoń pod 112 przy złamaniu nogi, biodra lub kręgosłupa, gdy widać kość albo poruszenie osoby sprawia silny ból.",
+ "Laat het lichaamsdeel zoals het ligt. Probeer het niet recht te zetten.": "Zostaw kończynę tak, jak leży. Nie próbuj jej prostować.",
+ "Arm of pols: steun hem met een handdoek of doek als mitella. Been: leg er opgerolde dekens naast.": "Ręka lub nadgarstek: podeprzyj ręcznikiem jak temblakiem. Noga: ułóż obok zrolowane koce.",
+ "Bloedt het? Dek de wond af en druk ernaast, niet op het bot.": "Krwawi? Zakryj ranę i uciskaj obok, nie na kość.",
+ "Geef niets te eten of te drinken. Misschien is een operatie nodig.": "Nie podawaj jedzenia ani picia. Może być potrzebna operacja.",
+ "Iets in het oog": "Coś w oku",
+ "Bijtende stof, zoals gootsteenontstopper of bleekmiddel? Spoel meteen minstens 20 minuten met veel lauw, schoon water. Bel intussen 112.": "Substancja żrąca, np. środek do rur lub wybielacz? Od razu płucz co najmniej 20 minut dużą ilością letniej, czystej wody. W tym czasie dzwoń pod 112.",
+ "Houd het oog open. Laat het water van de neus naar buiten lopen, zodat het niet in het andere oog komt.": "Trzymaj oko otwarte. Lej wodę od nosa na zewnątrz, by nie trafiła do drugiego oka.",
+ "Steekt er iets in het oog? Laat het zitten, wrijf niet en bel 112.": "Coś wbiło się w oko? Zostaw to, nie trzyj i dzwoń pod 112.",
+ "Stofje of zand? Niet wrijven. Spoel met schoon water.": "Pyłek lub piasek? Nie trzyj. Przepłucz czystą wodą.",
+ "Ga dezelfde dag naar een arts als je slechter ziet, het oog pijn blijft doen of er bloed of pus uit komt. Neem de verpakking van de stof mee.": "Idź tego samego dnia do lekarza, gdy gorzej widzisz, ból nie mija lub leci krew albo ropa. Zabierz opakowanie.",
+ "📖 Gidsen": "📖 Poradniki"
 }

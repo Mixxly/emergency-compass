@@ -263,7 +263,7 @@
  "Bijwerken": "Mettre à jour",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Avec internet, START.html vérifie sur GitHub à l'ouverture s'il existe une nouvelle version. Aucune donnée personnelle n'est envoyée.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Mise à jour en cours. Laissez la clé dans l'ordinateur.",
- "Versie 1.12.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.12.0, 23 décembre 2026. Guide hors ligne open source. Les résumés s'appuient sur des informations publiques néerlandaises et des sources de premiers secours. Les liens demandent internet et sont surtout en néerlandais. Lors d'une vraie catastrophe, suivez les consignes actuelles.",
+ "Versie 1.13.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.13.0, 23 décembre 2026. Guide hors ligne open source. Les résumés s'appuient sur des informations publiques néerlandaises et des sources de premiers secours. Les liens demandent internet et sont surtout en néerlandais. Lors d'une vraie catastrophe, suivez les consignes actuelles.",
  "🌐 Vertaler": "🌐 Traducteur",
  "💾 Stick vullen": "💾 Remplir la clé USB",
  "🔋 Stroomalarm": "🔋 Alarme de coupure de courant",
@@ -314,5 +314,18 @@
  "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Inhalateur bleu : 1 bouffée toutes les 30 à 60 secondes jusqu’à amélioration, 10 au maximum. Si son plan d’asthme dit autre chose, suivez-le.",
  "📤 Deel de noodgids": "📤 Partager le guide d’urgence",
  "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Envoyez le PDF à un téléphone proche, par exemple avec AirDrop ou Quick Share. Cela fonctionne sans internet.",
- "📶 Delen via wifi": "📶 Partager par Wi-Fi"
+ "📶 Delen via wifi": "📶 Partager par Wi-Fi",
+ "Botbreuk of ernstige kneuzing": "Fracture ou entorse grave",
+ "Bel 112 bij een gebroken been, heup of rug, als je bot ziet, of als de persoon niet te verplaatsen is zonder veel pijn.": "Appelez le 112 en cas de fracture de la jambe, de la hanche ou du dos, si l’os est visible ou si bouger la personne fait très mal.",
+ "Laat het lichaamsdeel zoals het ligt. Probeer het niet recht te zetten.": "Laissez le membre comme il est. N’essayez pas de le redresser.",
+ "Arm of pols: steun hem met een handdoek of doek als mitella. Been: leg er opgerolde dekens naast.": "Bras ou poignet : soutenez-le avec une serviette en écharpe. Jambe : calez-la avec des couvertures roulées.",
+ "Bloedt het? Dek de wond af en druk ernaast, niet op het bot.": "Ça saigne ? Couvrez la plaie et appuyez à côté, pas sur l’os.",
+ "Geef niets te eten of te drinken. Misschien is een operatie nodig.": "Ne donnez rien à manger ni à boire : une opération peut être nécessaire.",
+ "Iets in het oog": "Quelque chose dans l’œil",
+ "Bijtende stof, zoals gootsteenontstopper of bleekmiddel? Spoel meteen minstens 20 minuten met veel lauw, schoon water. Bel intussen 112.": "Produit corrosif, comme un déboucheur ou de la Javel ? Rincez tout de suite au moins 20 minutes à l’eau propre tiède. Appelez le 112 pendant ce temps.",
+ "Houd het oog open. Laat het water van de neus naar buiten lopen, zodat het niet in het andere oog komt.": "Gardez l’œil ouvert. Faites couler l’eau du nez vers l’extérieur, pour épargner l’autre œil.",
+ "Steekt er iets in het oog? Laat het zitten, wrijf niet en bel 112.": "Un objet est planté dans l’œil ? Laissez-le, ne frottez pas et appelez le 112.",
+ "Stofje of zand? Niet wrijven. Spoel met schoon water.": "Poussière ou sable ? Ne frottez pas. Rincez à l’eau propre.",
+ "Ga dezelfde dag naar een arts als je slechter ziet, het oog pijn blijft doen of er bloed of pus uit komt. Neem de verpakking van de stof mee.": "Consultez le jour même si vous voyez moins bien, si la douleur persiste ou s’il y a du sang ou du pus. Emportez l’emballage du produit.",
+ "📖 Gidsen": "📖 Guides pratiques"
 }

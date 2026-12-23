@@ -15,11 +15,12 @@
 
 ### Daarna
 
-- Meer talen voor de hele gids.
+- Meer talen voor de hele gids en de hulpmiddelen; nu 8.
 - Elk halfjaar bronnen, links, noodnummers, zoekgegevens en kaarten bijwerken.
 
 ### Klaar
 
+- 1.13: 41 kaarten met tekening, 20 gidsen, vertaler voor 18 talen, menu in 33 talen en een aanbevolen pakket voor de stick.
 - 1.12: navigatie voor de auto (proef) en de hele gids delen via wifi met Kiwix.
 - 1.11: gesproken navigatie voor lopen en fietsen zonder internet, en een deelknop.
 - 1.10: negen extra EHBO-kaarten (NHS en Europese richtlijn 2025) en zeven tekeningen.
@@ -46,11 +47,12 @@
 
 ### Later
 
-- More languages for the complete guide.
+- More languages for the complete guide and the tools; now 8.
 - Update sources, links, emergency numbers, search data and maps every six months.
 
 ### Done
 
+- 1.13: 41 cards with drawings, 20 guides, translator for 18 languages, menu in 33 languages and a recommended package for the stick.
 - 1.12: car navigation (trial) and sharing the whole guide over Wi-Fi with Kiwix.
 - 1.11: spoken offline navigation for walking and cycling, and a share button.
 - 1.10: nine extra first-aid cards (NHS and European guidelines 2025) and seven drawings.

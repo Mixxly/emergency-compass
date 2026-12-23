@@ -263,7 +263,7 @@
  "Bijwerken": "Actualizar",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Con internet, START.html comprueba en GitHub al abrirse si hay una nueva versión. No se envían datos personales.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Actualizando. Deje la memoria en el ordenador.",
- "Versie 1.12.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Versión 1.12.0, 23 de diciembre de 2026. Guía sin conexión de código abierto. Los resúmenes se basan en información pública neerlandesa y fuentes de primeros auxilios. Los enlaces necesitan internet y están sobre todo en neerlandés. En una catástrofe real, siga las instrucciones actuales.",
+ "Versie 1.13.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Versión 1.13.0, 23 de diciembre de 2026. Guía sin conexión de código abierto. Los resúmenes se basan en información pública neerlandesa y fuentes de primeros auxilios. Los enlaces necesitan internet y están sobre todo en neerlandés. En una catástrofe real, siga las instrucciones actuales.",
  "🌐 Vertaler": "🌐 Traductor",
  "💾 Stick vullen": "💾 Llenar la memoria USB",
  "🔋 Stroomalarm": "🔋 Alarma de corte de luz",
@@ -314,5 +314,18 @@
  "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Inhalador azul: 1 inhalación cada 30 a 60 segundos hasta que mejore, 10 como máximo. Si su plan de asma dice otra cosa, sigue el plan.",
  "📤 Deel de noodgids": "📤 Compartir la guía",
  "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Envía el PDF a un teléfono cercano, por ejemplo con AirDrop o Quick Share. Funciona sin internet.",
- "📶 Delen via wifi": "📶 Compartir por wifi"
+ "📶 Delen via wifi": "📶 Compartir por wifi",
+ "Botbreuk of ernstige kneuzing": "Hueso roto o esguince fuerte",
+ "Bel 112 bij een gebroken been, heup of rug, als je bot ziet, of als de persoon niet te verplaatsen is zonder veel pijn.": "Llama al 112 si se ha roto la pierna, la cadera o la espalda, si se ve el hueso o si moverla causa mucho dolor.",
+ "Laat het lichaamsdeel zoals het ligt. Probeer het niet recht te zetten.": "Deja el miembro como está. No intentes enderezarlo.",
+ "Arm of pols: steun hem met een handdoek of doek als mitella. Been: leg er opgerolde dekens naast.": "Brazo o muñeca: sujétalo con una toalla como cabestrillo. Pierna: pon mantas enrolladas a los lados.",
+ "Bloedt het? Dek de wond af en druk ernaast, niet op het bot.": "¿Sangra? Cubre la herida y presiona al lado, no sobre el hueso.",
+ "Geef niets te eten of te drinken. Misschien is een operatie nodig.": "No des nada de comer ni beber. Puede hacer falta operar.",
+ "Iets in het oog": "Algo en el ojo",
+ "Bijtende stof, zoals gootsteenontstopper of bleekmiddel? Spoel meteen minstens 20 minuten met veel lauw, schoon water. Bel intussen 112.": "¿Producto corrosivo, como desatascador o lejía? Aclara enseguida al menos 20 minutos con mucha agua limpia templada. Llama mientras al 112.",
+ "Houd het oog open. Laat het water van de neus naar buiten lopen, zodat het niet in het andere oog komt.": "Mantén el ojo abierto. Deja correr el agua desde la nariz hacia fuera, para no mojar el otro ojo.",
+ "Steekt er iets in het oog? Laat het zitten, wrijf niet en bel 112.": "¿Hay algo clavado en el ojo? Déjalo, no frotes y llama al 112.",
+ "Stofje of zand? Niet wrijven. Spoel met schoon water.": "¿Polvo o arena? No frotes. Aclara con agua limpia.",
+ "Ga dezelfde dag naar een arts als je slechter ziet, het oog pijn blijft doen of er bloed of pus uit komt. Neem de verpakking van de stof mee.": "Ve al médico el mismo día si ves peor, sigue el dolor o sale sangre o pus. Lleva el envase del producto.",
+ "📖 Gidsen": "📖 Guías"
 }

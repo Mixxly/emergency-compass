@@ -12,13 +12,14 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 
 - **Land unabhängig von der Sprache wählen:** Notrufnummern, medizinische Hilfe, Gas, Strom und Warnungen für 11 Länder: Niederlande, Türkei, Deutschland, Belgien, Frankreich, Spanien, Polen, Ukraine, Vereinigtes Königreich, Österreich und Schweiz. Karten mit ✓ wurden mit einer Quelle aus dem Land verglichen. Karten mit ⚠ sind noch nicht geprüft und folgen der niederländischen Richtlinie.
 - 15 Notfallkarten, von Stromausfall, Kohlenmonoxid und Brand bis Sturm, Sirene, Evakuierung und nicht erreichbarem Notruf 112.
-- 24 Erste-Hilfe-Karten, 17 davon mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Schlaganfall und Vergiftung.
+- 26 Erste-Hilfe-Karten mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Knochenbruch, Schlaganfall und Vergiftung. Alle 41 Karten haben eine Zeichnung.
+- `RATGEBER.de.html`: 20 kurze Ratgeber für einen längeren Notfall, etwa Wasser reinigen, warm bleiben, Toilette ohne Wasser, Strahlung und Medikamente, mit Quelle.
 - Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
-- Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`LANGUAGES.html`).
+- Der ganze Ratgeber mit PDF in 8 Sprachen. In 25 weiteren Sprachen: kurze Notfallinformationen und ein Menü (`LANGUAGES.html`). Die Werkzeuge öffnen sich dann auf Englisch.
 - `KARTE.de.html`: Karte mit Ihrer GPS-Position. Eine Übersicht von Europa und den Niederlanden ist enthalten. Straßen, Gebäude und Krankenhäuser von 44 europäischen Ländern laden Sie je Land, Region oder Bildausschnitt (OpenStreetMap).
 - Route auf `KARTE.de.html`: gesprochene Anweisungen ohne Internet, zu Fuß und mit dem Rad bis 25 km. Das Auto ist ein Test bis 50 km: ohne Internet fehlen Abbiegeverbote. Mit Internet berechnet routing.openstreetmap.de die Autoroute, außer du schaltest das ab; der Dienst sieht dann Start und Ziel.
 - `STICK-FUELLEN.de.html`: legt Karten, Übersetzer und Bücher direkt auf Ihren USB-Stick, mit Fortschrittsbalken (Chrome oder Edge am Computer).
-- `UEBERSETZER.de.html`: übersetzt freien Text ohne Internet zwischen 8 Sprachen, nach einem Download von 30 bis 52 MB je Sprache. Eine Übersetzung kann falsch sein, vor allem bei medizinischen Wörtern.
+- `UEBERSETZER.de.html`: übersetzt freien Text ohne Internet zwischen 18 Sprachen, nach einem Download von 30 bis 53 MB je Sprache. Eine Übersetzung kann falsch sein, vor allem bei medizinischen Wörtern.
 - `STROMALARM.de.html`: gibt Alarm, wenn der Strom ausfällt, auf einem Laptop am Ladegerät (Chrome oder Edge).
 - Teilen-Knopf auf der Startseite: schickt die PDF an ein Handy in der Nähe, zum Beispiel mit AirDrop oder Quick Share, auch ohne Internet.
 - `WLAN-TEILEN.de.html`: teile den ganzen Ratgeber ohne Internet über dein eigenes WLAN, mit der kostenlosen App Kiwix. Der Empfänger braucht nur einen Browser.

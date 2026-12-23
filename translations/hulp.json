@@ -214,7 +214,12 @@
 "Computer: verbind met dezelfde wifi en kies in het menu van Kiwix \"Lokale Kiwix-server\" en dan \"Kiwix-server starten\".",
 "Kiwix toont een adres, zoals http://192.168.43.1:8080. De anderen verbinden met jouw wifi en typen dat adres in hun browser.",
 "Boeken in Kiwix deel je op dezelfde manier. GPS, de documentenkluis en opgeslagen straten werken niet op de toestellen van de anderen. Deel alleen met mensen die je vertrouwt.",
-"Dit werkt niet via gedeelde wifi. Open Noodkompas op je eigen toestel."
+"Dit werkt niet via gedeelde wifi. Open Noodkompas op je eigen toestel.",
+"Gidsen",
+"Twintig korte gidsen voor een langere noodsituatie. Alles werkt zonder internet. Volg altijd eerst de overheid en hulpdiensten in jouw land.",
+"Aanbevolen pakket aanvinken",
+"Straten van jouw land, kaart van Europa, vertaler, medische naslag en praktische boeken. Pas het daarna aan zoals je wilt.",
+"Bron"
 ]
 },
 "en": {
@@ -431,7 +436,12 @@
 "Computer: join the same Wi-Fi and choose \"Local Kiwix Server\" in the Kiwix menu, then \"Start Kiwix Server\".",
 "Kiwix shows an address, such as http://192.168.43.1:8080. The others join your Wi-Fi and type that address in their browser.",
 "You can share books in Kiwix the same way. GPS, the document vault and saved streets do not work on the other people’s devices. Only share with people you trust.",
-"This does not work over shared Wi-Fi. Open the guide on your own device."
+"This does not work over shared Wi-Fi. Open the guide on your own device.",
+"Guides",
+"Twenty short guides for a longer emergency. Everything works without internet. Always follow the authorities and emergency services in your country first.",
+"Tick the recommended package",
+"Streets of your country, map of Europe, translator, medical reference and practical books. Adjust it afterwards as you like.",
+"Source"
 ]
 },
 "de": {
@@ -648,7 +658,12 @@
 "Computer: Verbinde dich mit demselben WLAN und wähle im Kiwix-Menü „Lokaler Kiwix-Server“ und dann „Kiwix-Server starten“.",
 "Kiwix zeigt eine Adresse, zum Beispiel http://192.168.43.1:8080. Die anderen verbinden sich mit deinem WLAN und tippen die Adresse in ihren Browser.",
 "Bücher in Kiwix teilst du genauso. GPS, Dokumententresor und gespeicherte Straßen funktionieren auf den Geräten der anderen nicht. Teile nur mit Menschen, denen du vertraust.",
-"Das funktioniert nicht über geteiltes WLAN. Öffne den Ratgeber auf deinem eigenen Gerät."
+"Das funktioniert nicht über geteiltes WLAN. Öffne den Ratgeber auf deinem eigenen Gerät.",
+"Ratgeber",
+"Zwanzig kurze Ratgeber für einen längeren Notfall. Alles funktioniert ohne Internet. Halte dich immer zuerst an Behörden und Einsatzkräfte in deinem Land.",
+"Empfohlenes Paket anhaken",
+"Straßen deines Landes, Europakarte, Übersetzer, medizinisches Nachschlagewerk und praktische Bücher. Passe es danach an.",
+"Quelle"
 ]
 },
 "fr": {
@@ -865,7 +880,12 @@
 "Ordinateur : rejoignez le même Wi-Fi, choisissez « Serveur local Kiwix » dans le menu de Kiwix, puis « Démarrer le serveur Kiwix ».",
 "Kiwix affiche une adresse, par exemple http://192.168.43.1:8080. Les autres rejoignent votre Wi-Fi et tapent cette adresse dans leur navigateur.",
 "Les livres de Kiwix se partagent de la même façon. Le GPS, le coffre et les rues enregistrées ne fonctionnent pas sur les appareils des autres. Ne partagez qu’avec des personnes de confiance.",
-"Cela ne fonctionne pas par Wi-Fi partagé. Ouvrez le guide sur votre propre appareil."
+"Cela ne fonctionne pas par Wi-Fi partagé. Ouvrez le guide sur votre propre appareil.",
+"Guides pratiques",
+"Vingt guides courts pour une urgence qui dure. Tout fonctionne sans internet. Suivez toujours d’abord les autorités et les secours de votre pays.",
+"Cocher le pack conseillé",
+"Rues de votre pays, carte d’Europe, traducteur, référence médicale et livres pratiques. Adaptez ensuite à votre goût.",
+"Source"
 ]
 },
 "es": {
@@ -1082,7 +1102,12 @@
 "Ordenador: conéctate a la misma wifi y elige «Servidor Kiwix local» en el menú de Kiwix y después «Iniciar servidor Kiwix».",
 "Kiwix muestra una dirección, como http://192.168.43.1:8080. Los demás se conectan a tu wifi y escriben esa dirección en su navegador.",
 "Los libros de Kiwix se comparten igual. El GPS, la caja fuerte y las calles guardadas no funcionan en los dispositivos de los demás. Comparte solo con personas de confianza.",
-"No funciona por wifi compartida. Abre la guía en tu propio dispositivo."
+"No funciona por wifi compartida. Abre la guía en tu propio dispositivo.",
+"Guías",
+"Veinte guías cortas para una emergencia larga. Todo funciona sin internet. Sigue siempre primero a las autoridades y servicios de emergencia de tu país.",
+"Marcar el paquete recomendado",
+"Calles de tu país, mapa de Europa, traductor, consulta médica y libros prácticos. Después ajústalo a tu gusto.",
+"Fuente"
 ]
 },
 "pl": {
@@ -1299,7 +1324,12 @@
 "Komputer: połącz się z tą samą siecią Wi-Fi i wybierz w menu Kiwix „Lokalny serwer Kiwix”, a potem „Uruchom serwer Kiwix”.",
 "Kiwix pokaże adres, na przykład http://192.168.43.1:8080. Inni łączą się z twoim Wi-Fi i wpisują ten adres w przeglądarce.",
 "Książki w Kiwix udostępnisz tak samo. GPS, sejf dokumentów i zapisane ulice nie działają na urządzeniach innych osób. Udostępniaj tylko zaufanym osobom.",
-"To nie działa przez udostępnione Wi-Fi. Otwórz poradnik na własnym urządzeniu."
+"To nie działa przez udostępnione Wi-Fi. Otwórz poradnik na własnym urządzeniu.",
+"Poradniki",
+"Dwadzieścia krótkich poradników na dłuższy kryzys. Wszystko działa bez internetu. Zawsze najpierw słuchaj władz i służb w swoim kraju.",
+"Zaznacz zalecany pakiet",
+"Ulice twojego kraju, mapa Europy, tłumacz, źródła medyczne i książki praktyczne. Potem dostosuj wybór.",
+"Źródło"
 ]
 },
 "uk": {
@@ -1516,7 +1546,12 @@
 "Комп’ютер: під’єднайтеся до тієї самої мережі Wi-Fi і виберіть у меню Kiwix «Локальний сервер Kiwix», потім «Запустити сервер Kiwix».",
 "Kiwix покаже адресу, наприклад http://192.168.43.1:8080. Інші під’єднуються до вашого Wi-Fi і вводять цю адресу в браузері.",
 "Книгами в Kiwix можна поділитися так само. GPS, сховище документів і збережені вулиці не працюють на пристроях інших. Діліться лише з тими, кому довіряєте.",
-"Це не працює через спільний Wi-Fi. Відкрийте посібник на своєму пристрої."
+"Це не працює через спільний Wi-Fi. Відкрийте посібник на своєму пристрої.",
+"Поради",
+"Двадцять коротких порад на випадок тривалої надзвичайної ситуації. Усе працює без інтернету. Завжди спершу слухайте владу й рятувальників своєї країни.",
+"Позначити рекомендований набір",
+"Вулиці вашої країни, мапа Європи, перекладач, медичний довідник і практичні книги. Потім змініть на свій розсуд.",
+"Джерело"
 ]
 },
 "tr": {
@@ -1733,7 +1768,12 @@
 "Bilgisayar: aynı Wi-Fi’ye bağlanın, Kiwix menüsünde “Yerel Kiwix Sunucusu”nu, sonra “Kiwix Sunucusunu Başlat”ı seçin.",
 "Kiwix bir adres gösterir, örneğin http://192.168.43.1:8080. Diğerleri Wi-Fi’nize bağlanıp bu adresi tarayıcılarına yazar.",
 "Kiwix’teki kitapları da aynı şekilde paylaşırsınız. GPS, belge kasası ve kayıtlı sokaklar diğer cihazlarda çalışmaz. Yalnızca güvendiğiniz kişilerle paylaşın.",
-"Bu, paylaşılan Wi-Fi üzerinden çalışmaz. Rehberi kendi cihazınızda açın."
+"Bu, paylaşılan Wi-Fi üzerinden çalışmaz. Rehberi kendi cihazınızda açın.",
+"Kılavuzlar",
+"Uzun süren acil durumlar için yirmi kısa kılavuz. Hepsi internetsiz çalışır. Her zaman önce ülkenizdeki yetkilileri ve acil ekipleri dinleyin.",
+"Önerilen paketi işaretle",
+"Ülkenizin sokakları, Avrupa haritası, çevirmen, tıbbi kaynak ve pratik kitaplar. Sonra istediğiniz gibi değiştirin.",
+"Kaynak"
 ]
 }
 },

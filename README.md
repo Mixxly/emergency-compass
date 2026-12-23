@@ -23,13 +23,14 @@ An emergency guide in several languages that you keep yourself. It works without
 
 - **Choose your country, separately from your language:** emergency numbers, medical care, gas, power and warnings for 11 countries: the Netherlands, Türkiye, Germany, Belgium, France, Spain, Poland, Ukraine, the United Kingdom, Austria and Switzerland. Cards marked ✓ were compared with a source from that country. Cards marked ⚠ have not been checked yet and follow the Dutch guideline.
 - 15 emergency cards, from power cuts, carbon monoxide and fire to storms, sirens, evacuation and 112 being unreachable.
-- 24 first-aid cards, 17 of them with drawings, covering CPR, choking, stroke, poisoning and more.
+- 26 first-aid cards with drawings, covering CPR, choking, broken bones, stroke, poisoning and more. All 41 cards have a drawing.
+- `GUIDES.html`: 20 short guides for a longer emergency, such as making water safe, staying warm, toilet without water, radiation and medicines, with sources.
 - Search, a 72-hour supply calculator, a checklist and an emergency plan you fill in yourself. For the Netherlands also the emergency radio stations with FM frequencies.
-- The complete guide with PDF in 8 languages, and short emergency information in 24 more (`LANGUAGES.html`).
+- The complete guide with PDF in 8 languages. In 25 other languages: short emergency information and a menu (`LANGUAGES.html`). The tools themselves then open in English.
 - `MAP.html`: map with your GPS position. An overview of Europe and the Netherlands is included. Streets, buildings and hospitals of 44 European countries can be added per country, region or screen area (OpenStreetMap).
 - Route on `MAP.html`: spoken directions without internet, walking and cycling up to 25 km. Car mode is a trial up to 50 km: without internet, turn bans are missing. With internet, routing.openstreetmap.de calculates the car route unless you turn that off; that service then sees your start and destination.
 - `FILL-STICK.html`: puts maps, translator and books directly on your USB stick, with a progress bar (Chrome or Edge on a computer).
-- `TRANSLATOR.html`: translates free text between 8 languages without internet, after one download of 30 to 52 MB per language. A translation can be wrong, especially with medical words.
+- `TRANSLATOR.html`: translates free text between 18 languages without internet, after one download of 30 to 53 MB per language. A translation can be wrong, especially with medical words.
 - `POWER-ALARM.html`: sounds an alarm when the power goes out, on a laptop that is plugged in (Chrome or Edge).
 - Share button on the start page: send the PDF to a phone nearby, for example with AirDrop or Quick Share, also without internet.
 - `SHARE-WIFI.html`: share the whole guide without internet over your own Wi-Fi, with the free Kiwix app. The receiver only needs a browser.
