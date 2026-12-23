@@ -84,7 +84,7 @@ def tekening(svgs):
 def after(id):
     return doc.get_element_by_id(id).getnext()
 p('NOODKOMPAS','title')
-p('Offline noodgids • Nederland • 1.4.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.4.0','source')
+p('Offline noodgids • Nederland • 1.5.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.5.0','source')
 if NL: p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
 else:
     p('<b>'+safe(doc.xpath('//*[contains(@class,"vertaalnoot")]')[0].text_content())+'</b>')

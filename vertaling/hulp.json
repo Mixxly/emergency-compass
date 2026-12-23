@@ -92,7 +92,12 @@
 "Alles is al bijgewerkt.",
 "Klaar. Sluit deze pagina en open START.html opnieuw.",
 "Bijwerken is niet gelukt. Er is niets half vervangen als het downloaden mislukte. Controleer je internet en probeer het later opnieuw.",
-"Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd."
+"Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.",
+"Nu bijwerken",
+"Automatisch bijwerken staat aan. Laat Noodkompas open op deze computer: zodra je de stick insteekt, wordt hij bijgewerkt.",
+"Volledig automatisch: open Noodkompas via de website in Chrome of Edge en kies hier één keer de map op je stick. Klik bij je volgende bezoek op ‘Nu bijwerken’ en kies ‘Toestaan bij elk bezoek’. Installeer de website als app, dan heb je hem altijd bij de hand.",
+"Bezig met bijwerken. Laat de stick in de computer.",
+"Open de website"
 ]
 },
 "en": {
@@ -187,7 +192,12 @@
 "Everything is already up to date.",
 "Done. Close this page and open START.html again.",
 "The update did not succeed. If the download failed, nothing was replaced. Check your internet and try again later.",
-"When online, START.html checks GitHub for a new version when you open it. No personal data is sent."
+"When online, START.html checks GitHub for a new version when you open it. No personal data is sent.",
+"Update now",
+"Automatic updating is on. Keep Noodkompas open on this computer: the stick is updated as soon as you plug it in.",
+"Fully automatic: open Noodkompas through the website in Chrome or Edge and choose the folder on your stick here once. On your next visit, click ‘Update now’ and choose ‘Allow on every visit’. Install the website as an app to keep it at hand.",
+"Updating. Leave the stick in the computer.",
+"Open the website"
 ]
 },
 "de": {
@@ -282,7 +292,12 @@
 "Alles ist bereits aktuell.",
 "Fertig. Schließen Sie diese Seite und öffnen Sie START.html erneut.",
 "Die Aktualisierung ist fehlgeschlagen. Wenn das Herunterladen scheiterte, wurde nichts ersetzt. Prüfen Sie das Internet und versuchen Sie es später erneut.",
-"Mit Internet prüft START.html beim Öffnen auf GitHub, ob es eine neue Version gibt. Es werden keine persönlichen Daten gesendet."
+"Mit Internet prüft START.html beim Öffnen auf GitHub, ob es eine neue Version gibt. Es werden keine persönlichen Daten gesendet.",
+"Jetzt aktualisieren",
+"Die automatische Aktualisierung ist an. Lassen Sie Noodkompas auf diesem Computer geöffnet: Der Stick wird aktualisiert, sobald Sie ihn einstecken.",
+"Vollautomatisch: Öffnen Sie Noodkompas über die Website in Chrome oder Edge und wählen Sie hier einmal den Ordner auf dem Stick. Klicken Sie beim nächsten Besuch auf „Jetzt aktualisieren“ und erlauben Sie den Zugriff bei jedem Besuch. Installieren Sie die Website als App, dann ist sie immer griffbereit.",
+"Aktualisierung läuft. Lassen Sie den Stick im Computer.",
+"Website öffnen"
 ]
 },
 "fr": {
@@ -377,7 +392,12 @@
 "Tout est déjà à jour.",
 "Terminé. Fermez cette page et rouvrez START.html.",
 "La mise à jour a échoué. Si le téléchargement a échoué, rien n'a été remplacé. Vérifiez votre connexion et réessayez plus tard.",
-"Avec internet, START.html vérifie sur GitHub à l'ouverture s'il existe une nouvelle version. Aucune donnée personnelle n'est envoyée."
+"Avec internet, START.html vérifie sur GitHub à l'ouverture s'il existe une nouvelle version. Aucune donnée personnelle n'est envoyée.",
+"Mettre à jour maintenant",
+"La mise à jour automatique est activée. Gardez Noodkompas ouvert sur cet ordinateur : la clé est mise à jour dès que vous la branchez.",
+"Entièrement automatique : ouvrez Noodkompas via le site web dans Chrome ou Edge et choisissez ici une fois le dossier de la clé. À la visite suivante, cliquez sur « Mettre à jour maintenant » et autorisez l'accès à chaque visite. Installez le site comme application pour l'avoir sous la main.",
+"Mise à jour en cours. Laissez la clé dans l'ordinateur.",
+"Ouvrir le site web"
 ]
 },
 "es": {
@@ -472,7 +492,12 @@
 "Todo está ya actualizado.",
 "Listo. Cierre esta página y abra START.html de nuevo.",
 "La actualización no se ha completado. Si falló la descarga, no se ha sustituido nada. Compruebe internet e inténtelo más tarde.",
-"Con internet, START.html comprueba en GitHub al abrirse si hay una nueva versión. No se envían datos personales."
+"Con internet, START.html comprueba en GitHub al abrirse si hay una nueva versión. No se envían datos personales.",
+"Actualizar ahora",
+"La actualización automática está activada. Deje Noodkompas abierto en este ordenador: la memoria se actualiza en cuanto la conecte.",
+"Totalmente automático: abra Noodkompas desde el sitio web en Chrome o Edge y elija aquí una vez la carpeta de la memoria. En la siguiente visita, pulse «Actualizar ahora» y permita el acceso en cada visita. Instale el sitio como aplicación para tenerlo a mano.",
+"Actualizando. Deje la memoria en el ordenador.",
+"Abrir el sitio web"
 ]
 },
 "pl": {
@@ -567,7 +592,12 @@
 "Wszystko jest już aktualne.",
 "Gotowe. Zamknij tę stronę i otwórz ponownie START.html.",
 "Aktualizacja się nie powiodła. Jeśli zawiodło pobieranie, nic nie zostało zastąpione. Sprawdź internet i spróbuj później.",
-"Przy dostępie do internetu START.html po otwarciu sprawdza na GitHubie, czy jest nowa wersja. Dane osobowe nie są wysyłane."
+"Przy dostępie do internetu START.html po otwarciu sprawdza na GitHubie, czy jest nowa wersja. Dane osobowe nie są wysyłane.",
+"Aktualizuj teraz",
+"Automatyczna aktualizacja jest włączona. Zostaw Noodkompas otwarty na tym komputerze: pendrive zaktualizuje się zaraz po podłączeniu.",
+"W pełni automatycznie: otwórz Noodkompas przez stronę internetową w Chrome lub Edge i wybierz tu raz folder na pendrivie. Przy następnej wizycie kliknij „Aktualizuj teraz” i zezwól na dostęp przy każdej wizycie. Zainstaluj stronę jako aplikację, aby mieć ją pod ręką.",
+"Trwa aktualizacja. Zostaw pendrive w komputerze.",
+"Otwórz stronę"
 ]
 },
 "uk": {
@@ -662,7 +692,12 @@
 "Усе вже оновлено.",
 "Готово. Закрийте цю сторінку й знову відкрийте START.html.",
 "Оновлення не вдалося. Якщо не вдалося завантаження, нічого не замінено. Перевірте інтернет і спробуйте пізніше.",
-"Якщо є інтернет, START.html під час відкриття перевіряє на GitHub, чи є нова версія. Особисті дані не надсилаються."
+"Якщо є інтернет, START.html під час відкриття перевіряє на GitHub, чи є нова версія. Особисті дані не надсилаються.",
+"Оновити зараз",
+"Автоматичне оновлення ввімкнено. Залиште Noodkompas відкритим на цьому комп'ютері: флешка оновиться, щойно ви її вставите.",
+"Повністю автоматично: відкрийте Noodkompas через вебсайт у Chrome або Edge і один раз виберіть тут папку на флешці. Під час наступного відвідування натисніть «Оновити зараз» і дозвольте доступ під час кожного відвідування. Установіть сайт як застосунок, щоб він був під рукою.",
+"Триває оновлення. Залиште флешку в комп'ютері.",
+"Відкрити вебсайт"
 ]
 },
 "tr": {
@@ -757,7 +792,12 @@
 "Her şey zaten güncel.",
 "Tamam. Bu sayfayı kapatıp START.html dosyasını yeniden açın.",
 "Güncelleme başarısız oldu. İndirme başarısız olduysa hiçbir dosya değiştirilmedi. İnterneti kontrol edip daha sonra yeniden deneyin.",
-"İnternet varsa START.html açılırken GitHub'da yeni sürüm olup olmadığına bakar. Kişisel veri gönderilmez."
+"İnternet varsa START.html açılırken GitHub'da yeni sürüm olup olmadığına bakar. Kişisel veri gönderilmez.",
+"Şimdi güncelle",
+"Otomatik güncelleme açık. Noodkompas'ı bu bilgisayarda açık bırakın: belleği taktığınız anda güncellenir.",
+"Tam otomatik: Noodkompas'ı Chrome veya Edge'de web sitesinden açın ve burada bir kez bellekteki klasörü seçin. Sonraki ziyarette “Şimdi güncelle”ye tıklayın ve her ziyarette erişime izin verin. Elinizin altında olması için siteyi uygulama olarak yükleyin.",
+"Güncelleniyor. Belleği bilgisayarda bırakın.",
+"Web sitesini aç"
 ]
 }
 },

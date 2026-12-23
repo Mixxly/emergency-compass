@@ -22,7 +22,7 @@ P['KAART'] = (k(0, 'h1', ' id="titel"'), 'kaart', f'''<div class="tools">{k(1, '
 <div id="vlak" tabindex="0" role="application" aria-labelledby="titel"><button class="zoomknop knop" id="plus" aria-label="+">+</button><button class="zoomknop knop" id="min" aria-label="−">−</button><div id="hier" class="punt" hidden><div id="ring"></div><i></i></div><div id="doel" class="punt" hidden></div><div id="schaal"></div><div id="bron">CC-BY Kadaster 2026 · © OpenStreetMap</div></div>
 <p class="small">{k(5)}</p><section class="panel">{k(4, 'h2')}<p>{k(10)}</p><ul>{lijst}</ul></section>''', 'KAART')
 u = lambda i, tag='span', x='': f'<{tag}{x} data-u="{i}"></{tag}>'
-P['BIJWERKEN'] = (u(2, 'h1', ' id="titel"'), 'bijwerken', f'''<section class="panel"><p>{u(3)}</p><div class="tools">{u(4, 'button', ' type="button" id="start" class="primary"')}<a class="button" href="https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip">{u(6)}</a></div><p id="melding" role="status"></p></section>''', '')
+P['BIJWERKEN'] = (u(2, 'h1', ' id="titel"'), 'bijwerken', f'''<section class="panel"><p>{u(3)}</p><div class="tools">{u(12, 'button', ' type="button" id="weer" class="primary" hidden')}{u(4, 'button', ' type="button" id="start"')}<a class="button" href="https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip">{u(6)}</a></div><p id="melding" role="status"></p></section><br><section class="panel"><p id="auto"></p><a id="website" class="button" href="https://mixxly.github.io/noodkompas/BIJWERKEN.html" hidden>{u(16)}</a></section>''', '')
 def pagina(naam):
     kop, js, body, _ = P[naam]
     kaart = naam == 'KAART'
@@ -32,7 +32,7 @@ def pagina(naam):
 {CSS}</head><body><header><nav class="talen" id="talen" aria-label="Language"></nav>{kop}</header>
 <main><nav><a id="terug" href="START.html">← Noodkompas</a></nav><noscript><p class="alert">{H['talen']['nl']['t'][40]} · {H['talen']['en']['t'][40]}</p></noscript>
 {body}</main>
-<script src="hulp/teksten.js"></script><script src="hulp/basis.js"></script>{extra}<script src="hulp/{js}.js"></script><script>kies(taal)</script></body></html>
+<script src="hulp/teksten.js"></script><script src="hulp/basis.js"></script>{extra}{'<script src="hulp/stick.js"></script>' if naam == 'BIJWERKEN' else ''}<script src="hulp/{js}.js"></script><script>kies(taal)</script></body></html>
 '''
 if __name__ == '__main__':
     (ROOT/'hulp/teksten.js').write_text('const H='+json.dumps(H, ensure_ascii=False, separators=(',', ':'))+';\n', encoding='utf-8')

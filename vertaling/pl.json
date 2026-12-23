@@ -259,8 +259,9 @@
  "🔐 Documentenkluis": "🔐 Sejf na dokumenty",
  "🗺 Kaart met GPS": "🗺 Mapa z GPS",
  "De kaart van Nederland zit in dit noodpakket. Je kunt zoomen en je eigen positie zien. Voor straatniveau download je een extra zip.": "Mapa Holandii jest w tym zestawie. Możesz ją powiększać i zobaczyć swoją pozycję. Aby zobaczyć ulice, pobierz dodatkowy zip.",
- "Versie 1.4.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Wersja 1.4.0, 23 grudnia 2026. Poradnik offline o otwartym kodzie. Streszczenia opierają się na holenderskich publicznych informacjach kryzysowych i źródłach pierwszej pomocy. Linki wymagają internetu i są głównie po niderlandzku. W prawdziwej katastrofie stosuj się do aktualnych poleceń.",
  "Er is een nieuwe versie van Noodkompas.": "Dostępna jest nowa wersja Noodkompas.",
  "Bijwerken": "Aktualizuj",
- "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Przy dostępie do internetu START.html po otwarciu sprawdza na GitHubie, czy jest nowa wersja. Dane osobowe nie są wysyłane."
+ "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Przy dostępie do internetu START.html po otwarciu sprawdza na GitHubie, czy jest nowa wersja. Dane osobowe nie są wysyłane.",
+ "Bezig met bijwerken. Laat de stick in de computer.": "Trwa aktualizacja. Zostaw pendrive w komputerze.",
+ "Versie 1.5.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Wersja 1.5.0, 23 grudnia 2026. Poradnik offline o otwartym kodzie. Streszczenia opierają się na holenderskich publicznych informacjach kryzysowych i źródłach pierwszej pomocy. Linki wymagają internetu i są głównie po niderlandzku. W prawdziwej katastrofie stosuj się do aktualnych poleceń."
 }

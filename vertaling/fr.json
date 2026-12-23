@@ -259,8 +259,9 @@
  "🔐 Documentenkluis": "🔐 Coffre à documents",
  "🗺 Kaart met GPS": "🗺 Carte avec GPS",
  "De kaart van Nederland zit in dit noodpakket. Je kunt zoomen en je eigen positie zien. Voor straatniveau download je een extra zip.": "La carte des Pays-Bas est incluse dans ce kit. Vous pouvez zoomer et voir votre position. Pour voir les rues, téléchargez un zip supplémentaire.",
- "Versie 1.4.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.4.0, 23 décembre 2026. Guide hors ligne open source. Les résumés s'appuient sur des informations publiques néerlandaises et des sources de premiers secours. Les liens demandent internet et sont surtout en néerlandais. Lors d'une vraie catastrophe, suivez les consignes actuelles.",
  "Er is een nieuwe versie van Noodkompas.": "Une nouvelle version de Noodkompas est disponible.",
  "Bijwerken": "Mettre à jour",
- "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Avec internet, START.html vérifie sur GitHub à l'ouverture s'il existe une nouvelle version. Aucune donnée personnelle n'est envoyée."
+ "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Avec internet, START.html vérifie sur GitHub à l'ouverture s'il existe une nouvelle version. Aucune donnée personnelle n'est envoyée.",
+ "Bezig met bijwerken. Laat de stick in de computer.": "Mise à jour en cours. Laissez la clé dans l'ordinateur.",
+ "Versie 1.5.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.5.0, 23 décembre 2026. Guide hors ligne open source. Les résumés s'appuient sur des informations publiques néerlandaises et des sources de premiers secours. Les liens demandent internet et sont surtout en néerlandais. Lors d'une vraie catastrophe, suivez les consignes actuelles."
 }

@@ -259,8 +259,9 @@
  "🔐 Documentenkluis": "🔐 Belge kasası",
  "🗺 Kaart met GPS": "🗺 GPS'li harita",
  "De kaart van Nederland zit in dit noodpakket. Je kunt zoomen en je eigen positie zien. Voor straatniveau download je een extra zip.": "Hollanda haritası bu sette bulunur. Yakınlaştırabilir ve konumunuzu görebilirsiniz. Sokak düzeyi için ek bir zip indirin.",
- "Versie 1.4.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Sürüm 1.4.0, 23 Aralık 2026. Açık kaynaklı çevrimdışı rehber. Özetler Hollanda'nın kamuya açık acil durum bilgilerine ve ilk yardım kaynaklarına dayanır. Kaynak bağlantıları internet gerektirir ve çoğu Felemenkçedir. Gerçek bir afette güncel talimatlara uyun.",
  "Er is een nieuwe versie van Noodkompas.": "Noodkompas'ın yeni sürümü var.",
  "Bijwerken": "Güncelle",
- "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "İnternet varsa START.html açılırken GitHub'da yeni sürüm olup olmadığına bakar. Kişisel veri gönderilmez."
+ "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "İnternet varsa START.html açılırken GitHub'da yeni sürüm olup olmadığına bakar. Kişisel veri gönderilmez.",
+ "Bezig met bijwerken. Laat de stick in de computer.": "Güncelleniyor. Belleği bilgisayarda bırakın.",
+ "Versie 1.5.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Sürüm 1.5.0, 23 Aralık 2026. Açık kaynaklı çevrimdışı rehber. Özetler Hollanda'nın kamuya açık acil durum bilgilerine ve ilk yardım kaynaklarına dayanır. Kaynak bağlantıları internet gerektirir ve çoğu Felemenkçedir. Gerçek bir afette güncel talimatlara uyun."
 }

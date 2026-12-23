@@ -259,8 +259,9 @@
  "🔐 Documentenkluis": "🔐 Document vault",
  "🗺 Kaart met GPS": "🗺 Map with GPS",
  "De kaart van Nederland zit in dit noodpakket. Je kunt zoomen en je eigen positie zien. Voor straatniveau download je een extra zip.": "The map of the Netherlands is included in this kit. You can zoom and see your own position. For street level, download an extra zip.",
- "Versie 1.4.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.4.0, 23 December 2026. Open-source offline guide. The summaries are based on Dutch public emergency information and first-aid sources. The source links need internet and are mostly in Dutch. In a real disaster, follow current instructions.",
  "Er is een nieuwe versie van Noodkompas.": "A new version of Noodkompas is available.",
  "Bijwerken": "Update",
- "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "When online, START.html checks GitHub for a new version when you open it. No personal data is sent."
+ "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "When online, START.html checks GitHub for a new version when you open it. No personal data is sent.",
+ "Bezig met bijwerken. Laat de stick in de computer.": "Updating. Leave the stick in the computer.",
+ "Versie 1.5.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.5.0, 23 December 2026. Open-source offline guide. The summaries are based on Dutch public emergency information and first-aid sources. The source links need internet and are mostly in Dutch. In a real disaster, follow current instructions."
 }

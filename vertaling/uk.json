@@ -259,8 +259,9 @@
  "🔐 Documentenkluis": "🔐 Сховище документів",
  "🗺 Kaart met GPS": "🗺 Карта з GPS",
  "De kaart van Nederland zit in dit noodpakket. Je kunt zoomen en je eigen positie zien. Voor straatniveau download je een extra zip.": "Карта Нідерландів є в цьому наборі. Її можна збільшувати й бачити свою позицію. Щоб бачити вулиці, завантажте додатковий zip.",
- "Versie 1.4.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Версія 1.4.0, 23 грудня 2026 року. Офлайн-посібник із відкритим кодом. Короткі тексти спираються на нідерландську публічну інформацію та джерела з першої допомоги. Посилання потребують інтернету й переважно нідерландською. У справжній катастрофі виконуйте актуальні вказівки.",
  "Er is een nieuwe versie van Noodkompas.": "Доступна нова версія Noodkompas.",
  "Bijwerken": "Оновити",
- "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Якщо є інтернет, START.html під час відкриття перевіряє на GitHub, чи є нова версія. Особисті дані не надсилаються."
+ "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Якщо є інтернет, START.html під час відкриття перевіряє на GitHub, чи є нова версія. Особисті дані не надсилаються.",
+ "Bezig met bijwerken. Laat de stick in de computer.": "Триває оновлення. Залиште флешку в комп'ютері.",
+ "Versie 1.5.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Версія 1.5.0, 23 грудня 2026 року. Офлайн-посібник із відкритим кодом. Короткі тексти спираються на нідерландську публічну інформацію та джерела з першої допомоги. Посилання потребують інтернету й переважно нідерландською. У справжній катастрофі виконуйте актуальні вказівки."
 }

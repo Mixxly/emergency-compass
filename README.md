@@ -18,7 +18,7 @@ Een Nederlandstalig, lokaal te gebruiken noodpakket. De kern is één HTML-besta
 - `ZOEK.html`: dichtstbijzijnde ziekenhuis, apotheek en AED in Nederland, België, Duitsland, Luxemburg, Frankrijk, Spanje, Polen, Denemarken en Zweden.
 - `BIBLIOTHEEK.html`: keuze uit 88 offline naslagwerken voor Kiwix (Wikipedia, medisch, praktisch en reizen).
 - `ZINNEN.html`: zinnenboek met 20 zinnen in 8 talen en 2 noodzinnen in 24 andere talen.
-- `BIJWERKEN.html`: werkt een USB-stick bij met één knop (Chrome of Edge op een computer). `START.html` kijkt bij het openen, als er internet is, op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.
+- `BIJWERKEN.html`: werkt een USB-stick bij (Chrome of Edge op een computer). Vanaf de stick gaat dat met één klik en toestemming. Via de website kan het volledig automatisch: kies één keer de map, sta toegang toe bij elk bezoek en laat Noodkompas open; een ingestoken stick wordt dan vanzelf bijgewerkt. `START.html` kijkt bij het openen, als er internet is, op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.
 - `KLUIS.html`: versleutelde documentenkluis (AES-256-GCM, PBKDF2 met 600.000 rondes).
 
 ## Snel beginnen: USB en telefoon
@@ -71,6 +71,8 @@ Alleen de eigen code en documentatie vallen onder de MIT-licentie. De kaart van 
 Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scripts/build_paginas.py`, `python3 scripts/build_hulp.py`, `python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr` en altijd als laatste `python3 scripts/build_versie.py`. Verhoog bij een nieuwe uitgave het versienummer in `START.html`, `offline-worker.js` en de tests; daardoor zien gebruikers de update.
 
 ## Versie
+
+1.5.0 — 23 december 2026. Een ingestoken USB-stick automatisch bijwerken via de website of app.
 
 1.4.0 — 23 december 2026. Zeven nieuwe noodkaarten, zeven nieuwe EHBO-kaarten, tekeningen, rampenzenders, kaart met GPS, zoeker, bibliotheek, zinnenboek, documentenkluis en bijwerken met één knop.
 

@@ -259,8 +259,9 @@
  "🔐 Documentenkluis": "🔐 Caja fuerte de documentos",
  "🗺 Kaart met GPS": "🗺 Mapa con GPS",
  "De kaart van Nederland zit in dit noodpakket. Je kunt zoomen en je eigen positie zien. Voor straatniveau download je een extra zip.": "El mapa de los Países Bajos está incluido en este kit. Puede ampliar y ver su posición. Para ver las calles, descargue un zip adicional.",
- "Versie 1.4.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Versión 1.4.0, 23 de diciembre de 2026. Guía sin conexión de código abierto. Los resúmenes se basan en información pública neerlandesa y fuentes de primeros auxilios. Los enlaces necesitan internet y están sobre todo en neerlandés. En una catástrofe real, siga las instrucciones actuales.",
  "Er is een nieuwe versie van Noodkompas.": "Hay una nueva versión de Noodkompas.",
  "Bijwerken": "Actualizar",
- "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Con internet, START.html comprueba en GitHub al abrirse si hay una nueva versión. No se envían datos personales."
+ "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "Con internet, START.html comprueba en GitHub al abrirse si hay una nueva versión. No se envían datos personales.",
+ "Bezig met bijwerken. Laat de stick in de computer.": "Actualizando. Deje la memoria en el ordenador.",
+ "Versie 1.5.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Versión 1.5.0, 23 de diciembre de 2026. Guía sin conexión de código abierto. Los resúmenes se basan en información pública neerlandesa y fuentes de primeros auxilios. Los enlaces necesitan internet y están sobre todo en neerlandés. En una catástrofe real, siga las instrucciones actuales."
 }

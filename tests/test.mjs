@@ -17,10 +17,10 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/noodkompas/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.4.0"));
+assert.ok(h.includes("noodkompas-offline-1.5.0"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
-assert.ok(worker.includes("cache.addAll(urls)"));
+assert.ok(worker.includes("cache.addAll(urls.map("));
 assert.ok(worker.includes("permitted.has(url)"));
 const lees=f=>fs.readFileSync(new URL('../'+f,import.meta.url),'utf8');
 assert.deepEqual(fs.readdirSync(new URL('..',import.meta.url)).filter(f=>/\.(cmd|bat|ps1|exe)$/i.test(f)),[]);assert.ok(!/\.cmd|powershell/i.test(h));
