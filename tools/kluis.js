@@ -16,3 +16,5 @@ $('nieuw').addEventListener('submit',async e=>{e.preventDefault();const m=$('m1'
  const k=e.submitter||$('maak');k.disabled=true;m.textContent='…';try{bewaar(await sluit(z,$('notitie').value,f),'Noodkompas-'+new Date().toISOString().slice(0,10)+'.kluis');m.textContent=T(25);$('w1').value=$('w2').value=$('notitie').value='';$('bestanden').value=''}catch(x){m.textContent=String(x.message||x)}k.disabled=false});
 $('openen').addEventListener('submit',async e=>{e.preventDefault();const m=$('m2'),f=$('kluis').files[0];$('inhoud').replaceChildren();if(!f)return;m.textContent='…';
  try{const r=await open_($('w3').value,f);m.textContent='';$('w3').value='';$('inhoud').replaceChildren(...(r.notitie?[maak('pre',{},r.notitie)]:[]),...r.bestanden.map(x=>maak('button',{type:'button',op:{click:()=>bewaar(new Blob([x.data],{type:'application/octet-stream'}),x.naam)}},'⬇ '+x.naam)))}catch{m.textContent=T(23)}});
+
+if(!globalThis.crypto?.subtle)document.querySelector('main').append(maak('div',{className:'alert'},maak('p',{},H.talen[taal].w[84])));

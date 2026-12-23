@@ -4,6 +4,8 @@
 
 ## English
 
+1.12.0 — 23 December 2026. Car navigation (trial): with internet through routing.openstreetmap.de, without internet on the device, up to 50 km. Roundabout exits are announced. Share the whole guide over Wi-Fi with Kiwix (`emergency-compass.zim`).
+
 1.11.0 — 23 December 2026. Spoken offline navigation for walking and cycling up to 25 km, on the map page. Share button for the PDF.
 
 1.10.0 — 23 December 2026. Nine new first-aid cards: nosebleed, blow to the head, knocked-out tooth, sting, tick bite, low blood sugar, asthma attack, severed finger and drowning. Seven new drawings.
@@ -35,6 +37,8 @@
 1.2.0 — 22 December 2026. New emergency cards (carbon monoxide, 112 unreachable), more first aid, a fill-in emergency plan, 32 languages and the map of the Netherlands included. All cmd and PowerShell files replaced by ordinary download links.
 
 ## Nederlands
+
+1.12.0 — 23 december 2026. Navigatie voor de auto (proef): met internet via routing.openstreetmap.de, zonder internet op het toestel, tot 50 km. Afslagen op rotondes worden genoemd. De hele gids delen via wifi met Kiwix (`emergency-compass.zim`).
 
 1.11.0 — 23 december 2026. Gesproken navigatie zonder internet voor lopen en fietsen tot 25 km, op de kaartpagina. Deelknop voor de PDF.
 

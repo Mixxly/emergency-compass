@@ -16,11 +16,12 @@ Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin 
 - Búsqueda, calculadora de reservas para 72 horas, lista de comprobación y un plan de emergencia para rellenar. Para los Países Bajos, también las emisoras de emergencia con su frecuencia FM.
 - La guía completa con PDF en 8 idiomas e información breve de emergencia en otros 24 (`LANGUAGES.html`).
 - `MAPA.es.html`: mapa con su posición GPS. Incluye una vista general de Europa y los Países Bajos. Las calles, edificios y hospitales de 44 países europeos se añaden por país, región o zona visible (OpenStreetMap).
-- Ruta en `MAPA.es.html`: indicaciones habladas a pie y en bici hasta 25 km, sin internet sobre las calles guardadas. No para coche. Puede ser incorrecta y no conoce cortes.
+- Ruta en `MAPA.es.html`: indicaciones habladas sin internet, a pie y en bici hasta 25 km. El coche es una prueba hasta 50 km: sin internet faltan las prohibiciones de giro. Con internet, routing.openstreetmap.de calcula la ruta en coche salvo que lo desactives; ese servicio ve entonces inicio y destino.
 - `LLENAR-USB.es.html`: guarda mapas, traductor y libros directamente en su memoria USB, con barra de progreso (Chrome o Edge en un ordenador).
 - `TRADUCTOR.es.html`: traduce texto libre entre 8 idiomas sin internet, tras una descarga de 30 a 52 MB por idioma. Una traducción puede ser incorrecta, sobre todo con palabras médicas.
 - `ALARMA-LUZ.es.html`: suena cuando se va la luz, en un portátil enchufado (Chrome o Edge).
 - Botón de compartir en la página de inicio: envía el PDF a un teléfono cercano, por ejemplo con AirDrop o Quick Share, también sin internet.
+- `COMPARTIR-WIFI.es.html`: comparte toda la guía sin internet por tu propia wifi, con la aplicación gratuita Kiwix. Quien la recibe solo necesita un navegador.
 - `BUSCAR.es.html`: hospital, farmacia o DEA más cercano en Países Bajos, Bélgica, Alemania, Luxemburgo, Francia, España, Polonia, Dinamarca y Suecia.
 - `FRASES.es.html`: libro de frases con 20 frases en 8 idiomas y 2 frases de emergencia en otros 24.
 - `BIBLIOTECA.es.html`: 88 obras de consulta para descargar antes y leer sin conexión con Kiwix.

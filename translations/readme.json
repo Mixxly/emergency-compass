@@ -53,8 +53,9 @@
   "w15": "`POWER-ALARM.html`: geeft geluid als de stroom uitvalt, op een laptop aan de lader (Chrome of Edge).",
   "b5": "Straatkaarten: © bijdragers van [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, via [Protomaps](https://protomaps.com/) op [Source Cooperative](https://source.coop/protomaps/openstreetmap), maart 2026. Overzicht van Europa: [Natural Earth](https://www.naturalearthdata.com/), publiek domein.",
   "b6": "Vertaler: [Bergamot](https://browser.mt/) en modellen van [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.",
-  "w16": "Route op `MAP.html`: gesproken aanwijzingen voor lopen en fietsen tot 25 km, zonder internet over de opgeslagen straten. Niet voor de auto. Kan fout zijn en kent geen afsluitingen.",
-  "w17": "Deelknop op de startpagina: stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share, ook zonder internet."
+  "w16": "Route op `MAP.html`: gesproken aanwijzingen zonder internet, lopend en met de fiets tot 25 km. De auto is een proef tot 50 km: zonder internet ontbreken afslagverboden. Met internet rekent routing.openstreetmap.de de autoroute uit, tenzij je dat uitzet; die dienst ziet dan je start en bestemming.",
+  "w17": "Deelknop op de startpagina: stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share, ook zonder internet.",
+  "w18": "`SHARE-WIFI.html`: deel de hele gids zonder internet via je eigen wifi, met de gratis app Kiwix. De ontvanger heeft alleen een browser nodig."
  },
  "en": {
   "intro": "An emergency guide in several languages that you keep yourself. It works without internet, an account or trackers. This is an independent open-source project, not affiliated with SOSStick, any government, the Red Cross or Kiwix.",
@@ -110,8 +111,9 @@
   "w15": "`POWER-ALARM.html`: sounds an alarm when the power goes out, on a laptop that is plugged in (Chrome or Edge).",
   "b5": "Street maps: © [OpenStreetMap](https://www.openstreetmap.org/copyright) contributors, ODbL, through [Protomaps](https://protomaps.com/) on [Source Cooperative](https://source.coop/protomaps/openstreetmap), March 2026. Overview of Europe: [Natural Earth](https://www.naturalearthdata.com/), public domain.",
   "b6": "Translator: [Bergamot](https://browser.mt/) and models from [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.",
-  "w16": "Route on `MAP.html`: spoken directions for walking and cycling up to 25 km, offline over the saved streets. Not for cars. It can be wrong and does not know about closures.",
-  "w17": "Share button on the start page: send the PDF to a phone nearby, for example with AirDrop or Quick Share, also without internet."
+  "w16": "Route on `MAP.html`: spoken directions without internet, walking and cycling up to 25 km. Car mode is a trial up to 50 km: without internet, turn bans are missing. With internet, routing.openstreetmap.de calculates the car route unless you turn that off; that service then sees your start and destination.",
+  "w17": "Share button on the start page: send the PDF to a phone nearby, for example with AirDrop or Quick Share, also without internet.",
+  "w18": "`SHARE-WIFI.html`: share the whole guide without internet over your own Wi-Fi, with the free Kiwix app. The receiver only needs a browser."
  },
  "de": {
   "intro": "Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktioniert ohne Internet, Konto oder Tracker. Dies ist ein unabhängiges Open-Source-Projekt ohne Verbindung zu SOSStick, einer Regierung, dem Roten Kreuz oder Kiwix.",
@@ -167,8 +169,9 @@
   "w15": "`POWER-ALARM.html`: gibt Alarm, wenn der Strom ausfällt, auf einem Laptop am Ladegerät (Chrome oder Edge).",
   "b5": "Straßenkarten: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende, ODbL, über [Protomaps](https://protomaps.com/) bei [Source Cooperative](https://source.coop/protomaps/openstreetmap), März 2026. Europa-Übersicht: [Natural Earth](https://www.naturalearthdata.com/), gemeinfrei.",
   "b6": "Übersetzer: [Bergamot](https://browser.mt/) und Modelle von [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.",
-  "w16": "Route auf `MAP.html`: gesprochene Anweisungen zu Fuß und mit dem Rad bis 25 km, ohne Internet über die gespeicherten Straßen. Nicht fürs Auto. Kann falsch sein und kennt keine Sperrungen.",
-  "w17": "Teilen-Knopf auf der Startseite: schickt die PDF an ein Handy in der Nähe, zum Beispiel mit AirDrop oder Quick Share, auch ohne Internet."
+  "w16": "Route auf `MAP.html`: gesprochene Anweisungen ohne Internet, zu Fuß und mit dem Rad bis 25 km. Das Auto ist ein Test bis 50 km: ohne Internet fehlen Abbiegeverbote. Mit Internet berechnet routing.openstreetmap.de die Autoroute, außer du schaltest das ab; der Dienst sieht dann Start und Ziel.",
+  "w17": "Teilen-Knopf auf der Startseite: schickt die PDF an ein Handy in der Nähe, zum Beispiel mit AirDrop oder Quick Share, auch ohne Internet.",
+  "w18": "`SHARE-WIFI.html`: teile den ganzen Ratgeber ohne Internet über dein eigenes WLAN, mit der kostenlosen App Kiwix. Der Empfänger braucht nur einen Browser."
  },
  "fr": {
   "intro": "Un guide d'urgence en plusieurs langues que vous gardez vous-même. Il fonctionne sans internet, sans compte et sans traceur. C'est un projet open source indépendant, sans lien avec SOSStick, un gouvernement, la Croix-Rouge ou Kiwix.",
@@ -224,8 +227,9 @@
   "w15": "`POWER-ALARM.html` : sonne quand le courant est coupé, sur un ordinateur portable branché (Chrome ou Edge).",
   "b5": "Cartes des rues : © contributeurs d'[OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, via [Protomaps](https://protomaps.com/) sur [Source Cooperative](https://source.coop/protomaps/openstreetmap), mars 2026. Vue de l'Europe : [Natural Earth](https://www.naturalearthdata.com/), domaine public.",
   "b6": "Traducteur : [Bergamot](https://browser.mt/) et modèles de [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.",
-  "w16": "Itinéraire sur `MAP.html` : indications vocales à pied et à vélo jusqu’à 25 km, sans internet sur les rues enregistrées. Pas pour la voiture. Peut être faux et ignore les fermetures.",
-  "w17": "Bouton de partage sur la page d’accueil : envoie le PDF à un téléphone proche, par exemple avec AirDrop ou Quick Share, même sans internet."
+  "w16": "Itinéraire sur `MAP.html` : indications vocales sans internet, à pied et à vélo jusqu’à 25 km. La voiture est un essai jusqu’à 50 km : sans internet, les interdictions de tourner manquent. Avec internet, routing.openstreetmap.de calcule l’itinéraire en voiture, sauf si vous le désactivez ; ce service voit alors le départ et la destination.",
+  "w17": "Bouton de partage sur la page d’accueil : envoie le PDF à un téléphone proche, par exemple avec AirDrop ou Quick Share, même sans internet.",
+  "w18": "`SHARE-WIFI.html` : partagez tout le guide sans internet par votre propre Wi-Fi, avec l’application gratuite Kiwix. Le destinataire n’a besoin que d’un navigateur."
  },
  "es": {
   "intro": "Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin internet, sin cuenta y sin rastreadores. Es un proyecto independiente de código abierto, sin relación con SOSStick, ningún gobierno, la Cruz Roja ni Kiwix.",
@@ -281,8 +285,9 @@
   "w15": "`POWER-ALARM.html`: suena cuando se va la luz, en un portátil enchufado (Chrome o Edge).",
   "b5": "Mapas de calles: © colaboradores de [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, a través de [Protomaps](https://protomaps.com/) en [Source Cooperative](https://source.coop/protomaps/openstreetmap), marzo de 2026. Vista de Europa: [Natural Earth](https://www.naturalearthdata.com/), dominio público.",
   "b6": "Traductor: [Bergamot](https://browser.mt/) y modelos de [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.",
-  "w16": "Ruta en `MAP.html`: indicaciones habladas a pie y en bici hasta 25 km, sin internet sobre las calles guardadas. No para coche. Puede ser incorrecta y no conoce cortes.",
-  "w17": "Botón de compartir en la página de inicio: envía el PDF a un teléfono cercano, por ejemplo con AirDrop o Quick Share, también sin internet."
+  "w16": "Ruta en `MAP.html`: indicaciones habladas sin internet, a pie y en bici hasta 25 km. El coche es una prueba hasta 50 km: sin internet faltan las prohibiciones de giro. Con internet, routing.openstreetmap.de calcula la ruta en coche salvo que lo desactives; ese servicio ve entonces inicio y destino.",
+  "w17": "Botón de compartir en la página de inicio: envía el PDF a un teléfono cercano, por ejemplo con AirDrop o Quick Share, también sin internet.",
+  "w18": "`SHARE-WIFI.html`: comparte toda la guía sin internet por tu propia wifi, con la aplicación gratuita Kiwix. Quien la recibe solo necesita un navegador."
  },
  "pl": {
   "intro": "Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez internetu, konta i śledzenia. To niezależny projekt open source, niezwiązany z SOSStick, żadnym rządem, Czerwonym Krzyżem ani Kiwix.",
@@ -338,8 +343,9 @@
   "w15": "`POWER-ALARM.html`: włącza alarm, gdy zabraknie prądu, na laptopie podłączonym do ładowarki (Chrome lub Edge).",
   "b5": "Mapy ulic: © współtwórcy [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, przez [Protomaps](https://protomaps.com/) w [Source Cooperative](https://source.coop/protomaps/openstreetmap), marzec 2026. Przegląd Europy: [Natural Earth](https://www.naturalearthdata.com/), domena publiczna.",
   "b6": "Tłumacz: [Bergamot](https://browser.mt/) i modele [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.",
-  "w16": "Trasa w `MAP.html`: głosowe wskazówki dla pieszych i rowerzystów do 25 km, bez internetu, po zapisanych ulicach. Nie dla samochodów. Może być błędna i nie uwzględnia zamknięć.",
-  "w17": "Przycisk udostępniania na stronie startowej: wysyła PDF na telefon w pobliżu, na przykład przez AirDrop lub Quick Share, także bez internetu."
+  "w16": "Trasa w `MAP.html`: głosowe wskazówki bez internetu, pieszo i rowerem do 25 km. Samochód to test do 50 km: bez internetu brakuje zakazów skrętu. Z internetem trasę samochodową wyznacza routing.openstreetmap.de, chyba że to wyłączysz; usługa widzi wtedy start i cel.",
+  "w17": "Przycisk udostępniania na stronie startowej: wysyła PDF na telefon w pobliżu, na przykład przez AirDrop lub Quick Share, także bez internetu.",
+  "w18": "`SHARE-WIFI.html`: udostępnij cały poradnik bez internetu przez własne Wi-Fi, z darmową aplikacją Kiwix. Odbiorca potrzebuje tylko przeglądarki."
  },
  "uk": {
   "intro": "Посібник для надзвичайних ситуацій кількома мовами, який ви зберігаєте в себе. Він працює без інтернету, облікового запису та стеження. Це незалежний проєкт із відкритим кодом, не пов'язаний із SOSStick, жодним урядом, Червоним Хрестом чи Kiwix.",
@@ -395,8 +401,9 @@
   "w15": "`POWER-ALARM.html`: подає сигнал, коли зникає світло, на ноутбуці, підключеному до зарядки (Chrome або Edge).",
   "b5": "Мапи вулиць: © учасники [OpenStreetMap](https://www.openstreetmap.org/copyright), ODbL, через [Protomaps](https://protomaps.com/) на [Source Cooperative](https://source.coop/protomaps/openstreetmap), березень 2026. Огляд Європи: [Natural Earth](https://www.naturalearthdata.com/), суспільне надбання.",
   "b6": "Перекладач: [Bergamot](https://browser.mt/) і моделі [Firefox Translations](https://github.com/mozilla/translations), Mozilla, MPL-2.0.",
-  "w16": "Маршрут у `MAP.html`: голосові вказівки для ходьби та велосипеда до 25 км, без інтернету, збереженими вулицями. Не для авто. Може бути помилковим і не враховує перекриття.",
-  "w17": "Кнопка «Поділитися» на головній сторінці: надсилає PDF на телефон поруч, наприклад через AirDrop або Quick Share, навіть без інтернету."
+  "w16": "Маршрут у `MAP.html`: голосові вказівки без інтернету, пішки та велосипедом до 25 км. Авто — проба до 50 км: без інтернету немає заборон повороту. З інтернетом автомобільний маршрут прокладає routing.openstreetmap.de, якщо ви цього не вимкнете; тоді служба бачить початок і місце призначення.",
+  "w17": "Кнопка «Поділитися» на головній сторінці: надсилає PDF на телефон поруч, наприклад через AirDrop або Quick Share, навіть без інтернету.",
+  "w18": "`SHARE-WIFI.html`: діліться всім посібником без інтернету через власний Wi-Fi за допомогою безкоштовного Kiwix. Отримувачу потрібен лише браузер."
  },
  "tr": {
   "intro": "Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, hesap veya izleyici olmadan çalışır. Bu bağımsız bir açık kaynak projesidir; SOSStick, herhangi bir hükümet, Kızılhaç veya Kiwix ile bağlantısı yoktur.",
@@ -452,7 +459,8 @@
   "w15": "`POWER-ALARM.html`: şarja takılı bir dizüstünde (Chrome veya Edge) elektrik kesilince alarm çalar.",
   "b5": "Sokak haritaları: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıda bulunanları, ODbL, [Source Cooperative](https://source.coop/protomaps/openstreetmap) üzerindeki [Protomaps](https://protomaps.com/) aracılığıyla, Mart 2026. Avrupa genel haritası: [Natural Earth](https://www.naturalearthdata.com/), kamu malı.",
   "b6": "Çevirmen: [Bergamot](https://browser.mt/) ve [Firefox Translations](https://github.com/mozilla/translations) modelleri, Mozilla, MPL-2.0.",
-  "w16": "`MAP.html` üzerinde rota: kayıtlı sokaklarda internetsiz, 25 km’ye kadar yürüyüş ve bisiklet için sesli yönergeler. Araba için değil. Yanlış olabilir ve kapalı yolları bilmez.",
-  "w17": "Başlangıç sayfasındaki paylaş düğmesi: PDF’yi AirDrop veya Quick Share gibi bir yolla yakındaki telefona gönderir, internetsiz de."
+  "w16": "`MAP.html` üzerinde rota: internetsiz sesli yönergeler, yürüyüş ve bisiklette 25 km’ye kadar. Araba 50 km’ye kadar denemedir: internetsiz dönüş yasakları eksiktir. İnternet varken, kapatmazsanız araba rotasını routing.openstreetmap.de hesaplar; bu hizmet o zaman başlangıcı ve varışı görür.",
+  "w17": "Başlangıç sayfasındaki paylaş düğmesi: PDF’yi AirDrop veya Quick Share gibi bir yolla yakındaki telefona gönderir, internetsiz de.",
+  "w18": "`SHARE-WIFI.html`: ücretsiz Kiwix uygulamasıyla tüm rehberi kendi Wi-Fi’niz üzerinden internetsiz paylaşın. Alıcıya yalnızca tarayıcı gerekir."
  }
 }

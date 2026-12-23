@@ -6,6 +6,7 @@ const B=H.boeken,mijn=x=>x[0]===taal||x[0]==='en',boek=(x,naam)=>({naam,mb:mb(x[
 const vol=l=>[...l].sort((a,b)=>(b[0]===taal)-(a[0]===taal)||(b[0]==='en')-(a[0]==='en'));
 const landnu=(()=>{try{return localStorage.getItem('noodkompas-land')}catch{}})(),osm=(naam,mb,r)=>({naam,mb:mb*1.4,r});
 const GROEP=[[w(39),[...GEBIED].sort((a,b)=>(b.c&&b.c===landnu)-(a.c&&a.c===landnu)||a.n[taal].localeCompare(b.n[taal],taal)).map(g=>g.d.length?{naam:g.n[taal],onder:g.d.map(d=>osm(d[0],d[1],d[2]))}:osm(g.n[taal],g.mb,g.r))],
+ [w(72),[{naam:'Emergency Compass · Kiwix (ZIM)',mb:41,url:EIGEN+'emergency-compass.zim',pad:'emergency-compass.zim',altijd:true}]],
  [w(20),KAARTEN.map(k=>({naam:k.eu?w(32):k.naam,mb:k.mb,url:EIGEN+k.bestand,kaart:true}))],
  [w(0),['nl','de','fr','es','pl','uk','tr'].map(l=>({naam:NAAM[l]+' ↔ '+NAAM.en,mb:{nl:52,de:51,fr:52,es:52,pl:51,uk:40,tr:30}[l],url:EIGEN+'emergency-compass-translator-'+l+'.zip',vertaler:true}))],
  [w(21)+' · '+T(35),vol(B.med).map(x=>boek(x,'Wikipedia '+T(35)+' · '+NM(x[0])))],[T(36),B.prak.filter(mijn).map(x=>boek(x,(H.talen[taal].b[x[3]]||x[3])+' · '+NM(x[0])))],['Wikipedia',vol(B.wiki).map(x=>boek(x,NM(x[0])))],['Wikivoyage',vol(B.reis).map(x=>boek(x,NM(x[0])))]];
@@ -20,7 +21,7 @@ async function straten(x,stap){const n=new Set();for(let i=0;i<x.r.length;i+=3)f
  const rij=[...n].filter(k=>!al.has(k)),tot=n.size;let klaar=tot-rij.length,fout=null,sinds=0;const lijst=()=>schrijf('maps/osm/list.js','OSMLIJST('+JSON.stringify([...al])+');\n');
  let slot=Promise.resolve();await Promise.all(Array.from({length:6},async()=>{for(let k;!fout&&(k=rij.shift());)try{const b=await Osm.haalBlok(k,stop.signal);await schrijf('maps/osm/'+k.replaceAll('/','_')+'.js',await Osm.alsScript(k,b));al.add(k);stap(++klaar/tot*x.mb*1048576);if(++sinds%100===0)await(slot=slot.then(lijst))}catch(e){fout=e}}));await slot;await lijst();if(fout)throw fout}
 async function doe(x,stap){if(x.r)return straten(x,stap);const o={stap,signaal:stop.signal};
- if(x.pad){const nu=await lees(x.pad);if(nu&&nu.size>x.mb*1048576*.93)return;const s=await(await plek(map,x.pad)).createWritable();try{await haalOp(x.url,{...o,schrijf:b=>s.write(b)});await s.close()}catch(e){try{await s.abort()}catch{}throw e}return}
+ if(x.pad){const nu=await lees(x.pad);if(!x.altijd&&nu&&nu.size>x.mb*1048576*.93)return;const s=await(await plek(map,x.pad)).createWritable();try{await haalOp(x.url,{...o,schrijf:b=>s.write(b)});await s.close()}catch(e){try{await s.abort()}catch{}throw e}return}
  const inhoud=[...await leesZip(await haalOp(x.url,o))];
  if(x.vertaler){for(const[n,g]of inhoud)if(/^translator\/[\w.-]+$/.test(n))await schrijf(n,await g());return}
  // Tegels los op de stick zetten, zodat de kaart ze zonder iets te kiezen vindt.

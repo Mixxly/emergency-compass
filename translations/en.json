@@ -263,7 +263,7 @@
  "Bijwerken": "Update",
  "Met internet kijkt START.html bij het openen op GitHub of er een nieuwe versie is. Er worden geen persoonlijke gegevens meegestuurd.": "When online, START.html checks GitHub for a new version when you open it. No personal data is sent.",
  "Bezig met bijwerken. Laat de stick in de computer.": "Updating. Leave the stick in the computer.",
- "Versie 1.11.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.11.0, 23 December 2026. Open-source offline guide. The summaries are based on Dutch public emergency information and first-aid sources. The source links need internet and are mostly in Dutch. In a real disaster, follow current instructions.",
+ "Versie 1.12.0, 23 december 2026. Open-source offline dashboard. De samenvattingen zijn gebaseerd op Nederlandse publieke noodvoorlichting en EHBO-bronnen. De bronlinks zelf vereisen internet. Volg in een echte ramp actuele instructies.": "Version 1.12.0, 23 December 2026. Open-source offline guide. The summaries are based on Dutch public emergency information and first-aid sources. The source links need internet and are mostly in Dutch. In a real disaster, follow current instructions.",
  "🌐 Vertaler": "🌐 Translator",
  "💾 Stick vullen": "💾 Fill the USB stick",
  "🔋 Stroomalarm": "🔋 Power cut alarm",
@@ -313,5 +313,6 @@
  "Houd de persoon warm. Trek natte kleding uit.": "Keep the person warm. Take off wet clothes.",
  "Blauwe inhalator: elke 30 tot 60 seconden 1 pufje, tot het beter gaat, maximaal 10. Volg het eigen astmaplan als dat iets anders zegt.": "Blue inhaler: 1 puff every 30 to 60 seconds until it gets better, 10 at most. Follow their own asthma plan if it says otherwise.",
  "📤 Deel de noodgids": "📤 Share the emergency guide",
- "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Send the PDF to a phone nearby, for example with AirDrop or Quick Share. This works without internet."
+ "Stuur de PDF naar een telefoon in de buurt, bijvoorbeeld met AirDrop of Quick Share. Dat kan zonder internet.": "Send the PDF to a phone nearby, for example with AirDrop or Quick Share. This works without internet.",
+ "📶 Delen via wifi": "📶 Share over Wi-Fi"
 }

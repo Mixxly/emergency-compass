@@ -17,7 +17,7 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,3);assert.ok(h.includes('fetch(a.href)'));assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/emergency-compass/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.11.0"));
+assert.ok(h.includes("noodkompas-offline-1.12.0"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls.map("));
@@ -35,7 +35,7 @@ for(const w of ['Bel 112','Koolmonoxide zie','beademingen','Noodpakket ·'])asse
 for(const m of x.matchAll(/href="([^"#:]+)"/g))assert.ok(fs.existsSync(new URL('../'+m[1],import.meta.url)),m[1]);
 assert.ok(worker.includes('./START.'+c+'.html')&&worker.includes('./Noodkompas.'+c+'.pdf'))}
 const hc={};vm.runInNewContext(lees('tools/teksten.js')+';uit=H',hc);const H=hc.uit;
-for(const c of Object.keys(H.talen)){assert.equal(H.talen[c].t.length,41);assert.equal(H.talen[c].k.length,12);assert.equal(H.talen[c].w.length,68);assert.ok(H.talen[c].w.every(Boolean));assert.equal(H.talen[c].z.length,20);assert.ok(![...H.talen[c].t,...H.talen[c].k,...H.talen[c].z].some(x=>!x))}
+for(const c of Object.keys(H.talen)){assert.equal(H.talen[c].t.length,41);assert.equal(H.talen[c].k.length,12);assert.equal(H.talen[c].w.length,85);assert.ok(H.talen[c].w.every(Boolean));assert.equal(H.talen[c].z.length,20);assert.ok(![...H.talen[c].t,...H.talen[c].k,...H.talen[c].z].some(x=>!x))}
 const PD=JSON.parse(lees('translations/bestanden.json'));for(const [tl,ns] of Object.entries(PD))for(const n of Object.values(ns)){const x=lees(n);assert.ok(worker.includes("'./"+n+"'"));assert.ok(x.includes('<html lang="'+tl+'"'));assert.ok(lees(tl==='nl'?'START.html':'START.'+tl+'.html').includes('href="'+n+'"'),n);for(const m of x.matchAll(/<script src="([^"]+)"/g)){new vm.Script(lees(m[1]));assert.ok(worker.includes('./'+m[1])||m[1]==='tools/vertaalmotor.js',m[1])}for(const m of x.matchAll(/data-t="(\\d+)"/g))assert.ok(+m[1]<41)}
 for(const l of ['NL','BE','DE','LU','FR','ES','PL','DK','SE']){let d;vm.runInNewContext(lees('places/'+l+'.js'),{ZD:(a,b)=>{assert.equal(a,l);d=b}});assert.ok(d.p.length>400&&[0,1,2].every(k=>d.i.some(x=>x[0]===k)),l)}
 const vj=JSON.parse(lees('versie.json'));const goed=new RegExp(/GOED=\/(.*?)\/;/.exec(lees('tools/stick.js'))[1]);assert.deepEqual(Object.keys(vj.bestanden).filter(f=>!goed.test(f)),[]);assert.ok(h.includes("VERSIE='"+vj.versie+"'")&&worker.includes("'"+vj.versie+"'"));const {createHash}=await import('node:crypto');for(const [f,[s]] of Object.entries(vj.bestanden))assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+f,import.meta.url))).digest('hex'),s,f);

@@ -20,6 +20,7 @@
 
 ### Klaar
 
+- 1.12: navigatie voor de auto (proef) en de hele gids delen via wifi met Kiwix.
 - 1.11: gesproken navigatie voor lopen en fietsen zonder internet, en een deelknop.
 - 1.10: negen extra EHBO-kaarten (NHS en Europese richtlijn 2025) en zeven tekeningen.
 - 1.9: straatkaarten van 44 landen (OpenStreetMap), vertaler zonder internet, bestanden rechtstreeks op de USB-stick en een stroomalarm. Mapnamen in het Engels.
@@ -50,6 +51,7 @@
 
 ### Done
 
+- 1.12: car navigation (trial) and sharing the whole guide over Wi-Fi with Kiwix.
 - 1.11: spoken offline navigation for walking and cycling, and a share button.
 - 1.10: nine extra first-aid cards (NHS and European guidelines 2025) and seven drawings.
 - 1.9: street maps of 44 countries (OpenStreetMap), offline translator, downloads directly to the USB stick and a power cut alarm. Folder names in English.

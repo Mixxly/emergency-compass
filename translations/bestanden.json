@@ -8,7 +8,8 @@
   "UPDATE": "BIJWERKEN.nl.html",
   "TRANSLATOR": "VERTALER.nl.html",
   "FILL-STICK": "STICK-VULLEN.nl.html",
-  "POWER-ALARM": "STROOMALARM.nl.html"
+  "POWER-ALARM": "STROOMALARM.nl.html",
+  "SHARE-WIFI": "WIFI-DELEN.nl.html"
  },
  "en": {
   "MAP": "MAP.html",
@@ -19,7 +20,8 @@
   "UPDATE": "UPDATE.html",
   "TRANSLATOR": "TRANSLATOR.html",
   "FILL-STICK": "FILL-STICK.html",
-  "POWER-ALARM": "POWER-ALARM.html"
+  "POWER-ALARM": "POWER-ALARM.html",
+  "SHARE-WIFI": "SHARE-WIFI.html"
  },
  "de": {
   "MAP": "KARTE.de.html",
@@ -30,7 +32,8 @@
   "UPDATE": "AKTUALISIEREN.de.html",
   "TRANSLATOR": "UEBERSETZER.de.html",
   "FILL-STICK": "STICK-FUELLEN.de.html",
-  "POWER-ALARM": "STROMALARM.de.html"
+  "POWER-ALARM": "STROMALARM.de.html",
+  "SHARE-WIFI": "WLAN-TEILEN.de.html"
  },
  "fr": {
   "MAP": "CARTE.fr.html",
@@ -41,7 +44,8 @@
   "UPDATE": "MISE-A-JOUR.fr.html",
   "TRANSLATOR": "TRADUCTEUR.fr.html",
   "FILL-STICK": "REMPLIR-CLE.fr.html",
-  "POWER-ALARM": "ALARME-COURANT.fr.html"
+  "POWER-ALARM": "ALARME-COURANT.fr.html",
+  "SHARE-WIFI": "PARTAGE-WIFI.fr.html"
  },
  "es": {
   "MAP": "MAPA.es.html",
@@ -52,7 +56,8 @@
   "UPDATE": "ACTUALIZAR.es.html",
   "TRANSLATOR": "TRADUCTOR.es.html",
   "FILL-STICK": "LLENAR-USB.es.html",
-  "POWER-ALARM": "ALARMA-LUZ.es.html"
+  "POWER-ALARM": "ALARMA-LUZ.es.html",
+  "SHARE-WIFI": "COMPARTIR-WIFI.es.html"
  },
  "pl": {
   "MAP": "MAPA.pl.html",
@@ -63,7 +68,8 @@
   "UPDATE": "AKTUALIZACJA.pl.html",
   "TRANSLATOR": "TLUMACZ.pl.html",
   "FILL-STICK": "NAPELNIJ-USB.pl.html",
-  "POWER-ALARM": "ALARM-PRADU.pl.html"
+  "POWER-ALARM": "ALARM-PRADU.pl.html",
+  "SHARE-WIFI": "UDOSTEPNIJ-WIFI.pl.html"
  },
  "uk": {
   "MAP": "KARTA.uk.html",
@@ -74,7 +80,8 @@
   "UPDATE": "ONOVLENNIA.uk.html",
   "TRANSLATOR": "PEREKLADACH.uk.html",
   "FILL-STICK": "ZAPOVNYTY-USB.uk.html",
-  "POWER-ALARM": "SVITLO.uk.html"
+  "POWER-ALARM": "SVITLO.uk.html",
+  "SHARE-WIFI": "PODILYTYSIA-WIFI.uk.html"
  },
  "tr": {
   "MAP": "HARITA.tr.html",
@@ -85,6 +92,7 @@
   "UPDATE": "GUNCELLE.tr.html",
   "TRANSLATOR": "CEVIRMEN.tr.html",
   "FILL-STICK": "USB-DOLDUR.tr.html",
-  "POWER-ALARM": "ELEKTRIK-ALARMI.tr.html"
+  "POWER-ALARM": "ELEKTRIK-ALARMI.tr.html",
+  "SHARE-WIFI": "WIFI-PAYLAS.tr.html"
  }
 }

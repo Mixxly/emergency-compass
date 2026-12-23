@@ -16,11 +16,12 @@ Un guide d'urgence en plusieurs langues que vous gardez vous-même. Il fonctionn
 - Recherche, calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence à remplir. Pour les Pays-Bas, aussi les radios d'urgence avec leur fréquence FM.
 - Le guide complet avec PDF en 8 langues, et des informations d'urgence courtes dans 24 autres (`LANGUAGES.html`).
 - `CARTE.fr.html` : carte avec votre position GPS. Une vue d'ensemble de l'Europe et des Pays-Bas est incluse. Les rues, bâtiments et hôpitaux de 44 pays européens s'ajoutent par pays, région ou zone affichée (OpenStreetMap).
-- Itinéraire sur `CARTE.fr.html` : indications vocales à pied et à vélo jusqu’à 25 km, sans internet sur les rues enregistrées. Pas pour la voiture. Peut être faux et ignore les fermetures.
+- Itinéraire sur `CARTE.fr.html` : indications vocales sans internet, à pied et à vélo jusqu’à 25 km. La voiture est un essai jusqu’à 50 km : sans internet, les interdictions de tourner manquent. Avec internet, routing.openstreetmap.de calcule l’itinéraire en voiture, sauf si vous le désactivez ; ce service voit alors le départ et la destination.
 - `REMPLIR-CLE.fr.html` : place les cartes, le traducteur et les livres directement sur votre clé USB, avec une barre de progression (Chrome ou Edge sur ordinateur).
 - `TRADUCTEUR.fr.html` : traduit du texte libre entre 8 langues sans internet, après un téléchargement de 30 à 52 Mo par langue. Une traduction peut être fausse, surtout pour les mots médicaux.
 - `ALARME-COURANT.fr.html` : sonne quand le courant est coupé, sur un ordinateur portable branché (Chrome ou Edge).
 - Bouton de partage sur la page d’accueil : envoie le PDF à un téléphone proche, par exemple avec AirDrop ou Quick Share, même sans internet.
+- `PARTAGE-WIFI.fr.html` : partagez tout le guide sans internet par votre propre Wi-Fi, avec l’application gratuite Kiwix. Le destinataire n’a besoin que d’un navigateur.
 - `RECHERCHE.fr.html` : hôpital, pharmacie ou DAE le plus proche aux Pays-Bas, en Belgique, en Allemagne, au Luxembourg, en France, en Espagne, en Pologne, au Danemark et en Suède.
 - `PHRASES.fr.html` : guide de conversation avec 20 phrases en 8 langues et 2 phrases d'urgence dans 24 autres.
 - `BIBLIOTHEQUE.fr.html` : 88 ouvrages à télécharger à l'avance et à lire hors ligne avec Kiwix.
