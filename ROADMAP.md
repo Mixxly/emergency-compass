@@ -15,11 +15,13 @@
 
 ### Daarna
 
-- Meer talen voor de hele gids en de hulpmiddelen; nu 8.
+- Meer talen voor de hele gids en de 20 gidsen; nu 8. De hulpmiddelen hebben er 33.
+- De andere gidsen per land vergelijken; nu alleen het wateradvies.
 - Elk halfjaar bronnen, links, noodnummers, zoekgegevens en kaarten bijwerken.
 
 ### Klaar
 
+- 1.14: wateradvies per land en alle hulpmiddelen in 33 talen.
 - 1.13: 41 kaarten met tekening, 20 gidsen, vertaler voor 18 talen, menu in 33 talen en een aanbevolen pakket voor de stick.
 - 1.12: navigatie voor de auto (proef) en de hele gids delen via wifi met Kiwix.
 - 1.11: gesproken navigatie voor lopen en fietsen zonder internet, en een deelknop.
@@ -47,11 +49,13 @@
 
 ### Later
 
-- More languages for the complete guide and the tools; now 8.
+- More languages for the complete guide and the 20 guides; now 8. The tools have 33.
+- Compare the other guides per country; now only the water advice.
 - Update sources, links, emergency numbers, search data and maps every six months.
 
 ### Done
 
+- 1.14: water advice per country and all tools in 33 languages.
 - 1.13: 41 cards with drawings, 20 guides, translator for 18 languages, menu in 33 languages and a recommended package for the stick.
 - 1.12: car navigation (trial) and sharing the whole guide over Wi-Fi with Kiwix.
 - 1.11: spoken offline navigation for walking and cycling, and a share button.

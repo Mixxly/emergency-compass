@@ -86,7 +86,7 @@ const zeg=t=>{$('routemelding').textContent=t},hoe=()=>$('auto').checked?2:+$('f
 const rond=m=>m<30?Math.max(5,Math.round(m/5)*5):m<250?Math.round(m/10)*10:m<1000?Math.round(m/50)*50:Math.round(m/100)*100;
 const lang=m=>m<1000?rond(m)+' m':(m/1000).toLocaleString(taal,{maximumFractionDigits:1})+' km';
 // Stem: liefst een die op het toestel zelf staat
-const zoekStem=()=>{const l=(window.speechSynthesis?.getVoices()||[]).filter(v=>v.lang.toLowerCase().replace('_','-').split('-')[0]===taal);stem=l.find(v=>v.localService)||l[0]||null;return stem};
+const zoekStem=()=>{const l=(window.speechSynthesis?.getVoices()||[]).filter(v=>v.lang.toLowerCase().replace('_','-').split('-')[0]===(taal==='no'?'nb':taal));stem=l.find(v=>v.localService)||l[0]||null;return stem};
 if(window.speechSynthesis){zoekStem();speechSynthesis.addEventListener?.('voiceschanged',zoekStem)}
 function piep(){if(!geluid)return;const o=geluid.createOscillator(),g=geluid.createGain(),t=geluid.currentTime;o.frequency.value=740;g.gain.setValueAtTime(.3,t);g.gain.exponentialRampToValueAtTime(.001,t+.4);o.connect(g).connect(geluid.destination);o.start(t);o.stop(t+.4)}
 function spreek(t){try{navigator.vibrate?.(120)}catch{}if(!stem&&!zoekStem())return piep();if(Date.now()-praat>2500)speechSynthesis.cancel();praat=Date.now();const u=new SpeechSynthesisUtterance(t);u.lang=stem.lang;u.voice=stem;u.onerror=e=>{if(e.error!=='canceled'&&e.error!=='interrupted')piep()};speechSynthesis.speak(u)}

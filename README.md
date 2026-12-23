@@ -11,7 +11,7 @@
 | **Українська** · Аварійний компас | Посібник для надзвичайних ситуацій, що працює без інтернету: на USB, телефоні чи комп’ютері. | [Відкрити](https://mixxly.github.io/emergency-compass/START.uk.html) · [Докладніше](readme/README.uk.md) |
 | **Türkçe** · Acil Durum Pusulası | İnternetsiz çalışan acil durum rehberi: USB bellekte, telefonda veya bilgisayarda. | [Aç](https://mixxly.github.io/emergency-compass/START.tr.html) · [Devamını oku](readme/README.tr.md) |
 
-+ 24: [TALEN / LANGUAGES](https://mixxly.github.io/emergency-compass/LANGUAGES.html)
++ 25: [TALEN / LANGUAGES](https://mixxly.github.io/emergency-compass/LANGUAGES.html)
 
 ## English
 
@@ -26,7 +26,7 @@ An emergency guide in several languages that you keep yourself. It works without
 - 26 first-aid cards with drawings, covering CPR, choking, broken bones, stroke, poisoning and more. All 41 cards have a drawing.
 - `GUIDES.html`: 20 short guides for a longer emergency, such as making water safe, staying warm, toilet without water, radiation and medicines, with sources.
 - Search, a 72-hour supply calculator, a checklist and an emergency plan you fill in yourself. For the Netherlands also the emergency radio stations with FM frequencies.
-- The complete guide with PDF in 8 languages. In 25 other languages: short emergency information and a menu (`LANGUAGES.html`). The tools themselves then open in English.
+- The complete guide with PDF in 8 languages. The tools open in 33 languages. In 25 of those, the full guide and the 20 guides are still in English; short emergency information is in `LANGUAGES.html`.
 - `MAP.html`: map with your GPS position. An overview of Europe and the Netherlands is included. Streets, buildings and hospitals of 44 European countries can be added per country, region or screen area (OpenStreetMap).
 - Route on `MAP.html`: spoken directions without internet, walking and cycling up to 25 km. Car mode is a trial up to 50 km: without internet, turn bans are missing. With internet, routing.openstreetmap.de calculates the car route unless you turn that off; that service then sees your start and destination.
 - `FILL-STICK.html`: puts maps, translator and books directly on your USB stick, with a progress bar (Chrome or Edge on a computer).

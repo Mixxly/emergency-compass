@@ -87,7 +87,7 @@ if __name__ == '__main__':
     for c, n in TALEN.items():
         x = '' if c == 'nl' else '.'+c
         tab += f"| **{n}** · {NAAM[c]} | {D[c]['kort']} | [{D[c]['knop']}]({SITE}START{x}.html) · [{D[c]['meer']}]({'#english' if c == 'en' else f'readme/README.{c}.md'}) |\n"
-    (ROOT/'README.md').write_text(f"# Noodkompas 🧭 Emergency Compass\n\n{tab}\n+ 24: [TALEN / LANGUAGES]({SITE}LANGUAGES.html)\n\n## English\n\n{tekst('en', True)}", encoding='utf-8')
+    (ROOT/'README.md').write_text(f"# Noodkompas 🧭 Emergency Compass\n\n{tab}\n+ 25: [TALEN / LANGUAGES]({SITE}LANGUAGES.html)\n\n## English\n\n{tekst('en', True)}", encoding='utf-8')
     for c in TALEN:
         if c == 'en': continue
         balk = ' · '.join(f'**{n}**' if k == c else f"[{n}]({'../README.md' if k == 'en' else f'README.{k}.md'})" for k, n in TALEN.items())

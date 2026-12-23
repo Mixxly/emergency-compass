@@ -15,7 +15,7 @@ Un guide d'urgence en plusieurs langues que vous gardez vous-même. Il fonctionn
 - 26 fiches de premiers secours avec dessins : réanimation, étouffement, fracture, AVC, intoxication, etc. Les 41 fiches ont toutes un dessin.
 - `GUIDES-PRATIQUES.fr.html` : 20 guides courts pour une urgence qui dure : eau potable, chaleur, toilettes sans eau, radiations, médicaments, avec sources.
 - Recherche, calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence à remplir. Pour les Pays-Bas, aussi les radios d'urgence avec leur fréquence FM.
-- Le guide complet avec PDF en 8 langues. Dans 25 autres langues : informations d’urgence courtes et un menu (`LANGUAGES.html`). Les outils s’ouvrent alors en anglais.
+- Le guide complet avec PDF en 8 langues. Les outils s’ouvrent en 33 langues. Pour 25 d’entre elles, le guide complet et les 20 guides pratiques sont encore en anglais ; les informations courtes sont dans `LANGUAGES.html`.
 - `CARTE.fr.html` : carte avec votre position GPS. Une vue d'ensemble de l'Europe et des Pays-Bas est incluse. Les rues, bâtiments et hôpitaux de 44 pays européens s'ajoutent par pays, région ou zone affichée (OpenStreetMap).
 - Itinéraire sur `CARTE.fr.html` : indications vocales sans internet, à pied et à vélo jusqu’à 25 km. La voiture est un essai jusqu’à 50 km : sans internet, les interdictions de tourner manquent. Avec internet, routing.openstreetmap.de calcule l’itinéraire en voiture, sauf si vous le désactivez ; ce service voit alors le départ et la destination.
 - `REMPLIR-CLE.fr.html` : place les cartes, le traducteur et les livres directement sur votre clé USB, avec une barre de progression (Chrome ou Edge sur ordinateur).

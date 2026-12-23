@@ -15,7 +15,7 @@ Una guía de emergencias en varios idiomas que guarda usted mismo. Funciona sin 
 - 26 fichas de primeros auxilios con dibujos: reanimación, atragantamiento, fractura, ictus, intoxicación y otras. Las 41 fichas tienen dibujo.
 - `GUIAS.es.html`: 20 guías cortas para una emergencia larga: potabilizar agua, mantener el calor, baño sin agua, radiación y medicinas, con fuentes.
 - Búsqueda, calculadora de reservas para 72 horas, lista de comprobación y un plan de emergencia para rellenar. Para los Países Bajos, también las emisoras de emergencia con su frecuencia FM.
-- La guía completa con PDF en 8 idiomas. En otros 25 idiomas: información breve de emergencia y un menú (`LANGUAGES.html`). Las herramientas se abren entonces en inglés.
+- La guía completa con PDF en 8 idiomas. Las herramientas se abren en 33 idiomas. En 25 de ellos, la guía completa y las 20 guías prácticas siguen en inglés; la información breve está en `LANGUAGES.html`.
 - `MAPA.es.html`: mapa con su posición GPS. Incluye una vista general de Europa y los Países Bajos. Las calles, edificios y hospitales de 44 países europeos se añaden por país, región o zona visible (OpenStreetMap).
 - Ruta en `MAPA.es.html`: indicaciones habladas sin internet, a pie y en bici hasta 25 km. El coche es una prueba hasta 50 km: sin internet faltan las prohibiciones de giro. Con internet, routing.openstreetmap.de calcula la ruta en coche salvo que lo desactives; ese servicio ve entonces inicio y destino.
 - `LLENAR-USB.es.html`: guarda mapas, traductor y libros directamente en su memoria USB, con barra de progreso (Chrome o Edge en un ordenador).

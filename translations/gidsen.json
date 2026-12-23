@@ -36,14 +36,14 @@
     "tr": "Su bulanık mı? Bekletin veya temiz bezden süzün. Berrak suyu kullanın."
    },
    {
-    "nl": "Laat het water minstens 1 minuut flink doorkoken, boven 2000 meter hoogte 3 minuten. Noemt je overheid een langere tijd, volg die dan.",
-    "en": "Keep the water at a rolling boil for at least 1 minute, or 3 minutes above 2,000 metres. If your government advises longer, follow that.",
-    "de": "Lass das Wasser mindestens 1 Minute sprudelnd kochen, über 2000 Meter Höhe 3 Minuten. Nennen die Behörden mehr, halte dich daran.",
-    "fr": "Faites bouillir à gros bouillons au moins 1 minute, 3 minutes au-dessus de 2 000 mètres. Si les autorités demandent plus, suivez-les.",
-    "es": "Hierve el agua a borbotones al menos 1 minuto, 3 minutos por encima de 2000 metros. Si las autoridades piden más, síguelas.",
-    "pl": "Gotuj wodę mocno co najmniej 1 minutę, powyżej 2000 metrów 3 minuty. Jeśli władze zalecają dłużej, zastosuj się.",
-    "uk": "Кип’ятіть воду на сильному вогні щонайменше 1 хвилину, вище 2000 метрів — 3 хвилини. Якщо влада радить довше, дотримуйтеся.",
-    "tr": "Suyu en az 1 dakika fokurdatarak kaynatın; 2000 metrenin üstünde 3 dakika. Yetkililer daha uzun süre derse ona uyun."
+    "nl": "Kook zo lang als je land adviseert (zie 📍). Is er geen advies? Laat het water minstens 1 minuut met grote bellen koken, of 3 minuten boven 2.000 meter.",
+    "en": "Boil for as long as your country advises (see 📍). No advice? Keep the water at a rolling boil for at least 1 minute, or 3 minutes above 2,000 metres.",
+    "de": "Koche so lange, wie dein Land rät (siehe 📍). Kein Rat? Lass das Wasser mindestens 1 Minute sprudelnd kochen, über 2.000 Metern 3 Minuten.",
+    "fr": "Faites bouillir aussi longtemps que votre pays le conseille (voir 📍). Pas de conseil ? Au moins 1 minute à gros bouillons, ou 3 minutes au-dessus de 2 000 mètres.",
+    "es": "Hierve el tiempo que aconseje tu país (ver 📍). ¿No hay consejo? Al menos 1 minuto a ebullición fuerte, o 3 minutos por encima de 2000 metros.",
+    "pl": "Gotuj tak długo, jak zaleca twój kraj (zob. 📍). Brak zaleceń? Co najmniej 1 minutę silnego wrzenia, a powyżej 2000 metrów 3 minuty.",
+    "uk": "Кип’ятіть стільки, скільки радить ваша країна (див. 📍). Немає поради? Щонайменше 1 хвилину бурхливого кипіння, а вище 2000 метрів — 3 хвилини.",
+    "tr": "Ülkenizin önerdiği süre kadar kaynatın (bkz. 📍). Öneri yoksa en az 1 dakika, 2.000 metrenin üzerinde 3 dakika fokur fokur kaynatın."
    },
    {
     "nl": "Kun je niet koken? Gebruik bleekmiddel zonder geur of toevoegingen, met 5 tot 9% natriumhypochloriet: 2 druppels per liter helder water, 4 bij troebel of heel koud water. Roer en wacht 30 minuten.",
@@ -912,14 +912,14 @@
   },
   "stap": [
    {
-    "nl": "Reken op minstens 3 liter drinkwater per persoon per dag. Neem meer voor hitte, zwangeren, zieken, wassen en huisdieren.",
-    "en": "Count on at least 3 litres of drinking water per person per day. Take more for heat, pregnancy, illness, washing and pets.",
-    "de": "Rechne mit mindestens 3 Litern Trinkwasser pro Person und Tag. Nimm mehr für Hitze, Schwangere, Kranke, Waschen und Haustiere.",
-    "fr": "Prévoyez au moins 3 litres d’eau potable par personne et par jour. Plus en cas de chaleur, grossesse, maladie, toilette et animaux.",
-    "es": "Calcula al menos 3 litros de agua potable por persona y día. Más con calor, embarazo, enfermedad, aseo y mascotas.",
-    "pl": "Licz co najmniej 3 litry wody pitnej na osobę dziennie. Więcej na upał, ciążę, chorobę, mycie i zwierzęta.",
-    "uk": "Розраховуйте щонайменше 3 літри питної води на людину на день. Більше — для спеки, вагітних, хворих, миття й тварин.",
-    "tr": "Kişi başı günde en az 3 litre içme suyu hesaplayın. Sıcak, hamilelik, hastalık, temizlik ve hayvanlar için daha fazla alın."
+    "nl": "Bewaar per persoon de hoeveelheid die je land adviseert (zie 📍). Weet je dat niet? Reken 3 liter per dag. Neem meer bij hitte, zwangerschap of ziekte, en voor wassen en huisdieren.",
+    "en": "Store the amount per person that your country advises (see 📍). Not sure? Count on 3 litres a day. Take more for heat, pregnancy, illness, washing and pets.",
+    "de": "Lagere pro Person die Menge, die dein Land rät (siehe 📍). Unsicher? Rechne mit 3 Litern am Tag. Mehr bei Hitze, Schwangerschaft, Krankheit, zum Waschen und für Haustiere.",
+    "fr": "Stockez par personne la quantité conseillée dans votre pays (voir 📍). Vous ne savez pas ? Comptez 3 litres par jour. Prévoyez plus en cas de chaleur, grossesse ou maladie, pour se laver et pour les animaux.",
+    "es": "Guarda por persona la cantidad que aconseje tu país (ver 📍). ¿No lo sabes? Calcula 3 litros al día. Más si hace calor, en embarazo o enfermedad, para lavarse y para mascotas.",
+    "pl": "Przechowuj na osobę tyle, ile zaleca twój kraj (zob. 📍). Nie wiesz? Licz 3 litry dziennie. Więcej przy upale, ciąży i chorobie, do mycia i dla zwierząt.",
+    "uk": "Зберігайте на людину стільки, скільки радить ваша країна (див. 📍). Не знаєте? Рахуйте 3 літри на день. Більше — у спеку, при вагітності чи хворобі, для миття й тварин.",
+    "tr": "Kişi başına ülkenizin önerdiği miktarı saklayın (bkz. 📍). Bilmiyor musunuz? Günde 3 litre hesaplayın. Sıcakta, hamilelikte, hastalıkta, yıkanma ve evcil hayvanlar için daha fazla alın."
    },
    {
     "nl": "Flessenwater in de dichte verpakking is het makkelijkst. Let op de datum.",

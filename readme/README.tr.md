@@ -15,7 +15,7 @@ Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, 
 - Çizimli 26 ilk yardım kartı: canlandırma, solunum yolu tıkanması, kırık, inme, zehirlenme ve diğerleri. 41 kartın hepsinde çizim var.
 - `KILAVUZLAR.tr.html`: uzun süren acil durum için 20 kısa kılavuz: su arıtma, sıcak kalma, susuz tuvalet, radyasyon ve ilaçlar; kaynaklı.
 - Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
-- PDF’li tam rehber 8 dilde. 25 başka dilde kısa acil bilgi ve menü (`LANGUAGES.html`). Araçlar o zaman İngilizce açılır.
+- Tam rehber ve PDF 8 dilde. Araçlar 33 dilde açılır. Bunların 25'inde tam rehber ve 20 kılavuz hâlâ İngilizcedir; kısa acil bilgiler `LANGUAGES.html` içindedir.
 - `HARITA.tr.html`: GPS konumunuzla harita. Avrupa ve Hollanda genel haritası hazırdır. 44 Avrupa ülkesinin sokaklarını, binalarını ve hastanelerini ülke, bölge veya ekran alanı olarak ekleyebilirsiniz (OpenStreetMap).
 - `HARITA.tr.html` üzerinde rota: internetsiz sesli yönergeler, yürüyüş ve bisiklette 25 km’ye kadar. Araba 50 km’ye kadar denemedir: internetsiz dönüş yasakları eksiktir. İnternet varken, kapatmazsanız araba rotasını routing.openstreetmap.de hesaplar; bu hizmet o zaman başlangıcı ve varışı görür.
 - `USB-DOLDUR.tr.html`: haritaları, çevirmeni ve kitapları ilerleme çubuğuyla doğrudan USB belleğe koyar (bilgisayarda Chrome veya Edge).

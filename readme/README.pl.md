@@ -15,7 +15,7 @@ Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez
 - 26 kart pierwszej pomocy z rysunkami: resuscytacja, zadławienie, złamanie, udar, zatrucie i inne. Wszystkie 41 kart ma rysunek.
 - `PORADNIKI.pl.html`: 20 krótkich poradników na dłuższy kryzys: uzdatnianie wody, ciepło, toaleta bez wody, promieniowanie i leki, ze źródłami.
 - Wyszukiwarka, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny do wypełnienia. Dla Holandii także stacje radiowe nadające w razie katastrofy, z częstotliwością FM.
-- Pełny poradnik z PDF w 8 językach. W 25 innych językach: krótkie informacje i menu (`LANGUAGES.html`). Same narzędzia otwierają się wtedy po angielsku.
+- Pełny poradnik z PDF w 8 językach. Narzędzia otwierają się w 33 językach. W 25 z nich pełny poradnik i 20 krótkich poradników są nadal po angielsku; krótkie informacje są w `LANGUAGES.html`.
 - `MAPA.pl.html`: mapa z twoją pozycją GPS. Zawiera przegląd Europy i Holandii. Ulice, budynki i szpitale 44 krajów Europy pobierzesz według kraju, regionu lub widocznego obszaru (OpenStreetMap).
 - Trasa w `MAPA.pl.html`: głosowe wskazówki bez internetu, pieszo i rowerem do 25 km. Samochód to test do 50 km: bez internetu brakuje zakazów skrętu. Z internetem trasę samochodową wyznacza routing.openstreetmap.de, chyba że to wyłączysz; usługa widzi wtedy start i cel.
 - `NAPELNIJ-USB.pl.html`: zapisuje mapy, tłumacza i książki prosto na pendrive, z paskiem postępu (Chrome lub Edge na komputerze).

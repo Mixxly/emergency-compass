@@ -5,6 +5,8 @@ ROOT = Path(__file__).resolve().parents[1]
 H = json.loads((ROOT/'translations/hulp.json').read_text(encoding='utf-8'))
 BESTAND = json.loads((ROOT/'translations/bestanden.json').read_text(encoding='utf-8'))
 H['paden'] = BESTAND
+EXTRA = json.loads((ROOT/'translations/extra.json').read_text(encoding='utf-8'))
+for c, x in EXTRA.items(): H['kort'][c] = [H['kort'][c][0], *x['z']]
 CSS = re.search(r'<style>.*?</style>', (ROOT/'START.html').read_text(encoding='utf-8'), re.S)[0].replace('</style>', '''
 header{padding-top:16px;padding-bottom:14px}h1{font-size:clamp(28px,5vw,42px)}main article{margin:10px 0}form{display:grid;gap:12px}form label{display:grid;gap:4px;font-weight:650}select,input[type=text],input[type=password],textarea{background:var(--paper);color:var(--ink);border:1px solid var(--line);border-radius:9px;padding:12px;font:inherit;width:100%}.keus{display:flex;flex-wrap:wrap;gap:8px 18px;border:0;padding:0;margin:0}.keus label{display:flex;gap:7px;align-items:center}.keus input{width:20px;height:20px}#keuze{display:flex;flex-wrap:wrap;gap:8px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:inherit;background:var(--accent);padding:12px;border-radius:9px}#inhoud{display:flex;flex-wrap:wrap;gap:8px}#inhoud pre{width:100%;margin:0}button:disabled{opacity:.5}#navbalk{position:sticky;top:0;z-index:60;background:#102e32;color:#fff;font-size:1.35em;font-weight:700;padding:12px 16px;border-radius:12px;margin:0 0 12px}#routelijn{z-index:25;pointer-events:none}#routeinfo{align-self:center;font-size:1.15em}.kies{display:flex;gap:10px;align-items:center;padding:7px 0}.kies input{width:22px;height:22px;flex:none}#lijst details{margin:0 0 12px}
 .rij{display:flex;gap:8px;margin:8px 0}.zin{flex:1;text-align:left;display:grid;gap:2px;color:var(--ink);font-weight:400}.zin b{font-size:20px;color:var(--brand)}dialog{border:0;border-radius:16px;background:#fff;color:#102e32;width:min(92vw,900px);padding:8vmin;text-align:center}dialog p{font-size:clamp(32px,8vw,72px);line-height:1.2;font-weight:750;margin:0}dialog::backdrop{background:#000b}
@@ -34,10 +36,22 @@ P['FILL-STICK'] = (w(12, 'h1', ' id="titel"'), 'vullen', f'''<p>{w(13)}</p><sect
 P['POWER-ALARM'] = (w(22, 'h1', ' id="titel"'), 'stroom', f'''<p>{w(23)}</p><section class="panel"><p id="stand" role="status"></p><div class="tools">{w(24, 'button', ' type="button" id="knop" class="primary"')}{w(31, 'button', ' type="button" id="test"')}</div><p id="melding" role="status"></p><p class="small">{w(30)}</p><ul id="log"></ul></section>''', '')
 P['SHARE-WIFI'] = (w(72, 'h1', ' id="titel"'), 'wifi', f'''<p>{w(73)}</p><section class="panel">{w(74, 'h2')}<ol><li><a href="https://raw.githubusercontent.com/Mixxly/emergency-compass/downloads/emergency-compass.zim" download data-w="75"></a></li><li><a href="https://get.kiwix.org/solutions/applications/kiwix-reader/" data-w="76"></a></li>{w(77, 'li')}</ol></section><br><section class="panel">{w(78, 'h2')}<ol>{w(79, 'li')}{w(80, 'li')}{w(81, 'li')}{w(82, 'li')}</ol></section><br><p class="small">{w(83)}</p>''', '')
 GIDS = json.loads((ROOT/'translations/gidsen.json').read_text(encoding='utf-8'))
-P['GUIDES'] = (w(85, 'h1', ' id="titel"'), 'wifi', f'''<p>{w(86)}</p>@@GIDS@@<br><div class="alert"><p>112</p></div>''', '')
+P['GUIDES'] = (w(85, 'h1', ' id="titel"'), 'gidsen', f'''<p>{w(86)}</p>@@LAND@@@@GIDS@@<br><div class="alert"><p>112</p></div>''', '')
+from kaarten import K, LD, regel
+def landkeuze(c):
+    n = LD['namen'][c]
+    return f'<section class="panel"><label><b>📍 {LD["t"][c]["kies"]}</b><select id="land">'+''.join(f'<option value="{k}">{v}</option>' for k, v in n.items())+f'<option value="XX">{LD["t"][c]["ander"]}</option></select></label><p class="small">{K["tekst"][c]["gl"]}</p></section><br>'
+def perland(g, c):
+    # Advies van het gekozen land. Zonder JavaScript staan alle landen onder elkaar.
+    G, n, t = K['gids'], LD['namen'][c], LD['t'][c]
+    if g == 'water': r = {l: (regel(G['kook'][l]['r'], c, l), G['kook'][l]['u']) if l in G['kook'] else (K['tekst'][c]['gx'], '') for l in n}
+    elif g == 'opslag': r = {l: (f"{str(LD['land'][l]['water']).replace('.', '.' if c == 'en' else ',')} {t['dag']}"+(f" (× {LD['land'][l]['dagen']})" if 'dagen' in LD['land'][l] else ''), G['liter'][l]) for l in n}
+    elif g == 'straling': r = {l: (K['tekst'][c]['jo'], u) for l, u in G['jodium'].items()}
+    else: return ''
+    return ''.join(f'<p class="alert" data-land="{l}">📍 <b>{n[l]}:</b> {x}'+(f' <a href="{u}">{H["talen"][c]["w"][89]}</a>' if u else '')+'</p>' for l, (x, u) in r.items())
 def gidsen(c):
     e = lambda t: t.replace('&', '&amp;').replace('<', '&lt;')
-    return '<nav class="tools" aria-labelledby="titel">'+''.join(f'<a class="button" href="#g-{g["id"]}">{g["icon"]} {e(g["titel"][c])}</a>' for g in GIDS)+'</nav><br>'+''.join(f'<section class="panel" id="g-{g["id"]}"><h2>{g["icon"]} {e(g["titel"][c])}</h2><ol>'+''.join(f'<li>{e(s[c])}</li>' for s in g['stap'])+f'</ol><p class="small">{H["talen"][c]["w"][89]}: <a href="{g["url"]}">{g["bron"]}</a></p></section><br>' for g in GIDS)
+    return '<nav class="tools" aria-labelledby="titel">'+''.join(f'<a class="button" href="#g-{g["id"]}">{g["icon"]} {e(g["titel"][c])}</a>' for g in GIDS)+'</nav><br>'+''.join(f'<section class="panel" id="g-{g["id"]}"><h2>{g["icon"]} {e(g["titel"][c])}</h2>{perland(g["id"], c)}<ol>'+''.join(f'<li>{e(s[c])}</li>' for s in g['stap'])+f'</ol><p class="small">{H["talen"][c]["w"][89]}: <a href="{g["url"]}">{g["bron"]}</a></p></section><br>' for g in GIDS)
 def pagina(naam, c):
     kop, js, body, _ = P[naam]
     kaart = naam == 'MAP'
@@ -55,12 +69,14 @@ def pagina(naam, c):
 '''
 def vul(s, c):
     # Zet de tekst er ook zonder JavaScript in de juiste taal in.
-    s = s.replace('@@GIDS@@', gidsen(c))
+    s = s.replace('@@LAND@@', landkeuze(c)).replace('@@GIDS@@', gidsen(c))
     s = s.replace('@@UPDATE@@', BESTAND[c]['UPDATE'])
     s = re.sub(r'(data-([tkuw])="(\d+)"[^>]*>)(?=</)', lambda m: m[1]+H['talen'][c][m[2]][int(m[3])].replace('&', '&amp;').replace('<', '&lt;'), s)
     return s.replace('@@TITEL@@', re.search(r'<h1[^>]*>([^<]*)', s)[1])
 if __name__ == '__main__':
-    (ROOT/'tools/teksten.js').write_text('const H='+json.dumps(H, ensure_ascii=False, separators=(',', ':'))+';\n', encoding='utf-8')
+    (ROOT/'tools/teksten.js').write_text('const H='+json.dumps(H, ensure_ascii=False, separators=(',', ':'))+';\n// Andere taal in de link, zoals MAP.html#it: laad de teksten van die taal.\nfunction EXTRA(c,d){H.talen[c]=Object.assign({b:H.talen.en.b},d);H.paden[c]=H.paden.en;document.documentElement.lang=c}\nif(typeof document!==\'undefined\'&&document.documentElement.lang===\'en\'){const c=location.hash.slice(1).split(\',\')[0];if(!H.talen[c]&&H.kort[c])document.write(\'<script src="tools/lang/\'+c+\'.js"><\\/script>\')}\n', encoding='utf-8')
+    (ROOT/'tools/lang').mkdir(exist_ok=True)
+    for c, x in EXTRA.items(): (ROOT/f'tools/lang/{c}.js').write_text(f'EXTRA({json.dumps(c)},'+json.dumps(x, ensure_ascii=False, separators=(',', ':'))+');\n', encoding='utf-8')
     for c in BESTAND:
         for n in P: (ROOT/BESTAND[c][n]).write_text(vul(pagina(n, c), c), encoding='utf-8')
     print(len(P)*len(BESTAND), 'hulpmiddelen')

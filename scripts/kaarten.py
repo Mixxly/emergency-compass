@@ -11,7 +11,7 @@ def regel(r, l, c):
     t = K['tekst'][l]; k, *p = r if isinstance(r, list) else [r]
     if k == '@schuil': return LD['t'][l]['schuil']
     if k == 'bk': return t[k].format(m=regel(p[0], l, c))
-    if k in ('min', 'duur', 'cm'): return t[k].format(a=p[0])
+    if k in ('min', 'duur', 'cm', 'wm'): return t[k].format(a=p[0])
     if k == 'pref': return t[k].format(a=p[0], b=p[1])
     if k == 'c2': return t[k].format(n=p[0])
     if k == 'c3': return t[k].format(d=regel(p[0], l, c))

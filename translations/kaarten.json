@@ -37,7 +37,16 @@
    "p2": "Gelijkmatige toon van 3 minuten: het alarm is voorbij.",
    "t1": "Gelijkmatige toon van 3 minuten (geel): kans op een luchtaanval. Ga naar huis en bereid je voor.",
    "t2": "Golvende toon van 3 minuten (rood): gevaar van een luchtaanval. Ga meteen naar de schuilplaats.",
-   "t3": "Onderbroken toon van 3 minuten (zwart): gevaar van chemische, biologische of nucleaire stoffen. Ga naar binnen of naar de schuilplaats en sluit alles af."
+   "t3": "Onderbroken toon van 3 minuten (zwart): gevaar van chemische, biologische of nucleaire stoffen. Ga naar binnen of naar de schuilplaats en sluit alles af.",
+   "wv": "Drink eerst je eigen voorraad water. Haal water alleen bij officiële uitdeelpunten, in schone flessen of jerrycans die dicht kunnen.",
+   "wm": "Moet je water koken? Laat het minstens {a} minuten koken en daarna afkoelen.",
+   "wt": "Moet je water koken? Laat het minstens 1 minuut koken, of 3 minuten boven 2.000 meter hoogte. Laat het daarna afkoelen.",
+   "wo": "Moet je water koken? Breng het één keer goed aan de kook, met grote bellen. Laat het daarna langzaam afkoelen, minstens 10 minuten.",
+   "wg": "Is het water niet veilig? Giet het door een schone doek tot het helder is. Kook het en laat het afkoelen, of gebruik zuiveringstabletten die niet over de datum zijn.",
+   "wc": "Koken haalt geen chemische stoffen of brandstof uit het water.",
+   "jo": "Woon je binnen 20 km van een kerncentrale of andere nucleaire site (10 km rond Fleurus)? Haal dan nu al gratis jodiumtabletten bij je apotheker.",
+   "gl": "Kies je land. Bij “Water veilig maken” en “Water bewaren” zie je dan het advies uit dat land. De andere gidsen zijn nog niet per land vergeleken: volg daar altijd eerst je eigen overheid.",
+   "gx": "geen officiële kooktijd gevonden. Volg de stappen hieronder."
   },
   "en": {
    "ok": "{l}: checked against a source from this country",
@@ -75,7 +84,16 @@
    "p2": "Steady tone for 3 minutes: the alarm is over.",
    "t1": "Steady tone for 3 minutes (yellow): possible air attack. Go home and get ready.",
    "t2": "Rising and falling tone for 3 minutes (red): danger of air attack. Go to the shelter immediately.",
-   "t3": "Broken tone for 3 minutes (black): chemical, biological or nuclear danger. Go indoors or to the shelter and close everything."
+   "t3": "Broken tone for 3 minutes (black): chemical, biological or nuclear danger. Go indoors or to the shelter and close everything.",
+   "wv": "Drink your own stored water first. Only collect water from official points, in clean containers that close.",
+   "wm": "Told to boil water? Let it boil for at least {a} minutes, then let it cool.",
+   "wt": "Told to boil water? Let it boil for at least 1 minute, or 3 minutes above 2,000 metres. Then let it cool.",
+   "wo": "Told to boil water? Bring it to a full rolling boil once. Then let it cool slowly, for at least 10 minutes.",
+   "wg": "Is the water not safe? Pour it through a clean cloth until it is clear. Boil it and let it cool, or use in-date purification tablets.",
+   "wc": "Boiling does not remove chemicals or fuel from water.",
+   "jo": "Do you live within 20 km of a nuclear site (10 km around Fleurus)? Get free iodine tablets from your pharmacist in advance.",
+   "gl": "Choose your country. “Make water safe” and “Storing water” then show the advice from that country. The other guides have not been compared per country yet: always follow your own government first.",
+   "gx": "no official boiling time found. Follow the steps below."
   },
   "de": {
    "ok": "{l}: mit einer Quelle aus diesem Land geprüft",
@@ -113,7 +131,16 @@
    "p2": "Gleichbleibender Ton, 3 Minuten: Alarm aufgehoben.",
    "t1": "Gleichbleibender Ton, 3 Minuten (gelb): Luftangriff möglich. Geh nach Hause und bereite dich vor.",
    "t2": "Auf- und abschwellender Ton, 3 Minuten (rot): Gefahr eines Luftangriffs. Geh sofort in den Schutzraum.",
-   "t3": "Unterbrochener Ton, 3 Minuten (schwarz): chemische, biologische oder nukleare Gefahr. Geh hinein oder in den Schutzraum und schließ alles."
+   "t3": "Unterbrochener Ton, 3 Minuten (schwarz): chemische, biologische oder nukleare Gefahr. Geh hinein oder in den Schutzraum und schließ alles.",
+   "wv": "Trinke zuerst deinen eigenen Wasservorrat. Hole Wasser nur an offiziellen Ausgabestellen, in sauberen, verschließbaren Behältern.",
+   "wm": "Musst du Wasser abkochen? Lass es mindestens {a} Minuten kochen und dann abkühlen.",
+   "wt": "Musst du Wasser abkochen? Lass es mindestens 1 Minute kochen, über 2.000 Metern Höhe 3 Minuten. Dann abkühlen lassen.",
+   "wo": "Musst du Wasser abkochen? Einmal sprudelnd aufkochen. Dann langsam abkühlen lassen, mindestens 10 Minuten.",
+   "wg": "Ist das Wasser nicht sicher? Gieß es durch ein sauberes Tuch, bis es klar ist. Koche es ab und lass es abkühlen, oder nimm nicht abgelaufene Entkeimungstabletten.",
+   "wc": "Abkochen entfernt keine Chemikalien und keinen Kraftstoff.",
+   "jo": "Wohnst du höchstens 20 km von einer Nuklearanlage entfernt (10 km um Fleurus)? Hole dir schon jetzt kostenlose Jodtabletten in der Apotheke.",
+   "gl": "Wähle dein Land. „Wasser sicher machen“ und „Wasser lagern“ zeigen dann den Rat aus diesem Land. Die anderen Ratgeber sind noch nicht je Land verglichen: Folge dort immer zuerst deinen Behörden.",
+   "gx": "keine offizielle Kochzeit gefunden. Folge den Schritten unten."
   },
   "fr": {
    "ok": "{l} : vérifié avec une source de ce pays",
@@ -151,7 +178,16 @@
    "p2": "Son continu pendant 3 minutes : fin de l'alerte.",
    "t1": "Son continu pendant 3 minutes (jaune) : attaque aérienne possible. Rentrez chez vous et préparez-vous.",
    "t2": "Son modulé pendant 3 minutes (rouge) : danger d'attaque aérienne. Allez immédiatement à l'abri.",
-   "t3": "Son intermittent pendant 3 minutes (noir) : danger chimique, biologique ou nucléaire. Rentrez ou allez à l'abri et fermez tout."
+   "t3": "Son intermittent pendant 3 minutes (noir) : danger chimique, biologique ou nucléaire. Rentrez ou allez à l'abri et fermez tout.",
+   "wv": "Buvez d’abord votre réserve d’eau. Prenez de l’eau uniquement aux points officiels, dans des récipients propres et fermés.",
+   "wm": "Il faut faire bouillir l’eau ? Laissez-la bouillir au moins {a} minutes, puis refroidir.",
+   "wt": "Il faut faire bouillir l’eau ? Laissez-la bouillir au moins 1 minute, ou 3 minutes au-dessus de 2 000 mètres. Puis laissez refroidir.",
+   "wo": "Il faut faire bouillir l’eau ? Portez-la une fois à gros bouillons. Laissez-la ensuite refroidir lentement, au moins 10 minutes.",
+   "wg": "L’eau n’est pas sûre ? Versez-la à travers un linge propre jusqu’à ce qu’elle soit claire. Faites-la bouillir et refroidir, ou utilisez des pastilles de purification non périmées.",
+   "wc": "Faire bouillir n’élimine ni les produits chimiques ni le carburant.",
+   "jo": "Vous habitez à moins de 20 km d’un site nucléaire (10 km autour de Fleurus) ? Prenez dès maintenant des comprimés d’iode gratuits chez votre pharmacien.",
+   "gl": "Choisissez votre pays. Les guides sur l’eau potable et la réserve d’eau montrent alors les conseils de ce pays. Les autres guides n’ont pas encore été comparés pays par pays : suivez toujours d’abord vos autorités.",
+   "gx": "aucune durée officielle trouvée. Suivez les étapes ci-dessous."
   },
   "es": {
    "ok": "{l}: comprobado con una fuente de este país",
@@ -189,7 +225,16 @@
    "p2": "Tono continuo de 3 minutos: fin de la alarma.",
    "t1": "Tono continuo de 3 minutos (amarillo): posible ataque aéreo. Ve a casa y prepárate.",
    "t2": "Tono ondulante de 3 minutos (rojo): peligro de ataque aéreo. Ve de inmediato al refugio.",
-   "t3": "Tono intermitente de 3 minutos (negro): peligro químico, biológico o nuclear. Entra o ve al refugio y ciérralo todo."
+   "t3": "Tono intermitente de 3 minutos (negro): peligro químico, biológico o nuclear. Entra o ve al refugio y ciérralo todo.",
+   "wv": "Bebe primero tu reserva de agua. Recoge agua solo en puntos oficiales, en recipientes limpios que cierren.",
+   "wm": "¿Hay que hervir el agua? Déjala hervir al menos {a} minutos y luego enfriar.",
+   "wt": "¿Hay que hervir el agua? Déjala hervir al menos 1 minuto, o 3 minutos por encima de 2000 metros. Luego deja enfriar.",
+   "wo": "¿Hay que hervir el agua? Llévala una vez a ebullición fuerte. Luego deja que se enfríe despacio, al menos 10 minutos.",
+   "wg": "¿El agua no es segura? Pásala por un paño limpio hasta que salga clara. Hiérvela y deja enfriar, o usa pastillas potabilizadoras sin caducar.",
+   "wc": "Hervir no elimina productos químicos ni combustible.",
+   "jo": "¿Vives a menos de 20 km de una instalación nuclear (10 km alrededor de Fleurus)? Recoge ya pastillas de yodo gratis en la farmacia.",
+   "gl": "Elige tu país. Las guías sobre agua segura y reserva de agua muestran entonces el consejo de ese país. Las demás guías aún no se han comparado por país: sigue siempre primero a tus autoridades.",
+   "gx": "no se encontró un tiempo oficial de hervido. Sigue los pasos de abajo."
   },
   "pl": {
    "ok": "{l}: sprawdzone ze źródłem z tego kraju",
@@ -227,7 +272,16 @@
    "p2": "Dźwięk ciągły przez 3 minuty: odwołanie alarmu.",
    "t1": "Dźwięk ciągły przez 3 minuty (żółty): możliwy atak z powietrza. Idź do domu i przygotuj się.",
    "t2": "Dźwięk modulowany przez 3 minuty (czerwony): zagrożenie atakiem z powietrza. Natychmiast idź do schronu.",
-   "t3": "Dźwięk przerywany przez 3 minuty (czarny): zagrożenie chemiczne, biologiczne lub jądrowe. Wejdź do budynku lub schronu i wszystko zamknij."
+   "t3": "Dźwięk przerywany przez 3 minuty (czarny): zagrożenie chemiczne, biologiczne lub jądrowe. Wejdź do budynku lub schronu i wszystko zamknij.",
+   "wv": "Najpierw pij wodę z własnego zapasu. Pobieraj wodę tylko w oficjalnych punktach, do czystych, zamykanych pojemników.",
+   "wm": "Trzeba gotować wodę? Gotuj co najmniej {a} min, potem ostudź.",
+   "wt": "Trzeba gotować wodę? Gotuj co najmniej 1 minutę, a powyżej 2000 metrów 3 minuty. Potem ostudź.",
+   "wo": "Trzeba gotować wodę? Doprowadź ją raz do silnego wrzenia. Potem studź powoli, co najmniej 10 minut.",
+   "wg": "Woda nie jest bezpieczna? Przelej ją przez czystą tkaninę, aż będzie przejrzysta. Zagotuj i ostudź albo użyj nieprzeterminowanych tabletek do uzdatniania.",
+   "wc": "Gotowanie nie usuwa chemikaliów ani paliwa.",
+   "jo": "Mieszkasz do 20 km od obiektu jądrowego (10 km wokół Fleurus)? Odbierz już teraz bezpłatne tabletki z jodem w aptece.",
+   "gl": "Wybierz kraj. Poradniki o bezpiecznej wodzie i zapasie wody pokażą wtedy zalecenia tego kraju. Pozostałych nie porównano jeszcze z zasadami krajów: zawsze najpierw słuchaj swoich władz.",
+   "gx": "nie znaleziono oficjalnego czasu gotowania. Stosuj kroki poniżej."
   },
   "uk": {
    "ok": "{l}: перевірено за джерелом із цієї країни",
@@ -265,7 +319,16 @@
    "p2": "Рівний звук 3 хвилини: відбій тривоги.",
    "t1": "Рівний звук 3 хвилини (жовтий): можлива повітряна атака. Ідіть додому й підготуйтеся.",
    "t2": "Хвилеподібний звук 3 хвилини (червоний): загроза повітряної атаки. Негайно йдіть в укриття.",
-   "t3": "Переривчастий звук 3 хвилини (чорний): хімічна, біологічна або ядерна небезпека. Зайдіть у приміщення чи укриття й усе зачиніть."
+   "t3": "Переривчастий звук 3 хвилини (чорний): хімічна, біологічна або ядерна небезпека. Зайдіть у приміщення чи укриття й усе зачиніть.",
+   "wv": "Спочатку пийте власний запас води. Набирайте воду лише в офіційних пунктах, у чисті ємності з кришкою.",
+   "wm": "Потрібно кип’ятити воду? Кип’ятіть щонайменше {a} хв, потім остудіть.",
+   "wt": "Потрібно кип’ятити воду? Кип’ятіть щонайменше 1 хвилину, а на висоті понад 2000 метрів — 3 хвилини. Потім остудіть.",
+   "wo": "Потрібно кип’ятити воду? Доведіть її один раз до бурхливого кипіння. Потім повільно остудіть, щонайменше 10 хвилин.",
+   "wg": "Вода небезпечна? Процідіть її крізь чисту тканину, доки не стане прозорою. Прокип’ятіть і остудіть або візьміть непрострочені таблетки для знезараження.",
+   "wc": "Кип’ятіння не видаляє хімічних речовин і пального.",
+   "jo": "Живете в межах 20 км від ядерного об’єкта (10 км навколо Флерюса)? Заздалегідь візьміть безкоштовні таблетки йоду в аптеці.",
+   "gl": "Оберіть країну. Поради про безпечну воду й запас води покажуть рекомендації цієї країни. Інші поради ще не порівняно за країнами: завжди спершу слухайте свою владу.",
+   "gx": "офіційного часу кип’ятіння не знайдено. Дотримуйтеся кроків нижче."
   },
   "tr": {
    "ok": "{l}: bu ülkeden bir kaynakla kontrol edildi",
@@ -303,11 +366,28 @@
    "p2": "3 dakika düz ses: alarm sona erdi.",
    "t1": "3 dakika düz siren (sarı ikaz): hava saldırısı ihtimali. Evinize gidin ve hazırlanın.",
    "t2": "3 dakika dalgalı siren (kırmızı alarm): hava saldırısı tehlikesi. Hemen sığınağa gidin.",
-   "t3": "3 dakika kesikli siren (siyah alarm): kimyasal, biyolojik veya nükleer tehlike. Kapalı bir yere veya sığınağa girin, her yeri kapatın."
+   "t3": "3 dakika kesikli siren (siyah alarm): kimyasal, biyolojik veya nükleer tehlike. Kapalı bir yere veya sığınağa girin, her yeri kapatın.",
+   "wv": "Önce kendi su stokunuzu için. Suyu yalnızca resmî dağıtım noktalarından, temiz ve kapaklı kaplarla alın.",
+   "wm": "Suyu kaynatmanız mı gerekiyor? En az {a} dakika kaynatın, sonra soğutun.",
+   "wt": "Suyu kaynatmanız mı gerekiyor? En az 1 dakika, 2.000 metrenin üzerinde 3 dakika kaynatın. Sonra soğutun.",
+   "wo": "Suyu kaynatmanız mı gerekiyor? Bir kez fokur fokur kaynatın. Sonra en az 10 dakika yavaşça soğumaya bırakın.",
+   "wg": "Su güvenli değil mi? Berraklaşana kadar temiz bir bezden süzün. Kaynatıp soğutun veya tarihi geçmemiş arıtma tabletleri kullanın.",
+   "wc": "Kaynatmak kimyasalları veya yakıtı gidermez.",
+   "jo": "Bir nükleer tesise 20 km’den yakın mı yaşıyorsunuz (Fleurus çevresinde 10 km)? Eczaneden şimdiden ücretsiz iyot tableti alın.",
+   "gl": "Ülkenizi seçin. Güvenli su ve su depolama kılavuzları o ülkenin önerisini gösterir. Diğer kılavuzlar henüz ülkelere göre karşılaştırılmadı: her zaman önce kendi yetkililerinize uyun.",
+   "gx": "resmî kaynatma süresi bulunamadı. Aşağıdaki adımları izleyin."
   }
  },
  "land": {
   "TR": {
+   "2": {
+    "e": [
+     "wv",
+     "wt",
+     "wc"
+    ],
+    "u": "https://deprem.saglik.gov.tr/depo/deprem/rehberler/hsgm-deprem-Cevre-sagligi-rehberi.pdf"
+   },
    "10": {
     "e": [
      "t1",
@@ -401,6 +481,14 @@
    }
   },
   "DE": {
+   "2": {
+    "e": [
+     "wv",
+     "wo",
+     "wc"
+    ],
+    "u": "https://landkreis-rosenheim.de/download/1907/oeffentliche-trinkwasserversorgung/30257/faq-zu-abkochverfuegung-von-trinkwasser.pdf"
+   },
    "10": {
     "e": [
      "g1",
@@ -457,6 +545,17 @@
    }
   },
   "BE": {
+   "2": {
+    "e": [
+     "wv",
+     [
+      "wm",
+      5
+     ],
+     "wc"
+    ],
+    "u": "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/"
+   },
    "15": {
     "u": "https://www.rodekruis.be/nieuws-kalender/nieuws/van-verslikking-tot-vuurwerkletsel-zo-help-je-tijdens-de-feestdagen/"
    },
@@ -479,6 +578,17 @@
    }
   },
   "FR": {
+   "2": {
+    "e": [
+     "wv",
+     [
+      "wm",
+      5
+     ],
+     "wc"
+    ],
+    "u": "https://www.guadeloupe.ars.sante.fr/system/files/2017-09/proc%C3%A9dure%20d%C3%A9sinfection%20eau%20hors%20reseau.pdf"
+   },
    "15": {
     "u": "https://www.maif.fr/files/live/sites/maif-fr/files/pdf/conseils-prevention/les-premiers-secours/depliant-formation.pdf"
    },
@@ -520,6 +630,17 @@
    }
   },
   "PL": {
+   "2": {
+    "e": [
+     "wv",
+     [
+      "wm",
+      2
+     ],
+     "wc"
+    ],
+    "u": "https://www.infoilawa.pl/drukujpdf/artykul/79749"
+   },
    "10": {
     "e": [
      "p1",
@@ -584,6 +705,17 @@
    }
   },
   "UA": {
+   "2": {
+    "e": [
+     "wv",
+     [
+      "wm",
+      10
+     ],
+     "wc"
+    ],
+    "u": "https://moz.gov.ua/uk/sposobi-znezarazhennja-vodi"
+   },
    "10": {
     "e": [
      "@schuil"
@@ -615,6 +747,14 @@
    }
   },
   "GB": {
+   "2": {
+    "e": [
+     "wv",
+     "wg",
+     "wc"
+    ],
+    "u": "https://www.gov.uk/government/publications/public-health-advice-from-uk-cmos-during-a-national-power-outage/water-and-sanitation-scripts-for-broadcast-media"
+   },
    "18": {
     "e": [
      [
@@ -672,6 +812,17 @@
    }
   },
   "AT": {
+   "2": {
+    "e": [
+     "wv",
+     [
+      "wm",
+      3
+     ],
+     "wc"
+    ],
+    "u": "https://www.noe.gv.at/noe/Gesundheitsvorsorge-Forschung/Hinweise_bei_mikrobiologischen_Maengeln-_Information_fuer_Pr.pdf"
+   },
    "10": {
     "e": [
      "v3",
@@ -696,6 +847,14 @@
    }
   },
   "CH": {
+   "2": {
+    "e": [
+     "wv",
+     "wo",
+     "wc"
+    ],
+    "u": "https://www.ZH.ch/content/dam/zhweb/bilder-dokumente/organisation/gesundheitsdirektion/kantonales-labor/trinkwasser/MD-00176.pdf"
+   },
    "10": {
     "e": [
      "g1",
@@ -719,6 +878,84 @@
     ],
     "u": "https://physik.unibas.ch/fileadmin/user_upload/physics/07_Department/03_Safetey_Emergency/Brochure_erste-hilfe.pdf"
    }
+  }
+ },
+ "gids": {
+  "kook": {
+   "NL": {
+    "r": [
+     "wm",
+     3
+    ],
+    "u": "https://waterbedrijfgroningen.nl/wp-content/uploads/2025/10/Waterbedrijf-Groningen-Folder-Tijdelijk-geen-betrouwbaar-drinkwater-maatschappelijk-DEF-vs2.pdf"
+   },
+   "TR": {
+    "r": "wt",
+    "u": "https://deprem.saglik.gov.tr/depo/deprem/rehberler/hsgm-deprem-Cevre-sagligi-rehberi.pdf"
+   },
+   "DE": {
+    "r": "wo",
+    "u": "https://landkreis-rosenheim.de/download/1907/oeffentliche-trinkwasserversorgung/30257/faq-zu-abkochverfuegung-von-trinkwasser.pdf"
+   },
+   "BE": {
+    "r": [
+     "wm",
+     5
+    ],
+    "u": "https://www.vrt.be/vrtnws/nl/2026/03/20/roeselare-vraagt-om-drinkwater-in-enkele-centrumsteden-tijdelijk/"
+   },
+   "FR": {
+    "r": [
+     "wm",
+     5
+    ],
+    "u": "https://www.guadeloupe.ars.sante.fr/system/files/2017-09/proc%C3%A9dure%20d%C3%A9sinfection%20eau%20hors%20reseau.pdf"
+   },
+   "PL": {
+    "r": [
+     "wm",
+     2
+    ],
+    "u": "https://www.infoilawa.pl/drukujpdf/artykul/79749"
+   },
+   "UA": {
+    "r": [
+     "wm",
+     10
+    ],
+    "u": "https://moz.gov.ua/uk/sposobi-znezarazhennja-vodi"
+   },
+   "GB": {
+    "r": "wg",
+    "u": "https://www.gov.uk/government/publications/public-health-advice-from-uk-cmos-during-a-national-power-outage/water-and-sanitation-scripts-for-broadcast-media"
+   },
+   "AT": {
+    "r": [
+     "wm",
+     3
+    ],
+    "u": "https://www.noe.gv.at/noe/Gesundheitsvorsorge-Forschung/Hinweise_bei_mikrobiologischen_Maengeln-_Information_fuer_Pr.pdf"
+   },
+   "CH": {
+    "r": "wo",
+    "u": "https://www.ZH.ch/content/dam/zhweb/bilder-dokumente/organisation/gesundheitsdirektion/kantonales-labor/trinkwasser/MD-00176.pdf"
+   }
+  },
+  "liter": {
+   "NL": "https://www.rijksoverheid.nl/home/vraag-en-antwoord/veiligheidsregios-en-crisisbeheersing/wat-zit-er-in-een-noodpakket",
+   "TR": "https://deprem.saglik.gov.tr/depo/deprem/rehberler/hsgm-deprem-Cevre-sagligi-rehberi.pdf",
+   "DE": "https://www.schleswig-holstein.de/DE/landesportal/kampagne/kommklarsh/vorraete",
+   "BE": "https://crisiscentrum.be/en/risks-belgium/natural-risks/water-shortage",
+   "FR": "https://www.info.gouv.fr/risques/se-preparer-a-une-situation-durgence",
+   "ES": "https://selectra.es/alarmas/noticias/kit-emergencia-2026-casa-72-horas",
+   "PL": "https://s.tvp.pl/repository/attachment/9/9/2/9923aba7bcdc4772b40935183c616bf0.pdf",
+   "UA": "https://phc.org.ua/sites/default/files/users/user156/Inf/water/a4_scen_water%201.pdf",
+   "GB": "https://prepare.campaign.gov.uk/be-informed-about-hazards/water-supply-interruptions-or-outages",
+   "AT": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle/1/Seite.29500329",
+   "CH": "https://www.bwl.admin.ch/en/we-advise-emergency-supplies"
+  },
+  "jodium": {
+   "BE": "https://www.bcfi.be/pub_files/NL_Brochure-nucleair-NL-A5.pdf"
   }
  }
 }

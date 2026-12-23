@@ -21,7 +21,7 @@ def uitgever(t, c):
 def bestand(c): return 'START.html' if c == 'nl' else f'START.{c}.html'
 def balk(cur):
     x = ''.join(f'<b lang="{c}">{n}</b>' if c == cur else f'<a href="{bestand(c)}{"#nl" if c == "nl" else ""}" lang="{c}" hreflang="{c}">{n}</a>' for c, n in TALEN.items())
-    return f'<!--talen--><nav class="talen" aria-label="Language">🌍 {x}<a href="LANGUAGES.html">+ 24</a></nav><!--/talen-->'
+    return f'<!--talen--><nav class="talen" aria-label="Language">🌍 {x}<a href="LANGUAGES.html">+ 25</a></nav><!--/talen-->'
 LANDEN = json.loads((ROOT/'translations/landen.json').read_text(encoding='utf-8'))
 KORT = re.search(r'kort=(\[[^\]]*\])', (ROOT/'index.html').read_text(encoding='utf-8'))[1]
 LANDJS = (ROOT/'scripts/land.js').read_text(encoding='utf-8')

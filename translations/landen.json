@@ -77,7 +77,7 @@
     ]
    ],
    "alert": "AFAD",
-   "water": 0,
+   "water": 5,
    "site": "https://www.afad.gov.tr/",
    "zorg": "https://www.saglik.gov.tr/"
   },
@@ -184,7 +184,7 @@
     ]
    ],
    "alert": "BE-Alert",
-   "water": 0,
+   "water": 4,
    "site": "https://crisiscentrum.be/",
    "zorg": "https://www.health.belgium.be/en/health/need-call-doctor-call-1733"
   },
@@ -259,7 +259,7 @@
     ]
    ],
    "alert": "ES-Alert",
-   "water": 0,
+   "water": 3,
    "site": "https://www.proteccioncivil.es/",
    "zorg": "https://www.sanidad.gob.es/"
   },
@@ -362,7 +362,7 @@
     ]
    ],
    "alert": "ДСНС",
-   "water": 0,
+   "water": 3,
    "schuil": 1,
    "site": "https://dsns.gov.ua/",
    "zorg": "https://moz.gov.ua/"
@@ -472,7 +472,7 @@
     ]
    ],
    "alert": "AT-Alert",
-   "water": 0,
+   "water": 2.5,
    "site": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle",
    "zorg": "https://www.gesundheit.gv.at/"
   },

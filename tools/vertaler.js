@@ -28,4 +28,4 @@ $('vorm').addEventListener('submit',async e=>{e.preventDefault();const t=$('teks
 $('wissel').addEventListener('click',()=>{const a=$('van').value;$('van').value=$('naar').value;$('naar').value=a;if(!$('uit').hidden)$('tekst').value=$('resultaat').textContent;kijk()});
 $('toon').addEventListener('click',()=>{$('grootzin').textContent=$('resultaat').textContent;$('groot').showModal()});$('groot').addEventListener('click',()=>$('groot').close());
 for(const i of['van','naar'])$(i).addEventListener('change',kijk);
-window.vernieuw=()=>{for(const i of['van','naar'])$(i).replaceChildren(...Object.keys(VNAAM).map(x=>maak('option',{value:x},VNAAM[x])));$('van').value=taal;$('naar').value=taal==='en'?'nl':'en';kijk()};
+window.vernieuw=()=>{for(const i of['van','naar'])$(i).replaceChildren(...Object.keys(VNAAM).map(x=>maak('option',{value:x},VNAAM[x])));$('van').value=VNAAM[taal]?taal:'nl';$('naar').value=taal==='en'?'nl':'en';kijk()};

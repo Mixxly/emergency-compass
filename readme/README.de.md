@@ -15,7 +15,7 @@ Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktio
 - 26 Erste-Hilfe-Karten mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Knochenbruch, Schlaganfall und Vergiftung. Alle 41 Karten haben eine Zeichnung.
 - `RATGEBER.de.html`: 20 kurze Ratgeber für einen längeren Notfall, etwa Wasser reinigen, warm bleiben, Toilette ohne Wasser, Strahlung und Medikamente, mit Quelle.
 - Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
-- Der ganze Ratgeber mit PDF in 8 Sprachen. In 25 weiteren Sprachen: kurze Notfallinformationen und ein Menü (`LANGUAGES.html`). Die Werkzeuge öffnen sich dann auf Englisch.
+- Der ganze Ratgeber mit PDF in 8 Sprachen. Die Werkzeuge öffnen sich in 33 Sprachen. In 25 davon sind der volle Ratgeber und die 20 Kurzratgeber noch auf Englisch; kurze Notfallinformationen stehen in `LANGUAGES.html`.
 - `KARTE.de.html`: Karte mit Ihrer GPS-Position. Eine Übersicht von Europa und den Niederlanden ist enthalten. Straßen, Gebäude und Krankenhäuser von 44 europäischen Ländern laden Sie je Land, Region oder Bildausschnitt (OpenStreetMap).
 - Route auf `KARTE.de.html`: gesprochene Anweisungen ohne Internet, zu Fuß und mit dem Rad bis 25 km. Das Auto ist ein Test bis 50 km: ohne Internet fehlen Abbiegeverbote. Mit Internet berechnet routing.openstreetmap.de die Autoroute, außer du schaltest das ab; der Dienst sieht dann Start und Ziel.
 - `STICK-FUELLEN.de.html`: legt Karten, Übersetzer und Bücher direkt auf Ihren USB-Stick, mit Fortschrittsbalken (Chrome oder Edge am Computer).
