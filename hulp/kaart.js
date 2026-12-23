@@ -4,12 +4,13 @@ const vlak=$('vlak'),tegels=new Map(),mis=new Set(),zips=[],MIN=5,MAXT=12,MAXZ=1
 let z=Math.log2(Math.min(vlak.clientWidth/.0125,vlak.clientHeight/.0135)/1024),cx=.5147,cy=.3297,pos=null,volg=false,ids=null,doel=null,zh=[];
 const naarX=lo=>(lo+180)/360,naarY=la=>(1-Math.asinh(Math.tan(la*Math.PI/180))/Math.PI)/2;
 const bereik=()=>1024*2**z;
-async function bron(k){for(const b of zips){const f=b.get(k);if(f)return URL.createObjectURL(await f())}return'Kaarten/nl/'+k+'.webp'}
+async function bron(k){for(const b of zips){const f=b.get(k);if(f)return URL.createObjectURL(await f())}return BASIS.has(k)?'Kaarten/nl/'+k+'.webp':null}
+const BASIS=new Set(TEGELS);
 let raf=0;const teken=()=>{if(!raf)raf=requestAnimationFrame(()=>{raf=0;nu()})};
 function nu(){const w=vlak.clientWidth,h=vlak.clientHeight,s=bereik(),L=Math.max(8,Math.min(MAXT,Math.round(z+(devicePixelRatio>1.5?.5:0)))),nodig=new Set();
  for(let l=8;l<=L;l++){const n=2**l,g=s/n,x0=Math.floor((cx*s-w/2)/g),x1=Math.floor((cx*s+w/2)/g),y0=Math.floor((cy*s-h/2)/g),y1=Math.floor((cy*s+h/2)/g);
   for(let x=x0;x<=x1;x++)for(let y=y0;y<=y1;y++){const k=l+'/'+x+'_'+y;if(mis.has(k)||(x1-x0)*(y1-y0)>120)continue;nodig.add(k);let t=tegels.get(k);
-   if(!t){t=maak('img',{alt:'',draggable:false});t.style.zIndex=l;t.onerror=()=>{mis.add(k);tegels.delete(k);t.remove()};tegels.set(k,t);vlak.prepend(t);bron(k).then(u=>{t.src=u;if(u.startsWith('blob:'))t.onload=()=>URL.revokeObjectURL(u)})}
+   if(!t){t=maak('img',{alt:'',draggable:false});t.style.zIndex=l;t.onerror=()=>{mis.add(k);tegels.delete(k);t.remove()};tegels.set(k,t);vlak.prepend(t);bron(k).catch(()=>null).then(u=>{if(!u)return t.onerror();t.src=u;if(u.startsWith('blob:'))t.onload=()=>URL.revokeObjectURL(u)})}
    t.style.width=t.style.height=Math.ceil(g)+1+'px';t.style.transform=`translate(${Math.round(x*g-cx*s+w/2)}px,${Math.round(y*g-cy*s+h/2)}px)`}}
  for(const[k,t]of tegels)if(!nodig.has(k)){t.remove();tegels.delete(k)}
  const zet=(e,x,y)=>{e.style.transform=`translate(${x*s-cx*s+w/2}px,${y*s-cy*s+h/2}px)`};

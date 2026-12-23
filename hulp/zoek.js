@@ -4,13 +4,15 @@ const plat=s=>s.normalize('NFD').replace(/[\u0300-\u036f]/g,'').replace(/ł/g,'l
 let hier=null,soort=0;
 $('land').replaceChildren(...Object.keys(LAND).map(k=>maak('option',{value:k},LAND[k])));
 async function suggestie(){const q=plat($('plaats').value);$('melding').textContent='';if(q.length<2){$('keuze').replaceChildren();return}
- const d=await laad($('land').value),steden=d.p.filter(p=>p[3]>=2),r=[];
+ const l=$('land').value;if(!ZOEK[l])$('melding').textContent='…';let d;try{d=await laad(l)}catch{$('melding').textContent='✗ '+l;return}
+ if(l!==$('land').value||q!==plat($('plaats').value))return;$('melding').textContent='';const steden=d.p.filter(p=>p[3]>=2),r=[];
  for(const p of d.p){const n=p[0].split('/').map(plat),i=n.some(x=>x===q)?3:n.some(x=>x.startsWith(q))?2:0;if(i)r.push([i*10+p[3],p])}
  r.sort((a,b)=>b[0]-a[0]||a[1][0].localeCompare(b[1][0]));
  $('keuze').replaceChildren(...r.slice(0,8).map(([,p])=>{let bij='';if(p[3]<2){let m=1e9;for(const s of steden){const a=afstand(p[1]/1e4,p[2]/1e4,s[1]/1e4,s[2]/1e4)[0];if(a<m&&s[0]!==p[0]){m=a;bij=' ('+s[0].split('/')[0]+')'}}}
   return maak('button',{type:'button',op:{click:()=>{hier=[p[1]/1e4,p[2]/1e4];$('plaats').value=p[0].split('/')[0];$('keuze').replaceChildren();toon()}}},p[0].split('/')[0]+bij)}));
  if(!r.length)$('melding').textContent=T(7)}
-async function toon(){if(!hier)return;const l=$('land').value,d=await laad(l);
+async function toon(){if(!hier)return;const l=$('land').value;let d;try{d=await laad(l)}catch{$('melding').textContent='✗ '+l;return}
+ if(l!==$('land').value||!hier)return;
  const r0=d.i.filter(x=>x[0]===soort).map(x=>[...afstand(hier[0],hier[1],x[1]/1e4,x[2]/1e4),x]).sort((a,b)=>a[0]-b[0]);
  // Ziekenhuizen met spoedeisende hulp (binnen 60 km) eerst
  const sp=r0.filter(x=>x[2][6]&&x[0]<60).slice(0,6),r=[...sp,...r0.filter(x=>!sp.includes(x))].slice(0,20);

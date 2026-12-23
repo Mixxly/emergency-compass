@@ -14,5 +14,5 @@ const T=i=>H.talen[taal].t[i],K=i=>H.talen[taal].k[i];
 addEventListener('hashchange',doorsturen);
 // Zoekgegevens per land laden (werkt ook vanaf een USB-stick)
 const ZOEK={};function ZD(l,d){ZOEK[l]=d}
-const laad=l=>ZOEK[l]?Promise.resolve(ZOEK[l]):new Promise((ok,nee)=>{const s=maak('script',{src:'zoekdata/'+l+'.js'});s.onload=()=>ok(ZOEK[l]);s.onerror=nee;document.head.append(s)});
+const LAADT={},laad=l=>LAADT[l]||=new Promise((ok,nee)=>{const s=maak('script',{src:'zoekdata/'+l+'.js'});s.onload=()=>ok(ZOEK[l]);s.onerror=()=>{delete LAADT[l];s.remove();nee(Error(l))};document.head.append(s)});
 function afstand(a,b,c,d){const r=Math.PI/180,x=(d-b)*r*Math.cos((a+c)*r/2),y=(c-a)*r;return[Math.hypot(x,y)*6371,'↑↗→↘↓↙←↖'[Math.round(Math.atan2(x,y)/(Math.PI/4)+8)%8]]}

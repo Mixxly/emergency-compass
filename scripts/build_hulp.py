@@ -32,7 +32,7 @@ def pagina(naam, c):
     extra = '<script>const TEGELS='+json.dumps(sorted('/'.join(p.with_suffix('').parts[-2:]) for p in (ROOT/'Kaarten/nl').rglob('*.webp')))+'</script>' if kaart else ''
     return f'''<!doctype html><html lang="{c}"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="color-scheme" content="light dark"><meta http-equiv="Content-Security-Policy" content="{csp}"><title>@@TITEL@@ · {H['talen'][c]['n']}</title>
 {CSS}</head><body data-pagina="{naam}"><header><nav class="talen" id="talen" aria-label="Language"></nav>{kop}</header>
-<main><nav><a id="terug" href="{'START.html#nl' if c == 'nl' else f'START.{c}.html'}">← {H['talen'][c]['n']}</a></nav><noscript><p class="alert">{'<br>'.join(x['t'][40] for x in H['talen'].values())}</p></noscript>
+<main><nav><a id="terug" href="{'START.html#nl' if c == 'nl' else f'START.{c}.html'}">← {H['talen'][c]['n']}</a></nav><noscript><p class="alert">{H['talen'][c]['t'][40]}</p></noscript>
 {body}</main>
 <script src="hulp/teksten.js"></script><script src="hulp/basis.js"></script>{extra}{'<script src="hulp/stick.js"></script>' if naam == 'UPDATE' else ''}<script src="hulp/{js}.js"></script><script>start()</script></body></html>
 '''

@@ -17,7 +17,7 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/noodkompas/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.8.0"));
+assert.ok(h.includes("noodkompas-offline-1.8.1"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls.map("));
@@ -45,4 +45,5 @@ assert.equal((lees('sitemap.xml').match(/<url>/g)||[]).length,9);
 const KK=JSON.parse(lees('vertaling/kaarten.json'));for(const c of Object.keys(LL.t))assert.equal(Object.keys(KK.tekst[c]).length,Object.keys(KK.tekst.nl).length);for(const [c,ks] of Object.entries(KK.land)){assert.ok(LL.land[c]);for(const [i,k] of Object.entries(ks))assert.ok(+i<30&&/^https:/.test(k.u),c+i)}
 const NN=JSON.parse(lees('vertaling/naam.json'));for(const c of ['en','de','fr','es','pl','uk','tr']){const x=lees('START.'+c+'.html').replace(/<script>[\s\S]*?<\/script>/g,'').replace(/<[^>]+>/g,' ');assert.ok(!/noodkompas/i.test(x),c);assert.ok(x.includes(NN[c]));assert.equal(JSON.parse(lees('manifest.'+c+'.webmanifest')).name,NN[c]);assert.ok(!/Noodkompas/.test(JSON.stringify(H.talen[c])),c)}
 const RM=['README.md',...['nl','de','fr','es','pl','uk','tr'].map(c=>'readme/README.'+c+'.md')];const vorm=x=>[/^## /gm,/^- /gm,/^\d\. /gm].map(r=>(x.slice(x.indexOf('**[')).match(r)||[]).length).join();for(const f of RM){const x=lees(f);assert.equal(vorm(x),vorm(lees(RM[1])),f);assert.ok(!/<[A-Z]+>/.test(x),f);for(const m of x.matchAll(/\]\((?!https?:|#)([^)]+)\)/g))assert.ok(fs.existsSync(new URL(m[1],new URL('../'+f,import.meta.url))),f+m[1])}
+assert.ok(fs.statSync(new URL('../Kaarten/Nederland.png',import.meta.url)).size<4e6);
 console.log('All dashboard tests passed.');

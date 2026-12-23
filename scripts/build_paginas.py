@@ -46,7 +46,7 @@ def bouw(nl, c):
     s = re.sub(r'<!--talen-->.*?<!--/talen-->', '@@BALK@@', nl, flags=re.S)
     s = re.sub(r'<!--(land|landjs)-->.*?<!--/\1-->', r'<!--\1--><!--/\1-->', s, flags=re.S)
     zin = ''.join(f'<div>{d[z]}</div><div lang="nl">{z}</div>' for z in ZINNEN)
-    s, n = re.subn(r'<h4>Nederlands / Duits</h4>.*?</section>', f'@@ZIN@@</section>', s, flags=re.S); assert n == 1
+    s, n = re.subn(r'<h4[^>]*>Nederlands / Duits</h4>.*?</section>', f'@@ZIN@@</section>', s, flags=re.S); assert n == 1
     i = s.index('<script>'); kop, js = s[:i], s[i:]
     mist = []
     def f(m):

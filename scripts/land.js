@@ -31,5 +31,5 @@ const uit=[];if(d){const dl=el('dl');const rij=(k,v)=>dl.append(el('dt',{textCon
 for(const k of ['alles','politie','ambulance','brand','arts','gif','gas','stroom'])if(d[k])rij(k,lijst(d[k]));
 rij('alert',[d.alert]);rij('water',[d.water?d.water+' '+T.dag+(d.dagen?' (× '+d.dagen+')':''):T.geenwater]);rij('info',link(d.site));rij('zorg',link(d.zorg));uit.push(dl)}else uit.push(el('p',{textContent:T.onbekend}));
 if(d&&d.schuil)uit.push(el('p',{className:'alert',textContent:T.schuil}));if(!nl)uit.push(el('p',{className:'small',textContent:T.sirene}),el('p',{className:'small',textContent:T.noot}));
-$('landinfo').replaceChildren(...uit);$('landkeus').value=c;wt.data=nl?wtekst:'';window.WATER=d&&d.water?d.water*3:9;$('adults').dispatchEvent(new Event('input'))}
+$('landinfo').replaceChildren(...uit);$('landkeus').value=c;wt.data=nl?wtekst:'';window.BL=!nl;window.WATER=d&&d.water?d.water*3:9;$('adults').dispatchEvent(new Event('input'))}
 $('landkeus').addEventListener('change',e=>{c=e.target.value;try{localStorage.setItem(KEY,c)}catch{}toon()});toon()})();
