@@ -8,7 +8,7 @@ Un guide d'urgence hors ligne pour les Pays-Bas. Il fonctionne depuis une clé U
 
 ## Contenu
 
-- Choisissez votre pays, indépendamment de la langue : numéros d'urgence, soins, gaz, électricité et alertes pour 11 pays. Les fiches de situation et de premiers secours suivent elles-mêmes les consignes néerlandaises.
+- Choisissez votre pays, indépendamment de la langue : numéros d'urgence, soins, gaz, électricité et alertes pour 11 pays. Les fiches ✓ suivent les consignes du pays ; les fiches ⚠ ne sont pas encore vérifiées et suivent les consignes néerlandaises.
 - 15 fiches d'urgence et 15 fiches de premiers secours avec dessins.
 - Calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence.
 - `KAART.html` : carte des Pays-Bas avec votre position GPS.

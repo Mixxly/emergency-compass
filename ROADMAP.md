@@ -10,7 +10,7 @@
 2. **EHBO-kaarten laten nakijken** door iemand met een geldig EHBO-diploma of een instructeur. [Meld een controle](https://github.com/Mixxly/noodkompas/issues/new?template=2-first-aid-review.yml).
 3. **Vertalingen laten nakijken** door moedertaalsprekers. [Verbeter een vertaling](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
 4. **De documentenkluis laten nakijken** door een beveiligingsexpert.
-5. **Situatie- en EHBO-kaarten per land.** Nummers en zorg zijn er voor 11 landen; de kaarten zelf volgen nog Nederlandse richtlijnen.
+5. **Kaarten met ⚠ controleren.** Elk land heeft al eigen kaarten, maar nog niet alle 30 zijn met een bron uit dat land gecontroleerd. Zie `vertaling/kaarten.json`.
 6. **Meer landen.** [Geef informatie door](https://github.com/Mixxly/noodkompas/issues/new?template=4-country-information.yml).
 
 ### Daarna
@@ -20,6 +20,7 @@
 
 ### Klaar
 
+- 1.7: eigen nood- en EHBO-kaarten per land.
 - 1.6: landkeuze voor 11 landen, los van de taal. Website via GitHub Pages.
 - 1.5: bijwerken van een USB-stick met voortgangsbalk.
 - 1.4: 30 kaarten, PDF's in 8 talen, kaart met GPS, zoeker, bibliotheek, zinnenboek en documentenkluis.
@@ -37,7 +38,7 @@
 2. **First-aid cards reviewed** by someone with a valid first-aid certificate or an instructor. [Report a review](https://github.com/Mixxly/noodkompas/issues/new?template=2-first-aid-review.yml).
 3. **Translations reviewed** by native speakers. [Improve a translation](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
 4. **The document vault reviewed** by a security expert.
-5. **Situation and first-aid cards per country.** Numbers and care are available for 11 countries; the cards themselves still follow Dutch guidelines.
+5. **Check the cards marked ⚠.** Every country has its own cards, but not all 30 have been checked against a source from that country yet. See `vertaling/kaarten.json`.
 6. **More countries.** [Send information](https://github.com/Mixxly/noodkompas/issues/new?template=4-country-information.yml).
 
 ### Later
@@ -47,6 +48,7 @@
 
 ### Done
 
+- 1.7: country-specific emergency and first-aid cards.
 - 1.6: country selection for 11 countries, separate from language. Website through GitHub Pages.
 - 1.5: USB stick updates with a progress bar.
 - 1.4: 30 cards, PDFs in 8 languages, map with GPS, search, library, phrasebook and document vault.

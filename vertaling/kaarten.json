@@ -1,0 +1,724 @@
+{
+ "gecontroleerd": "2026-12-23",
+ "tekst": {
+  "nl": {
+   "ok": "{l}: gecontroleerd met een bron uit dit land",
+   "niet": "{l}: nog niet gecontroleerd. Dit is de Nederlandse richtlijn.",
+   "min": "minstens {a} minuten",
+   "pref": "minstens {a}, liefst {b} minuten",
+   "duur": "{a} minuten",
+   "bk": "Koel meteen met koel of lauw stromend water, nooit met ijs: {m}.",
+   "bde": "Koel alleen kleine brandwonden, met koel stromend water, nooit met ijs. Dat verzacht de pijn.",
+   "bkoud": "Grote brandwond? Dan is onderkoeling een gevaar. Stop met koelen als de persoon het koud krijgt.",
+   "btr": "Grote brandwond? Niet onder stromend water houden, want de persoon koelt te veel af. Leg er een schone, natte doek op. Prik blaren niet door.",
+   "bfr": "Begin binnen 30 minuten. Later koelen helpt niet meer.",
+   "bua": "Koel niet zo als de brandwond groter is dan 20% van het lichaam, of 10% bij een kind.",
+   "bx": "Doe sieraden en losse kleding af, maar niet wat aan de huid vastzit. Houd de rest van het lichaam warm. Bel {nr} bij een ernstige of grote brandwond of benauwdheid.",
+   "c1": "Geen reactie en geen normale ademhaling? Laat iemand {nr} bellen en een AED halen. Zet de telefoon op luidspreker.",
+   "c2": "Geef eerst {n} beademingen van 1 seconde. De borstkas moet omhoogkomen.",
+   "mn": "Zet je mond over de mond én neus van de baby. Houd het hoofd recht.",
+   "c3": "Druk daarna 30 keer midden op de borstkas, {d}, 100–120 per minuut. Geef 2 beademingen. Ga door met 30 om 2 tot hulp het overneemt.",
+   "cm": "{a} cm diep",
+   "der": "een derde van de borstdiepte",
+   "c15": "Alleen wie getraind is in reanimatie bij kinderen gebruikt 15 om 2.",
+   "a1": "Ben je alleen en is er nog niet gebeld? Reanimeer eerst 1 minuut en bel dan {nr}.",
+   "a5": "Ben je alleen en is er nog niet gebeld? Doe eerst 5 rondes van 30 om 2 en bel dan {nr}.",
+   "vt": "Druk bij een baby met twee vingers.",
+   "dt": "Druk bij een baby met twee duimen, met je handen om de borstkas.",
+   "tq": "Stopt het bloeden niet? Leg een tourniquet aan, 5–7 cm boven de wond, niet op de elleboog of knie.",
+   "bel": "In dit land geldt: bel altijd {nr}.",
+   "q1": "Kniel naast of onder een stevig meubel, bescherm je hoofd en nek en houd je vast (Çök-Kapan-Tutun).",
+   "q2": "Blijf weg van ramen en spullen die kunnen omvallen. Gebruik geen trap of lift zolang het schudt.",
+   "g1": "Golvende toon van 1 minuut: gevaar. Ga naar binnen, sluit ramen en deuren en luister naar de radio.",
+   "v1": "Gelijkmatige toon van 1 minuut: het gevaar is voorbij.",
+   "v3": "Gelijkmatige toon van 3 minuten: er komt gevaar aan. Zet radio of tv aan.",
+   "wa": "Wateralarm bij stuwdammen: verlaat het gevaarlijke gebied meteen.",
+   "p1": "Golvende toon van 3 minuten: alarm. Zoek een veilige plek of schuilplaats en volg Alert RCB en de radio.",
+   "p2": "Gelijkmatige toon van 3 minuten: het alarm is voorbij.",
+   "t1": "Gelijkmatige toon van 3 minuten (geel): kans op een luchtaanval. Ga naar huis en bereid je voor.",
+   "t2": "Golvende toon van 3 minuten (rood): gevaar van een luchtaanval. Ga meteen naar de schuilplaats.",
+   "t3": "Onderbroken toon van 3 minuten (zwart): gevaar van chemische, biologische of nucleaire stoffen. Ga naar binnen of naar de schuilplaats en sluit alles af."
+  },
+  "en": {
+   "ok": "{l}: checked against a source from this country",
+   "niet": "{l}: not checked yet. This is the Dutch guideline.",
+   "min": "at least {a} minutes",
+   "pref": "at least {a}, preferably {b} minutes",
+   "duur": "{a} minutes",
+   "bk": "Cool immediately with cool or lukewarm running water, never ice: {m}.",
+   "bde": "Only cool small burns, with cool running water, never ice. This eases the pain.",
+   "bkoud": "Large burn? Then hypothermia is a danger. Stop cooling if the person gets cold.",
+   "btr": "Large burn? Do not hold it under running water, because the person loses too much heat. Cover it with a clean, wet cloth. Do not burst blisters.",
+   "bfr": "Start within 30 minutes. Cooling later no longer helps.",
+   "bua": "Do not cool like this if the burn covers more than 20% of the body, or 10% in a child.",
+   "bx": "Remove jewellery and loose clothing, but not anything stuck to the skin. Keep the rest of the body warm. Call {nr} for a severe or large burn or trouble breathing.",
+   "c1": "No response and no normal breathing? Have someone call {nr} and fetch an AED. Put the phone on speaker.",
+   "c2": "First give {n} rescue breaths of 1 second. The chest must rise.",
+   "mn": "Cover the baby's mouth and nose with your mouth. Keep the head level.",
+   "c3": "Then press 30 times in the centre of the chest, {d}, 100–120 per minute. Give 2 breaths. Continue 30 to 2 until help takes over.",
+   "cm": "{a} cm deep",
+   "der": "one third of the chest depth",
+   "c15": "Only people trained in CPR for children use 15 to 2.",
+   "a1": "Alone and nobody has called yet? Do CPR for 1 minute first, then call {nr}.",
+   "a5": "Alone and nobody has called yet? Do 5 rounds of 30 to 2 first, then call {nr}.",
+   "vt": "For a baby, press with two fingers.",
+   "dt": "For a baby, press with two thumbs, hands around the chest.",
+   "tq": "Does the bleeding not stop? Apply a tourniquet 5–7 cm above the wound, not on the elbow or knee.",
+   "bel": "In this country: always call {nr}.",
+   "q1": "Drop beside or under sturdy furniture, cover your head and neck, and hold on (Çök-Kapan-Tutun).",
+   "q2": "Stay away from windows and things that can fall over. Do not use stairs or lifts while it shakes.",
+   "g1": "Rising and falling tone for 1 minute: danger. Go inside, close windows and doors and listen to the radio.",
+   "v1": "Steady tone for 1 minute: the danger has passed.",
+   "v3": "Steady tone for 3 minutes: danger is approaching. Turn on the radio or TV.",
+   "wa": "Water alarm near dams: leave the danger area immediately.",
+   "p1": "Rising and falling tone for 3 minutes: alarm. Find a safe place or shelter and follow Alert RCB and the radio.",
+   "p2": "Steady tone for 3 minutes: the alarm is over.",
+   "t1": "Steady tone for 3 minutes (yellow): possible air attack. Go home and get ready.",
+   "t2": "Rising and falling tone for 3 minutes (red): danger of air attack. Go to the shelter immediately.",
+   "t3": "Broken tone for 3 minutes (black): chemical, biological or nuclear danger. Go indoors or to the shelter and close everything."
+  },
+  "de": {
+   "ok": "{l}: mit einer Quelle aus diesem Land geprüft",
+   "niet": "{l}: noch nicht geprüft. Dies ist die niederländische Richtlinie.",
+   "min": "mindestens {a} Minuten",
+   "pref": "mindestens {a}, am besten {b} Minuten",
+   "duur": "{a} Minuten",
+   "bk": "Sofort mit kühlem oder lauwarmem fließendem Wasser kühlen, nie mit Eis: {m}.",
+   "bde": "Kühle nur kleine Verbrennungen, mit kühlem fließendem Wasser, nie mit Eis. Das lindert den Schmerz.",
+   "bkoud": "Großflächige Verbrennung? Dann droht Unterkühlung. Hör auf zu kühlen, wenn die Person friert.",
+   "btr": "Großflächige Verbrennung? Nicht unter fließendes Wasser halten, sonst kühlt die Person zu stark aus. Ein sauberes, nasses Tuch auflegen. Blasen nicht öffnen.",
+   "bfr": "Beginne innerhalb von 30 Minuten. Späteres Kühlen hilft nicht mehr.",
+   "bua": "Kühle nicht so, wenn mehr als 20 % des Körpers verbrannt sind, bei einem Kind 10 %.",
+   "bx": "Schmuck und lose Kleidung entfernen, aber nichts, was an der Haut klebt. Den übrigen Körper warm halten. Bei schwerer oder großer Verbrennung oder Atemnot {nr} anrufen.",
+   "c1": "Keine Reaktion und keine normale Atmung? Lass jemanden {nr} anrufen und einen AED holen. Telefon auf Lautsprecher.",
+   "c2": "Gib zuerst {n} Beatmungen von je 1 Sekunde. Der Brustkorb muss sich heben.",
+   "mn": "Umschließe Mund und Nase des Babys mit deinem Mund. Kopf gerade halten.",
+   "c3": "Dann 30-mal auf die Mitte des Brustkorbs drücken, {d}, 100–120 pro Minute. 2 Beatmungen geben. Mit 30 zu 2 weitermachen, bis Hilfe übernimmt.",
+   "cm": "{a} cm tief",
+   "der": "ein Drittel der Brustkorbtiefe",
+   "c15": "Nur wer in Kinderreanimation geschult ist, nutzt 15 zu 2.",
+   "a1": "Allein und noch kein Notruf? Erst 1 Minute wiederbeleben, dann {nr} anrufen.",
+   "a5": "Allein und noch kein Notruf? Erst 5 Runden 30 zu 2, dann {nr} anrufen.",
+   "vt": "Beim Baby mit zwei Fingern drücken.",
+   "dt": "Beim Baby mit zwei Daumen drücken, die Hände um den Brustkorb.",
+   "tq": "Hört die Blutung nicht auf? Ein Tourniquet 5–7 cm über der Wunde anlegen, nicht auf Ellbogen oder Knie.",
+   "bel": "In diesem Land gilt: immer {nr} anrufen.",
+   "q1": "Knie dich neben oder unter ein stabiles Möbel, schütze Kopf und Nacken und halte dich fest (Çök-Kapan-Tutun).",
+   "q2": "Bleib weg von Fenstern und Dingen, die umfallen können. Solange es bebt, keine Treppe und keinen Aufzug benutzen.",
+   "g1": "Auf- und abschwellender Ton, 1 Minute: Gefahr. Geh hinein, schließ Fenster und Türen und hör Radio.",
+   "v1": "Gleichbleibender Ton, 1 Minute: Entwarnung.",
+   "v3": "Gleichbleibender Ton, 3 Minuten: herannahende Gefahr. Radio oder TV einschalten.",
+   "wa": "Wasseralarm unterhalb von Stauanlagen: gefährdetes Gebiet sofort verlassen.",
+   "p1": "Auf- und abschwellender Ton, 3 Minuten: Alarm. Such einen sicheren Ort oder Schutzraum auf und folge Alert RCB und Radio.",
+   "p2": "Gleichbleibender Ton, 3 Minuten: Alarm aufgehoben.",
+   "t1": "Gleichbleibender Ton, 3 Minuten (gelb): Luftangriff möglich. Geh nach Hause und bereite dich vor.",
+   "t2": "Auf- und abschwellender Ton, 3 Minuten (rot): Gefahr eines Luftangriffs. Geh sofort in den Schutzraum.",
+   "t3": "Unterbrochener Ton, 3 Minuten (schwarz): chemische, biologische oder nukleare Gefahr. Geh hinein oder in den Schutzraum und schließ alles."
+  },
+  "fr": {
+   "ok": "{l} : vérifié avec une source de ce pays",
+   "niet": "{l} : pas encore vérifié. Ceci est la consigne néerlandaise.",
+   "min": "au moins {a} minutes",
+   "pref": "au moins {a}, idéalement {b} minutes",
+   "duur": "{a} minutes",
+   "bk": "Refroidissez tout de suite à l'eau courante fraîche ou tiède, jamais avec de la glace : {m}.",
+   "bde": "Ne refroidissez que les petites brûlures, à l'eau courante fraîche, jamais avec de la glace. Cela soulage la douleur.",
+   "bkoud": "Brûlure étendue ? Il y a un risque d'hypothermie. Arrêtez de refroidir si la personne a froid.",
+   "btr": "Brûlure étendue ? Ne la passez pas sous l'eau courante, car la personne perd trop de chaleur. Posez un linge propre et mouillé. Ne percez pas les cloques.",
+   "bfr": "Commencez dans les 30 minutes. Plus tard, cela ne sert plus.",
+   "bua": "Ne refroidissez pas ainsi si la brûlure dépasse 20 % du corps, ou 10 % chez l'enfant.",
+   "bx": "Retirez les bijoux et les vêtements amples, mais pas ce qui colle à la peau. Gardez le reste du corps au chaud. Appelez le {nr} en cas de brûlure grave ou étendue ou de gêne respiratoire.",
+   "c1": "Pas de réaction ni de respiration normale ? Faites appeler le {nr} et chercher un DAE. Mettez le téléphone sur haut-parleur.",
+   "c2": "Donnez d'abord {n} insufflations d'1 seconde. La poitrine doit se soulever.",
+   "mn": "Couvrez la bouche et le nez du bébé avec votre bouche. Gardez la tête droite.",
+   "c3": "Appuyez ensuite 30 fois au centre de la poitrine, {d}, 100–120 par minute. Donnez 2 insufflations. Continuez à 30 pour 2 jusqu'à la relève.",
+   "cm": "{a} cm de profondeur",
+   "der": "un tiers de l'épaisseur de la poitrine",
+   "c15": "Seules les personnes formées à la réanimation de l'enfant utilisent 15 pour 2.",
+   "a1": "Seul et personne n'a appelé ? Réanimez d'abord 1 minute, puis appelez le {nr}.",
+   "a5": "Seul et personne n'a appelé ? Faites d'abord 5 cycles de 30 pour 2, puis appelez le {nr}.",
+   "vt": "Chez un bébé, appuyez avec deux doigts.",
+   "dt": "Chez un bébé, appuyez avec les deux pouces, les mains autour de la poitrine.",
+   "tq": "Le saignement ne s'arrête pas ? Posez un garrot 5–7 cm au-dessus de la plaie, pas sur le coude ni le genou.",
+   "bel": "Dans ce pays : appelez toujours le {nr}.",
+   "q1": "Baissez-vous à côté ou sous un meuble solide, protégez tête et nuque et agrippez-vous (Çök-Kapan-Tutun).",
+   "q2": "Éloignez-vous des fenêtres et de ce qui peut tomber. N'utilisez ni escalier ni ascenseur pendant les secousses.",
+   "g1": "Son modulé pendant 1 minute : danger. Rentrez, fermez portes et fenêtres et écoutez la radio.",
+   "v1": "Son continu pendant 1 minute : fin du danger.",
+   "v3": "Son continu pendant 3 minutes : un danger approche. Allumez la radio ou la télévision.",
+   "wa": "Alarme eau près des barrages : quittez immédiatement la zone dangereuse.",
+   "p1": "Son modulé pendant 3 minutes : alerte. Trouvez un lieu sûr ou un abri et suivez Alert RCB et la radio.",
+   "p2": "Son continu pendant 3 minutes : fin de l'alerte.",
+   "t1": "Son continu pendant 3 minutes (jaune) : attaque aérienne possible. Rentrez chez vous et préparez-vous.",
+   "t2": "Son modulé pendant 3 minutes (rouge) : danger d'attaque aérienne. Allez immédiatement à l'abri.",
+   "t3": "Son intermittent pendant 3 minutes (noir) : danger chimique, biologique ou nucléaire. Rentrez ou allez à l'abri et fermez tout."
+  },
+  "es": {
+   "ok": "{l}: comprobado con una fuente de este país",
+   "niet": "{l}: aún sin comprobar. Esta es la directriz neerlandesa.",
+   "min": "al menos {a} minutos",
+   "pref": "al menos {a}, mejor {b} minutos",
+   "duur": "{a} minutos",
+   "bk": "Enfría enseguida con agua corriente fresca o templada, nunca con hielo: {m}.",
+   "bde": "Enfría solo las quemaduras pequeñas, con agua corriente fresca, nunca con hielo. Alivia el dolor.",
+   "bkoud": "¿Quemadura extensa? Hay riesgo de hipotermia. Deja de enfriar si la persona tiene frío.",
+   "btr": "¿Quemadura extensa? No la pongas bajo el agua corriente, porque la persona pierde demasiado calor. Cúbrela con un paño limpio y mojado. No revientes las ampollas.",
+   "bfr": "Empieza en los primeros 30 minutos. Después ya no ayuda.",
+   "bua": "No enfríes así si la quemadura supera el 20 % del cuerpo, o el 10 % en un niño.",
+   "bx": "Quita las joyas y la ropa suelta, pero no lo que esté pegado a la piel. Mantén caliente el resto del cuerpo. Llama al {nr} si la quemadura es grave o extensa o hay dificultad para respirar.",
+   "c1": "¿No reacciona ni respira con normalidad? Pide que alguien llame al {nr} y traiga un DEA. Pon el teléfono en altavoz.",
+   "c2": "Da primero {n} insuflaciones de 1 segundo. El pecho debe elevarse.",
+   "mn": "Cubre con tu boca la boca y la nariz del bebé. Mantén la cabeza recta.",
+   "c3": "Después comprime 30 veces en el centro del pecho, {d}, 100–120 por minuto. Da 2 insuflaciones. Sigue con 30 a 2 hasta que llegue ayuda.",
+   "cm": "{a} cm de profundidad",
+   "der": "un tercio de la profundidad del pecho",
+   "c15": "Solo quien tenga formación en RCP infantil usa 15 a 2.",
+   "a1": "¿Estás solo y nadie ha llamado? Haz RCP 1 minuto y luego llama al {nr}.",
+   "a5": "¿Estás solo y nadie ha llamado? Haz 5 ciclos de 30 a 2 y luego llama al {nr}.",
+   "vt": "En un bebé, comprime con dos dedos.",
+   "dt": "En un bebé, comprime con los dos pulgares, con las manos alrededor del pecho.",
+   "tq": "¿No para la hemorragia? Pon un torniquete 5–7 cm por encima de la herida, no en el codo ni la rodilla.",
+   "bel": "En este país: llama siempre al {nr}.",
+   "q1": "Agáchate junto a un mueble firme o debajo, cúbrete la cabeza y el cuello y agárrate (Çök-Kapan-Tutun).",
+   "q2": "Aléjate de ventanas y objetos que puedan caer. No uses escaleras ni ascensor mientras tiemble.",
+   "g1": "Tono ondulante de 1 minuto: peligro. Entra, cierra ventanas y puertas y escucha la radio.",
+   "v1": "Tono continuo de 1 minuto: ha pasado el peligro.",
+   "v3": "Tono continuo de 3 minutos: se acerca un peligro. Enciende la radio o la televisión.",
+   "wa": "Alarma de agua cerca de presas: abandona de inmediato la zona de peligro.",
+   "p1": "Tono ondulante de 3 minutos: alarma. Busca un lugar seguro o refugio y sigue Alert RCB y la radio.",
+   "p2": "Tono continuo de 3 minutos: fin de la alarma.",
+   "t1": "Tono continuo de 3 minutos (amarillo): posible ataque aéreo. Ve a casa y prepárate.",
+   "t2": "Tono ondulante de 3 minutos (rojo): peligro de ataque aéreo. Ve de inmediato al refugio.",
+   "t3": "Tono intermitente de 3 minutos (negro): peligro químico, biológico o nuclear. Entra o ve al refugio y ciérralo todo."
+  },
+  "pl": {
+   "ok": "{l}: sprawdzone ze źródłem z tego kraju",
+   "niet": "{l}: jeszcze niesprawdzone. To wytyczne holenderskie.",
+   "min": "co najmniej {a} minut",
+   "pref": "co najmniej {a}, najlepiej {b} minut",
+   "duur": "{a} minut",
+   "bk": "Od razu chłodź chłodną lub letnią bieżącą wodą, nigdy lodem: {m}.",
+   "bde": "Chłodź tylko małe oparzenia, chłodną bieżącą wodą, nigdy lodem. To łagodzi ból.",
+   "bkoud": "Rozległe oparzenie? Grozi wychłodzenie. Przestań chłodzić, gdy osobie robi się zimno.",
+   "btr": "Rozległe oparzenie? Nie trzymaj go pod bieżącą wodą, bo osoba za bardzo się wychłodzi. Przykryj je czystą, mokrą tkaniną. Nie przebijaj pęcherzy.",
+   "bfr": "Zacznij w ciągu 30 minut. Późniejsze chłodzenie już nie pomaga.",
+   "bua": "Nie chłodź w ten sposób, jeśli oparzenie zajmuje ponad 20% ciała, a u dziecka 10%.",
+   "bx": "Zdejmij biżuterię i luźne ubranie, ale nie to, co przywarło do skóry. Resztę ciała utrzymuj w cieple. Przy ciężkim lub rozległym oparzeniu albo duszności dzwoń pod {nr}.",
+   "c1": "Brak reakcji i prawidłowego oddechu? Poproś kogoś, by zadzwonił pod {nr} i przyniósł AED. Włącz głośnik w telefonie.",
+   "c2": "Najpierw wykonaj oddechy ratownicze po 1 sekundzie, w liczbie: {n}. Klatka piersiowa musi się unieść.",
+   "mn": "Obejmij ustami usta i nos niemowlęcia. Trzymaj głowę prosto.",
+   "c3": "Potem uciśnij 30 razy środek klatki piersiowej, {d}, 100–120 na minutę. Wykonaj 2 oddechy. Kontynuuj 30 do 2, aż pomoc przejmie działania.",
+   "cm": "na głębokość {a} cm",
+   "der": "na jedną trzecią głębokości klatki",
+   "c15": "Tylko osoby przeszkolone w resuscytacji dzieci stosują 15 do 2.",
+   "a1": "Jesteś sam i nikt nie zadzwonił? Prowadź resuscytację przez 1 minutę, potem dzwoń pod {nr}.",
+   "a5": "Jesteś sam i nikt nie zadzwonił? Wykonaj 5 cykli 30 do 2, potem dzwoń pod {nr}.",
+   "vt": "U niemowlęcia uciskaj dwoma palcami.",
+   "dt": "U niemowlęcia uciskaj dwoma kciukami, obejmując dłońmi klatkę piersiową.",
+   "tq": "Krwawienie nie ustaje? Załóż opaskę uciskową 5–7 cm powyżej rany, nie na łokieć ani kolano.",
+   "bel": "W tym kraju: zawsze dzwoń pod {nr}.",
+   "q1": "Kucnij obok solidnego mebla lub pod nim, osłoń głowę i kark i trzymaj się (Çök-Kapan-Tutun).",
+   "q2": "Trzymaj się z dala od okien i rzeczy, które mogą się przewrócić. W czasie wstrząsów nie używaj schodów ani windy.",
+   "g1": "Dźwięk modulowany przez 1 minutę: niebezpieczeństwo. Wejdź do środka, zamknij okna i drzwi, słuchaj radia.",
+   "v1": "Dźwięk ciągły przez 1 minutę: niebezpieczeństwo minęło.",
+   "v3": "Dźwięk ciągły przez 3 minuty: zbliża się zagrożenie. Włącz radio lub telewizor.",
+   "wa": "Alarm wodny przy zaporach: natychmiast opuść zagrożony teren.",
+   "p1": "Dźwięk modulowany przez 3 minuty: alarm. Udaj się w bezpieczne miejsce lub do schronu, śledź Alert RCB i radio.",
+   "p2": "Dźwięk ciągły przez 3 minuty: odwołanie alarmu.",
+   "t1": "Dźwięk ciągły przez 3 minuty (żółty): możliwy atak z powietrza. Idź do domu i przygotuj się.",
+   "t2": "Dźwięk modulowany przez 3 minuty (czerwony): zagrożenie atakiem z powietrza. Natychmiast idź do schronu.",
+   "t3": "Dźwięk przerywany przez 3 minuty (czarny): zagrożenie chemiczne, biologiczne lub jądrowe. Wejdź do budynku lub schronu i wszystko zamknij."
+  },
+  "uk": {
+   "ok": "{l}: перевірено за джерелом із цієї країни",
+   "niet": "{l}: ще не перевірено. Це нідерландська рекомендація.",
+   "min": "щонайменше {a} хвилин",
+   "pref": "щонайменше {a}, а краще {b} хвилин",
+   "duur": "{a} хвилин",
+   "bk": "Одразу охолоджуйте прохолодною або ледь теплою проточною водою, ніколи не льодом: {m}.",
+   "bde": "Охолоджуйте лише невеликі опіки прохолодною проточною водою, ніколи не льодом. Це зменшує біль.",
+   "bkoud": "Великий опік? Є ризик переохолодження. Припиніть охолодження, якщо людині стає холодно.",
+   "btr": "Великий опік? Не тримайте його під проточною водою, бо людина надто охолоне. Накрийте чистою вологою тканиною. Не проколюйте пухирі.",
+   "bfr": "Почніть протягом 30 хвилин. Пізніше охолодження вже не допомагає.",
+   "bua": "Не охолоджуйте так, якщо опік займає понад 20% тіла, а в дитини 10%.",
+   "bx": "Зніміть прикраси та вільний одяг, але не те, що прилипло до шкіри. Решту тіла тримайте в теплі. При тяжкому чи великому опіку або задишці телефонуйте {nr}.",
+   "c1": "Немає реакції та нормального дихання? Нехай хтось зателефонує {nr} і принесе АЗД. Увімкніть гучний зв’язок.",
+   "c2": "Спершу зробіть штучні вдихи по 1 секунді, кількість: {n}. Грудна клітка має підніматися.",
+   "mn": "Охопіть ротом рот і ніс немовляти. Тримайте голову рівно.",
+   "c3": "Потім 30 разів натисніть на середину грудної клітки, {d}, 100–120 за хвилину. Зробіть 2 вдихи. Продовжуйте 30 до 2, доки не прибуде допомога.",
+   "cm": "на глибину {a} см",
+   "der": "на третину глибини грудної клітки",
+   "c15": "Співвідношення 15 до 2 застосовують лише ті, хто пройшов навчання з реанімації дітей.",
+   "a1": "Ви самі й ніхто ще не телефонував? Спершу 1 хвилину реанімації, потім телефонуйте {nr}.",
+   "a5": "Ви самі й ніхто ще не телефонував? Спершу 5 циклів 30 до 2, потім телефонуйте {nr}.",
+   "vt": "Немовляті натискайте двома пальцями.",
+   "dt": "Немовляті натискайте двома великими пальцями, охопивши грудну клітку руками.",
+   "tq": "Кровотеча не зупиняється? Накладіть джгут на 5–7 см вище рани, не на лікоть чи коліно.",
+   "bel": "У цій країні: завжди телефонуйте {nr}.",
+   "q1": "Присядьте біля міцних меблів або під ними, захистіть голову й шию та тримайтеся (Çök-Kapan-Tutun).",
+   "q2": "Тримайтеся подалі від вікон і речей, що можуть упасти. Під час поштовхів не користуйтеся сходами й ліфтом.",
+   "g1": "Хвилеподібний звук 1 хвилину: небезпека. Зайдіть у приміщення, зачиніть вікна й двері, слухайте радіо.",
+   "v1": "Рівний звук 1 хвилину: небезпека минула.",
+   "v3": "Рівний звук 3 хвилини: наближається небезпека. Увімкніть радіо або телевізор.",
+   "wa": "Водна тривога біля гребель: негайно залиште небезпечну зону.",
+   "p1": "Хвилеподібний звук 3 хвилини: тривога. Знайдіть безпечне місце або укриття, стежте за Alert RCB і радіо.",
+   "p2": "Рівний звук 3 хвилини: відбій тривоги.",
+   "t1": "Рівний звук 3 хвилини (жовтий): можлива повітряна атака. Ідіть додому й підготуйтеся.",
+   "t2": "Хвилеподібний звук 3 хвилини (червоний): загроза повітряної атаки. Негайно йдіть в укриття.",
+   "t3": "Переривчастий звук 3 хвилини (чорний): хімічна, біологічна або ядерна небезпека. Зайдіть у приміщення чи укриття й усе зачиніть."
+  },
+  "tr": {
+   "ok": "{l}: bu ülkeden bir kaynakla kontrol edildi",
+   "niet": "{l}: henüz kontrol edilmedi. Bu, Hollanda kuralıdır.",
+   "min": "en az {a} dakika",
+   "pref": "en az {a}, tercihen {b} dakika",
+   "duur": "{a} dakika",
+   "bk": "Hemen serin veya ılık akan suyla soğutun, asla buzla değil: {m}.",
+   "bde": "Yalnızca küçük yanıkları serin akan suyla soğutun, asla buzla değil. Bu, ağrıyı hafifletir.",
+   "bkoud": "Yanık büyük mü? Vücut ısısı düşebilir. Kişi üşürse soğutmayı bırakın.",
+   "btr": "Yanık büyük mü? Akan su altında tutmayın, kişi çok fazla ısı kaybeder. Üzerine temiz, ıslak bir bez örtün. Su kabarcıklarını patlatmayın.",
+   "bfr": "İlk 30 dakika içinde başlayın. Daha sonra soğutmanın yararı olmaz.",
+   "bua": "Yanık vücudun %20’sinden, çocukta %10’undan büyükse böyle soğutmayın.",
+   "bx": "Takıları ve bol giysileri çıkarın, ama deriye yapışanları çıkarmayın. Vücudun geri kalanını sıcak tutun. Yanık ağır veya büyükse ya da nefes darlığı varsa {nr} numarasını arayın.",
+   "c1": "Tepki ve normal solunum yok mu? Birinden {nr} numarasını aramasını ve OED getirmesini isteyin. Telefonu hoparlöre alın.",
+   "c2": "Önce 1’er saniyelik {n} kurtarıcı soluk verin. Göğüs yükselmelidir.",
+   "mn": "Ağzınızla bebeğin ağzını ve burnunu kapatın. Başı düz tutun.",
+   "c3": "Sonra göğsün ortasına 30 bası yapın, {d}, dakikada 100–120. 2 soluk verin. Yardım gelene kadar 30’a 2 devam edin.",
+   "cm": "{a} cm derinlikte",
+   "der": "göğüs derinliğinin üçte biri kadar",
+   "c15": "Yalnızca çocuklarda canlandırma eğitimi almış kişiler 15’e 2 uygular.",
+   "a1": "Yalnızsanız ve henüz aranmadıysa: önce 1 dakika temel yaşam desteği verin, sonra {nr} numarasını arayın.",
+   "a5": "Yalnızsanız ve henüz aranmadıysa: önce 5 tur 30’a 2 yapın, sonra {nr} numarasını arayın.",
+   "vt": "Bebekte iki parmakla bastırın.",
+   "dt": "Bebekte iki başparmakla bastırın, ellerinizle göğsü kavrayın.",
+   "tq": "Kanama durmuyor mu? Yaranın 5–7 cm üstüne turnike uygulayın, dirseğe veya dize değil.",
+   "bel": "Bu ülkede: her zaman {nr} numarasını arayın.",
+   "q1": "Sağlam bir eşyanın yanında veya altında çökün, başınızı ve ensenizi koruyun, tutunun (Çök-Kapan-Tutun).",
+   "q2": "Pencerelerden ve devrilebilecek eşyalardan uzak durun. Sarsıntı sürerken merdiven ve asansör kullanmayın.",
+   "g1": "1 dakika dalgalı ses: tehlike. İçeri girin, pencere ve kapıları kapatın, radyo dinleyin.",
+   "v1": "1 dakika düz ses: tehlike geçti.",
+   "v3": "3 dakika düz ses: tehlike yaklaşıyor. Radyo veya televizyonu açın.",
+   "wa": "Barajların yakınında su alarmı: tehlikeli bölgeyi hemen terk edin.",
+   "p1": "3 dakika dalgalı ses: alarm. Güvenli bir yer veya sığınak bulun, Alert RCB ve radyoyu izleyin.",
+   "p2": "3 dakika düz ses: alarm sona erdi.",
+   "t1": "3 dakika düz siren (sarı ikaz): hava saldırısı ihtimali. Evinize gidin ve hazırlanın.",
+   "t2": "3 dakika dalgalı siren (kırmızı alarm): hava saldırısı tehlikesi. Hemen sığınağa gidin.",
+   "t3": "3 dakika kesikli siren (siyah alarm): kimyasal, biyolojik veya nükleer tehlike. Kapalı bir yere veya sığınağa girin, her yeri kapatın."
+  }
+ },
+ "land": {
+  "TR": {
+   "10": {
+    "e": [
+     "t1",
+     "t2",
+     "t3"
+    ],
+    "u": "https://www.afad.gov.tr/ikaz-alarm-isaretleri"
+   },
+   "13": {
+    "e": [
+     "q1",
+     "q2"
+    ],
+    "u": "https://usak.meb.gov.tr/www/sss.php"
+   },
+   "15": {
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "17": {
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "min",
+       20
+      ]
+     ],
+     "btr",
+     "bx"
+    ],
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "19": {
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "20": {
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "21": {
+    "e": [
+     "c1",
+     [
+      "c2",
+      2
+     ],
+     [
+      "c3",
+      [
+       "cm",
+       5
+      ]
+     ],
+     "a5"
+    ],
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "22": {
+    "e": [
+     "c1",
+     "mn",
+     [
+      "c2",
+      2
+     ],
+     [
+      "c3",
+      [
+       "cm",
+       4
+      ]
+     ],
+     "vt",
+     "a5"
+    ],
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "25": {
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   },
+   "26": {
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf",
+    "x": [
+     "bel"
+    ]
+   },
+   "28": {
+    "u": "https://ilkyardim.akut.org.tr/wp-content/uploads/2020/09/AKUT-Temel-Ilk-Yardim-Egitim-Kitapcigi.pdf"
+   }
+  },
+  "DE": {
+   "10": {
+    "e": [
+     "g1",
+     "v1"
+    ],
+    "u": "https://de.wikipedia.org/wiki/Zivilschutzsignale"
+   },
+   "15": {
+    "u": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/herz-lungen-wiederbelebung/"
+   },
+   "18": {
+    "e": [
+     "bde",
+     "bkoud",
+     "bx"
+    ],
+    "u": "https://www.rhk.drk.de/leichte-sprache/angebote/erste-hilfe/kleiner-lebensretter/verbrennungen.html"
+   },
+   "21": {
+    "e": [
+     "c1",
+     [
+      "c2",
+      5
+     ],
+     [
+      "c3",
+      [
+       "der"
+      ]
+     ],
+     "a1"
+    ],
+    "u": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/wiederbelebung-bei-kindern-und-saeuglingen/"
+   },
+   "22": {
+    "e": [
+     "c1",
+     "mn",
+     [
+      "c2",
+      5
+     ],
+     [
+      "c3",
+      [
+       "der"
+      ]
+     ],
+     "vt",
+     "a1"
+    ],
+    "u": "https://www.drk.de/hilfe-in-deutschland/erste-hilfe/wiederbelebung-bei-kindern-und-saeuglingen/"
+   }
+  },
+  "BE": {
+   "15": {
+    "u": "https://www.rodekruis.be/nieuws-kalender/nieuws/van-verslikking-tot-vuurwerkletsel-zo-help-je-tijdens-de-feestdagen/"
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "pref",
+       10,
+       20
+      ]
+     ],
+     "bx"
+    ],
+    "u": "https://www.rodekruis.be/nieuws-kalender/nieuws/van-verslikking-tot-vuurwerkletsel-zo-help-je-tijdens-de-feestdagen/"
+   },
+   "19": {
+    "u": "https://www.rodekruis.be/nieuws-kalender/nieuws/van-verslikking-tot-vuurwerkletsel-zo-help-je-tijdens-de-feestdagen/"
+   }
+  },
+  "FR": {
+   "15": {
+    "u": "https://www.maif.fr/files/live/sites/maif-fr/files/pdf/conseils-prevention/les-premiers-secours/depliant-formation.pdf"
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "pref",
+       10,
+       20
+      ]
+     ],
+     "bfr",
+     "bx"
+    ],
+    "u": "https://www.croix-rouge.fr/les-gestes-de-premiers-secours/que-faire-en-cas-de-brulure"
+   }
+  },
+  "ES": {
+   "17": {
+    "u": "https://www.cruzroja.es/prevencion/descargas/hogar/Folletoaccidentes2015_Castellano.pdf"
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "duur",
+       "10–15"
+      ]
+     ],
+     "bx"
+    ],
+    "u": "https://www.cruzroja.es/guiaprevencionNew/primeros-auxilios.html"
+   },
+   "19": {
+    "u": "https://www2.cruzroja.es/fr/-/cruz-roja-fomenta-el-aprendizaje-de-primeros-auxilios-en-el-c3-a1mbito-escolar"
+   }
+  },
+  "PL": {
+   "10": {
+    "e": [
+     "p1",
+     "p2"
+    ],
+    "u": "https://www.gov.pl/web/mswia/alarmowanie-i-ostrzeganie"
+   },
+   "15": {
+    "u": "https://www.gov.pl/attachment/eda7bd16-1b69-4e4a-bd1f-b4430bd45bd3"
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "duur",
+       20
+      ]
+     ],
+     "bx"
+    ],
+    "u": "https://medykszkolenia.pl/darmowy-test-z-pierwszej-pomocy-online/"
+   },
+   "21": {
+    "e": [
+     "c1",
+     [
+      "c2",
+      5
+     ],
+     [
+      "c3",
+      [
+       "cm",
+       5
+      ]
+     ],
+     "c15",
+     "a1"
+    ],
+    "u": "https://help-med.com.pl/rko-u-dzieci-i-niemowlat/"
+   },
+   "22": {
+    "e": [
+     "c1",
+     "mn",
+     [
+      "c2",
+      5
+     ],
+     [
+      "c3",
+      [
+       "cm",
+       4
+      ]
+     ],
+     "c15",
+     "a1"
+    ],
+    "u": "https://help-med.com.pl/rko-u-dzieci-i-niemowlat/"
+   }
+  },
+  "UA": {
+   "10": {
+    "e": [
+     "@schuil"
+    ],
+    "u": "https://vin.gov.ua/news/ostanni-novyny/51178-dii-naselennia-pid-chas-opovishchennia-syhnalu-uvaha-vsim-povitriana-tryvoha"
+   },
+   "15": {
+    "u": "https://moz.gov.ua/uploads/8/40955-dn_441_09032022_dod1.pdf"
+   },
+   "17": {
+    "u": "https://zakon.rada.gov.ua/go/z0356-22",
+    "x": [
+     "tq"
+    ]
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "min",
+       20
+      ]
+     ],
+     "bua",
+     "bx"
+    ],
+    "u": "https://zakon.rada.gov.ua/go/z0356-22"
+   }
+  },
+  "GB": {
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "duur",
+       20
+      ]
+     ],
+     "bx"
+    ],
+    "u": "https://www.nhs.uk/conditions/burns-and-scalds/treatment/"
+   },
+   "19": {
+    "u": "https://www.nhs.uk/conditions/first-aid"
+   },
+   "21": {
+    "e": [
+     "c1",
+     [
+      "c2",
+      5
+     ],
+     [
+      "c3",
+      [
+       "der"
+      ]
+     ],
+     "c15"
+    ],
+    "u": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines"
+   },
+   "22": {
+    "e": [
+     "c1",
+     "mn",
+     [
+      "c2",
+      5
+     ],
+     [
+      "c3",
+      [
+       "der"
+      ]
+     ],
+     "dt",
+     "c15"
+    ],
+    "u": "https://www.resus.org.uk/professional-library/2025-resuscitation-guidelines/paediatric-basic-life-support-guidelines"
+   },
+   "24": {
+    "u": "https://www.nwas.nhs.uk/content/uploads/2019/04/nwas-first-aid-facts-a5-leaflet.pdf"
+   }
+  },
+  "AT": {
+   "10": {
+    "e": [
+     "v3",
+     "g1",
+     "v1"
+    ],
+    "u": "https://www.news.at/buergerservice/sirenenalarm"
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "duur",
+       10
+      ]
+     ],
+     "bkoud",
+     "bx"
+    ],
+    "u": "https://www.ots.at/presseaussendung/OTS_20210602_OTS0033/rotes-kreuz-erste-hilfe-bei-grillunfaellen"
+   }
+  },
+  "CH": {
+   "10": {
+    "e": [
+     "g1",
+     "wa"
+    ],
+    "u": "https://www.ch.ch/en/safety-and-justice/emergencies-and-danger"
+   },
+   "15": {
+    "u": "https://www.bern.ch/politik-und-verwaltung/stadtverwaltung/sue/schutz-und-rettung-bern/dokumente-bls-aed-weiterbildungen/downloads/01sanitatspolizei-bern-scipt-21.pdf/@@download/file/01Sanit%C3%A4tspolizei_Bern_Scipt_21.pdf"
+   },
+   "18": {
+    "e": [
+     [
+      "bk",
+      [
+       "min",
+       15
+      ]
+     ],
+     "bx"
+    ],
+    "u": "https://physik.unibas.ch/fileadmin/user_upload/physics/07_Department/03_Safetey_Emergency/Brochure_erste-hilfe.pdf"
+   }
+  }
+ }
+}

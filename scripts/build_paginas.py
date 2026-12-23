@@ -2,6 +2,7 @@
 Pas je Nederlandse tekst aan, dan meldt dit script welke vertaling ontbreekt."""
 import json, re
 from pathlib import Path
+from kaarten import K, kaarten
 from pagina import BLOK, pak_in, pak_uit
 ROOT = Path(__file__).resolve().parents[1]
 TALEN = {'nl':'Nederlands','en':'English','de':'Deutsch','fr':'Français','es':'Español','pl':'Polski','uk':'Українська','tr':'Türkçe'}
@@ -25,7 +26,7 @@ def landpaneel(s, c):
     # Landkeuze staat los van de taal: de nummers en regels horen bij het land.
     oms = re.sub(r'<[^>]+>', '', re.search(r'</h1><p>(.*?)</p>', s, re.S)[1]).replace('"', '&quot;')
     s = re.sub(r'(<meta name="description"[^>]*>)?<title>', lambda m: f'<meta name="description" content="{oms}"><title>', s, count=1)
-    data = {'taal': c, 'land': LANDEN['land'], 'namen': LANDEN['namen'][c], 't': LANDEN['t'][c]}
+    data = {'taal': c, 'land': LANDEN['land'], 'namen': LANDEN['namen'][c], 't': LANDEN['t'][c], 'kaart': kaarten(c), 'ok': K['tekst'][c]['ok'], 'niet': K['tekst'][c]['niet']}
     t = LANDEN['t'][c]
     opt = ''.join(f'<option value="{k}">{v}</option>' for k, v in LANDEN['namen'][c].items())+f'<option value="XX">{t["ander"]}</option>'
     s = re.sub(r'<!--land-->.*?<!--/land-->', lambda m: f'<!--land--><section id="land" class="panel"><label for="landkeus"><b>📍 {t["kies"]}</b></label><select id="landkeus">{opt}</select><div id="landinfo"></div></section><br><!--/land-->', s, flags=re.S)

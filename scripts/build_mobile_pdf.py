@@ -84,13 +84,14 @@ def tekening(svgs):
 def after(id):
     return doc.get_element_by_id(id).getnext()
 p('NOODKOMPAS','title')
-p('Offline noodgids • Nederland • 1.6.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.6.0','source')
+p('Offline noodgids • Nederland • 1.7.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.7.0','source')
 if NL: p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
 else:
     p('<b>'+safe(doc.xpath('//*[contains(@class,"vertaalnoot")]')[0].text_content())+'</b>')
     p(safe(doc.get_element_by_id('offline-status').text_content()))
 p(rich(doc.xpath('//main/div[@class="alert"]')[0]),'alert')
 import json
+from kaarten import kaarten
 LD=json.loads((ROOT/'vertaling/landen.json').read_text(encoding='utf-8'));LT=LD['t'][TAAL]
 p('<b>'+escape(LT['pdf'])+'</b>')
 for metric in doc.xpath('//main/div[@class="metrics nlr"]/div'):
@@ -153,9 +154,13 @@ for c,d in LD['land'].items():
         if k in d: p(escape(LT[k])+': <b>'+escape(' · '.join((a+' '+b).strip() for a,b,_ in d[k]))+'</b>')
     p(escape(LT['alert'])+': '+escape(d['alert']))
     p(escape(LT['water'])+': '+escape(f"{d['water']} {LT['dag']}"+(f" (× {d['dagen']})" if 'dagen' in d else '') if d['water'] else LT['geenwater']))
+    for i,k in kaarten(TAAL).get(c,{}).items():
+        if 'e' in k or 'x' in k: p('<b>'+safe(doc.xpath('//article')[int(i)].xpath('./h3')[0].text_content())+'</b>')
+        for t in k.get('e',[])+k.get('x',[]): p('• '+escape(t))
+        if 'e' in k or 'x' in k: p(f'<link href="{escape(k["u"])}">{escape(k["u"].split("/")[2])}</link>','source')
     if d.get('schuil'): p('<b>'+escape(LT['schuil'])+'</b>')
     for u in (d['site'],d['zorg']): p(f'<link href="{u}">{u}</link>','source')
-    story[start:]=[KeepTogether(story[start:])]
+    story[start:start+3]=[KeepTogether(story[start:start+3])]
 p(escape(LT['onbekend']));p(escape(LT['sirene']));p(escape(LT['noot']))
 def footer(c,d):
     w,h=A5

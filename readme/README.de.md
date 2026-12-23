@@ -8,7 +8,7 @@ Ein Offline-Notfallratgeber für die Niederlande. Er läuft von einem USB-Stick 
 
 ## Inhalt
 
-- Wähle dein Land unabhängig von der Sprache: Notrufnummern, medizinische Hilfe, Gas, Strom und Warnungen für 11 Länder. Die Situations- und Erste-Hilfe-Karten selbst folgen niederländischen Richtlinien.
+- Wähle dein Land unabhängig von der Sprache: Notrufnummern, medizinische Hilfe, Gas, Strom und Warnungen für 11 Länder. Karten mit ✓ folgen der Richtlinie des Landes; Karten mit ⚠ sind noch nicht geprüft und folgen der niederländischen.
 - 15 Notfallkarten und 15 Erste-Hilfe-Karten mit Zeichnungen.
 - Vorratsrechner für 72 Stunden, Checkliste und Notfallplan.
 - `KAART.html`: Karte der Niederlande mit deiner GPS-Position.

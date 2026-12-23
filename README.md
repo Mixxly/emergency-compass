@@ -19,7 +19,7 @@ Een meertalig, lokaal te gebruiken noodpakket. De kern is één HTML-bestand die
 
 ## Wat kun je ermee?
 
-- Landkeuze, los van je taal: noodnummers, zorg, gas, stroom en waarschuwingen voor Nederland, Turkije, Duitsland, België, Frankrijk, Spanje, Polen, Oekraïne, het Verenigd Koninkrijk, Oostenrijk en Zwitserland. De situatie- en EHBO-kaarten zelf volgen Nederlandse richtlijnen.
+- Landkeuze, los van je taal: noodnummers, zorg, gas, stroom en waarschuwingen voor Nederland, Turkije, Duitsland, België, Frankrijk, Spanje, Polen, Oekraïne, het Verenigd Koninkrijk, Oostenrijk en Zwitserland. Kaarten met ✓ volgen de richtlijn van dat land; kaarten met ⚠ zijn nog niet gecontroleerd en volgen de Nederlandse.
 - 15 korte noodkaarten, van stroomuitval, koolmonoxide en brand tot hitte, storm, sirene, evacuatie en 112 onbereikbaar.
 - 15 EHBO-kaarten met eigen tekeningen, onder andere voor reanimatie, verslikking, beroerte, hartinfarct en vergiftiging.
 - Alle regionale rampenzenders met FM-frequentie.
@@ -85,6 +85,8 @@ Alleen de eigen code en documentatie vallen onder de MIT-licentie. De kaart van 
 Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scripts/build_paginas.py`, `python3 scripts/build_hulp.py`, `python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr` en altijd als laatste `python3 scripts/build_versie.py`. Verhoog bij een nieuwe uitgave het versienummer in `START.html`, `offline-worker.js` en de tests; daardoor zien gebruikers de update.
 
 ## Versie
+
+1.7.0 — 23 december 2026. Eigen nood- en EHBO-kaarten per land. Per kaart staat erbij of die met een bron uit dat land is gecontroleerd.
 
 1.6.0 — 23 december 2026. Kies je land: noodnummers, zorg en waarschuwingen voor elf landen, los van de taal. Sitemap voor zoekmachines.
 

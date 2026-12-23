@@ -8,7 +8,7 @@ Hollanda için internetsiz çalışan bir acil durum rehberi. USB bellekten veya
 
 ## İçindekiler
 
-- Ülkenizi dilden bağımsız seçin: 11 ülke için acil numaralar, sağlık hizmetleri, gaz, elektrik ve uyarılar. Durum ve ilk yardım kartlarının kendisi Hollanda kurallarına dayanır.
+- Ülkenizi dilden bağımsız seçin: 11 ülke için acil numaralar, sağlık hizmetleri, gaz, elektrik ve uyarılar. ✓ işaretli kartlar o ülkenin kurallarına uyar; ⚠ işaretli kartlar henüz kontrol edilmedi ve Hollanda kurallarına dayanır.
 - Çizimli 15 acil durum kartı ve 15 ilk yardım kartı.
 - 72 saatlik stok hesaplayıcı, kontrol listesi ve acil durum planı.
 - `KAART.html`: GPS konumunuzla Hollanda haritası.

@@ -8,7 +8,7 @@ Una guía de emergencia sin conexión para los Países Bajos. Funciona desde una
 
 ## Contenido
 
-- Elige tu país, aparte del idioma: números de emergencia, atención médica, gas, electricidad y avisos para 11 países. Las fichas de situaciones y primeros auxilios siguen las directrices neerlandesas.
+- Elige tu país, aparte del idioma: números de emergencia, atención médica, gas, electricidad y avisos para 11 países. Las fichas ✓ siguen la directriz de ese país; las fichas ⚠ aún no se han comprobado y siguen la neerlandesa.
 - 15 fichas de emergencia y 15 de primeros auxilios con dibujos.
 - Calculadora de reservas para 72 horas, lista de comprobación y plan de emergencia.
 - `KAART.html`: mapa de los Países Bajos con tu posición GPS.

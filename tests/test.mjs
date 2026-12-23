@@ -17,7 +17,7 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/noodkompas/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.6.0"));
+assert.ok(h.includes("noodkompas-offline-1.7.0"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls.map("));
@@ -42,4 +42,5 @@ const vj=JSON.parse(lees('versie.json'));assert.ok(h.includes("VERSIE='"+vj.vers
 assert.equal((h.match(/class="tek"/g)||[]).length,13);assert.equal((h.match(/<tr>/g)||[]).length,13);assert.ok(lees('hulp/kluis.js').includes('iterations:600000'));
 const LL=JSON.parse(lees('vertaling/landen.json'));for(const c of Object.keys(LL.t)){assert.equal(Object.values(LL.t[c]).filter(Boolean).length,22);const x=lees(c==='nl'?'START.html':'START.'+c+'.html');assert.ok(x.includes('id="landkeus"')&&x.includes(LL.t[c].noot));for(const k in LL.land)assert.ok(x.includes('<option value="'+k+'">'+LL.namen[c][k]))}
 assert.equal((lees('sitemap.xml').match(/<url>/g)||[]).length,9);
+const KK=JSON.parse(lees('vertaling/kaarten.json'));for(const c of Object.keys(LL.t))assert.equal(Object.keys(KK.tekst[c]).length,Object.keys(KK.tekst.nl).length);for(const [c,ks] of Object.entries(KK.land)){assert.ok(LL.land[c]);for(const [i,k] of Object.entries(ks))assert.ok(+i<30&&/^https:/.test(k.u),c+i)}
 console.log('All dashboard tests passed.');

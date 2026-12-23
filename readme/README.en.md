@@ -8,7 +8,7 @@ An offline emergency guide for the Netherlands. It runs from a USB stick or phon
 
 ## What is in it
 
-- Choose your country, separately from your language: emergency numbers, medical care, gas, power and warnings for 11 countries. The situation and first-aid cards themselves follow Dutch guidelines.
+- Choose your country, separately from your language: emergency numbers, medical care, gas, power and warnings for 11 countries. Cards marked ✓ follow the guideline of that country; cards marked ⚠ are not checked yet and follow the Dutch one.
 - 15 emergency cards and 15 first-aid cards with drawings.
 - 72-hour supply calculator, checklist and emergency plan.
 - `KAART.html`: map of the Netherlands with your GPS position.

@@ -8,7 +8,7 @@ Poradnik na wypadek sytuacji kryzysowych w Holandii, działający bez internetu.
 
 ## Zawartość
 
-- Wybierz kraj niezależnie od języka: numery alarmowe, opieka medyczna, gaz, prąd i ostrzeżenia dla 11 krajów. Same karty sytuacji i pierwszej pomocy opierają się na wytycznych holenderskich.
+- Wybierz kraj niezależnie od języka: numery alarmowe, opieka medyczna, gaz, prąd i ostrzeżenia dla 11 krajów. Karty z ✓ są zgodne z wytycznymi danego kraju; karty z ⚠ nie są jeszcze sprawdzone i podają wytyczne holenderskie.
 - 15 kart kryzysowych i 15 kart pierwszej pomocy z rysunkami.
 - Kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny.
 - `KAART.html`: mapa Holandii z twoją pozycją GPS.
