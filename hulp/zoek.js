@@ -19,6 +19,7 @@ async function toon(){if(!hier)return;const l=$('land').value,d=await laad(l);
   x[6]?maak('p',{className:'status'},'🚑 SEH / ER'):null,
   maak('p',{className:'tools'},x[5]?maak('a',{className:'button',href:'tel:'+x[5].replace(/[^\d+]/g,'')},'☎ '+x[5]):null,maak('a',{className:'button',href:'geo:'+la+','+lo+'?q='+la+','+lo},T(8)),l==='NL'?maak('a',{className:'button',href:'KAART.html#'+taal+','+la+','+lo},K(6)):null))}))}
 $('plaats').addEventListener('input',suggestie);
+try{const l=localStorage.getItem('noodkompas-land');if(LAND[l])$('land').value=l}catch{}
 $('land').addEventListener('change',()=>{hier=null;$('uit').replaceChildren();suggestie()});
 document.querySelectorAll('[name=soort]').forEach(e=>e.addEventListener('change',()=>{soort=+e.value;toon()}));
 $('gps').addEventListener('click',()=>{const nee=()=>{$('melding').textContent=T(9)};if(!navigator.geolocation)return nee();navigator.geolocation.getCurrentPosition(p=>{hier=[p.coords.latitude,p.coords.longitude];$('melding').textContent='';toon()},nee,{enableHighAccuracy:true,timeout:30000,maximumAge:60000})});

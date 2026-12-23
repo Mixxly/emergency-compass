@@ -4,12 +4,19 @@
 
 Una guía de emergencia sin conexión para los Países Bajos. Funciona desde una memoria USB o un teléfono, sin cuenta, rastreadores ni internet. Es un proyecto independiente de código abierto, sin relación con el Gobierno neerlandés ni con la Cruz Roja.
 
+**[Abrir: Noodkompas](https://mixxly.github.io/noodkompas/START.es.html)**
+
 ## Contenido
 
-- Fichas de emergencia: corte de luz, monóxido de carbono, agua, incendio, inundación y qué hacer si no se puede contactar con el 112.
-- Recordatorio de primeros auxilios, calculadora de reservas para 72 horas, lista de comprobación y plan de emergencia.
-- Información breve de emergencia en otros 32 idiomas: `TALEN.html` y `Noodkompas-talen.pdf`.
-- Un mapa de los Países Bajos que funciona sin internet.
+- Elige tu país, aparte del idioma: números de emergencia, atención médica, gas, electricidad y avisos para 11 países. Las fichas de situaciones y primeros auxilios siguen las directrices neerlandesas.
+- 15 fichas de emergencia y 15 de primeros auxilios con dibujos.
+- Calculadora de reservas para 72 horas, lista de comprobación y plan de emergencia.
+- `KAART.html`: mapa de los Países Bajos con tu posición GPS.
+- `ZOEK.html`: hospital, farmacia y DEA más cercanos en 9 países.
+- `ZINNEN.html`: libro de frases. `BIBLIOTHEEK.html`: 88 libros sin conexión. `KLUIS.html`: caja fuerte cifrada para documentos.
+- `BIJWERKEN.html`: actualiza tu memoria USB, con barra de progreso (Chrome o Edge).
+- Información breve de emergencia en otros 24 idiomas: `TALEN.html`.
+- Las traducciones son automáticas y no han sido revisadas por hablantes nativos.
 
 ## Primeros pasos
 

@@ -84,13 +84,16 @@ def tekening(svgs):
 def after(id):
     return doc.get_element_by_id(id).getnext()
 p('NOODKOMPAS','title')
-p('Offline noodgids • Nederland • 1.5.2' if NL else safe(doc.xpath('//title')[0].text)+' • 1.5.2','source')
+p('Offline noodgids • Nederland • 1.6.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.6.0','source')
 if NL: p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
 else:
     p('<b>'+safe(doc.xpath('//*[contains(@class,"vertaalnoot")]')[0].text_content())+'</b>')
     p(safe(doc.get_element_by_id('offline-status').text_content()))
 p(rich(doc.xpath('//main/div[@class="alert"]')[0]),'alert')
-for metric in doc.xpath('//main/div[@class="metrics"]/div'):
+import json
+LD=json.loads((ROOT/'vertaling/landen.json').read_text(encoding='utf-8'));LT=LD['t'][TAAL]
+p('<b>'+escape(LT['pdf'])+'</b>')
+for metric in doc.xpath('//main/div[@class="metrics nlr"]/div'):
     p(rich(metric.xpath('./span')[0]),'source')
     p(safe(metric.xpath('./b')[0].text_content()),'card')
     p(safe(metric.xpath('./b')[0].tail or ''))
@@ -142,6 +145,18 @@ for el in after('bronnen'):
     if el.tag=='p': p(rich(el))
     elif el.tag=='ul':
         for li in el.xpath('./li'): p('• '+rich(li),'source')
+page()
+title(LT['titel'])
+for c,d in LD['land'].items():
+    start=len(story);p(escape(LD['namen'][TAAL][c]),'card')
+    for k in ('alles','politie','ambulance','brand','arts','gif','gas','stroom'):
+        if k in d: p(escape(LT[k])+': <b>'+escape(' · '.join((a+' '+b).strip() for a,b,_ in d[k]))+'</b>')
+    p(escape(LT['alert'])+': '+escape(d['alert']))
+    p(escape(LT['water'])+': '+escape(f"{d['water']} {LT['dag']}"+(f" (× {d['dagen']})" if 'dagen' in d else '') if d['water'] else LT['geenwater']))
+    if d.get('schuil'): p('<b>'+escape(LT['schuil'])+'</b>')
+    for u in (d['site'],d['zorg']): p(f'<link href="{u}">{u}</link>','source')
+    story[start:]=[KeepTogether(story[start:])]
+p(escape(LT['onbekend']));p(escape(LT['sirene']));p(escape(LT['noot']))
 def footer(c,d):
     w,h=A5
     c.setStrokeColor(colors.HexColor('#c9d8d6'))

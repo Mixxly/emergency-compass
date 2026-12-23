@@ -4,12 +4,19 @@
 
 An offline emergency guide for the Netherlands. It runs from a USB stick or phone, without an account, trackers or internet. This is an independent open-source project, not affiliated with the Dutch government or the Red Cross.
 
+**[Open: Noodkompas](https://mixxly.github.io/noodkompas/START.en.html)**
+
 ## What is in it
 
-- Emergency cards for power cuts, carbon monoxide, water, fire, flooding, and what to do when 112 cannot be reached.
-- First-aid reminders, a 72-hour supply calculator, a checklist and an emergency plan.
-- Short emergency information in 32 other languages: `TALEN.html` and `Noodkompas-talen.pdf`.
-- A map of the Netherlands that works without internet.
+- Choose your country, separately from your language: emergency numbers, medical care, gas, power and warnings for 11 countries. The situation and first-aid cards themselves follow Dutch guidelines.
+- 15 emergency cards and 15 first-aid cards with drawings.
+- 72-hour supply calculator, checklist and emergency plan.
+- `KAART.html`: map of the Netherlands with your GPS position.
+- `ZOEK.html`: nearest hospital, pharmacy and AED in 9 countries.
+- `ZINNEN.html`: phrasebook. `BIBLIOTHEEK.html`: 88 offline books. `KLUIS.html`: encrypted document vault.
+- `BIJWERKEN.html`: updates your USB stick, with a progress bar (Chrome or Edge).
+- Short emergency information in 24 more languages: `TALEN.html`.
+- The translations were made automatically and have not been checked by native speakers.
 
 ## Getting started
 

@@ -4,12 +4,19 @@
 
 Un guide d'urgence hors ligne pour les Pays-Bas. Il fonctionne depuis une clé USB ou un téléphone, sans compte, traceur ni internet. C'est un projet open source indépendant, sans lien avec le gouvernement néerlandais ni la Croix-Rouge.
 
+**[Ouvrir: Noodkompas](https://mixxly.github.io/noodkompas/START.fr.html)**
+
 ## Contenu
 
-- Fiches d'urgence : panne de courant, monoxyde de carbone, eau, incendie, inondation et que faire si le 112 est injoignable.
-- Aide-mémoire de premiers secours, calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence.
-- Informations d'urgence brèves dans 32 autres langues : `TALEN.html` et `Noodkompas-talen.pdf`.
-- Une carte des Pays-Bas utilisable sans internet.
+- Choisissez votre pays, indépendamment de la langue : numéros d'urgence, soins, gaz, électricité et alertes pour 11 pays. Les fiches de situation et de premiers secours suivent elles-mêmes les consignes néerlandaises.
+- 15 fiches d'urgence et 15 fiches de premiers secours avec dessins.
+- Calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence.
+- `KAART.html` : carte des Pays-Bas avec votre position GPS.
+- `ZOEK.html` : hôpital, pharmacie et DAE les plus proches dans 9 pays.
+- `ZINNEN.html` : guide de conversation. `BIBLIOTHEEK.html` : 88 ouvrages hors ligne. `KLUIS.html` : coffre-fort chiffré.
+- `BIJWERKEN.html` : met à jour votre clé USB, avec barre de progression (Chrome ou Edge).
+- Informations d'urgence courtes dans 24 autres langues : `TALEN.html`.
+- Les traductions sont automatiques et n'ont pas été vérifiées par des locuteurs natifs.
 
 ## Pour commencer
 

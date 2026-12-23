@@ -17,7 +17,7 @@ make('reset').listeners.click();assert.equal(make('progress').textContent,'0 / 1
 assert.ok(!/<script[^>]+src=|<link[^>]+href=["']https?:|XMLHttpRequest/.test(h));assert.equal(h.split('fetch(').length,2);assert.ok(h.includes("fetch('https://raw.githubusercontent.com/Mixxly/noodkompas/main/versie.json'"));
 assert.ok(h.includes('href="Noodkompas.pdf"'));
 assert.ok(h.includes("location.protocol!=='https:'"));
-assert.ok(h.includes("noodkompas-offline-1.5.2"));
+assert.ok(h.includes("noodkompas-offline-1.6.0"));
 assert.ok(fs.existsSync(new URL('../Noodkompas.pdf',import.meta.url)));
 const worker=fs.readFileSync(new URL('../offline-worker.js',import.meta.url),'utf8');
 assert.ok(worker.includes("cache.addAll(urls.map("));
@@ -40,4 +40,6 @@ for(const n of ['KAART','ZOEK','KLUIS','ZINNEN','BIBLIOTHEEK','BIJWERKEN']){cons
 for(const l of ['NL','BE','DE','LU','FR','ES','PL','DK','SE']){let d;vm.runInNewContext(lees('zoekdata/'+l+'.js'),{ZD:(a,b)=>{assert.equal(a,l);d=b}});assert.ok(d.p.length>400&&[0,1,2].every(k=>d.i.some(x=>x[0]===k)),l)}
 const vj=JSON.parse(lees('versie.json'));assert.ok(h.includes("VERSIE='"+vj.versie+"'")&&worker.includes("'"+vj.versie+"'"));const {createHash}=await import('node:crypto');for(const [f,[s]] of Object.entries(vj.bestanden))assert.equal(createHash('sha256').update(fs.readFileSync(new URL('../'+f,import.meta.url))).digest('hex'),s,f);
 assert.equal((h.match(/class="tek"/g)||[]).length,13);assert.equal((h.match(/<tr>/g)||[]).length,13);assert.ok(lees('hulp/kluis.js').includes('iterations:600000'));
+const LL=JSON.parse(lees('vertaling/landen.json'));for(const c of Object.keys(LL.t)){assert.equal(Object.values(LL.t[c]).filter(Boolean).length,22);const x=lees(c==='nl'?'START.html':'START.'+c+'.html');assert.ok(x.includes('id="landkeus"')&&x.includes(LL.t[c].noot));for(const k in LL.land)assert.ok(x.includes('<option value="'+k+'">'+LL.namen[c][k]))}
+assert.equal((lees('sitemap.xml').match(/<url>/g)||[]).length,9);
 console.log('All dashboard tests passed.');

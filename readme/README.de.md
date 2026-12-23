@@ -4,12 +4,19 @@
 
 Ein Offline-Notfallratgeber für die Niederlande. Er läuft von einem USB-Stick oder Handy, ohne Konto, Tracker oder Internet. Dies ist ein unabhängiges Open-Source-Projekt ohne Verbindung zur niederländischen Regierung oder zum Roten Kreuz.
 
+**[Öffnen: Noodkompas](https://mixxly.github.io/noodkompas/START.de.html)**
+
 ## Inhalt
 
-- Notfallkarten für Stromausfall, Kohlenmonoxid, Wasser, Feuer, Überschwemmung und für den Fall, dass 112 nicht erreichbar ist.
-- Erste-Hilfe-Gedächtnisstützen, Vorratsrechner für 72 Stunden, Checkliste und Notfallplan.
-- Kurze Notfallinformationen in 32 weiteren Sprachen: `TALEN.html` und `Noodkompas-talen.pdf`.
-- Eine Karte der Niederlande, die ohne Internet funktioniert.
+- Wähle dein Land unabhängig von der Sprache: Notrufnummern, medizinische Hilfe, Gas, Strom und Warnungen für 11 Länder. Die Situations- und Erste-Hilfe-Karten selbst folgen niederländischen Richtlinien.
+- 15 Notfallkarten und 15 Erste-Hilfe-Karten mit Zeichnungen.
+- Vorratsrechner für 72 Stunden, Checkliste und Notfallplan.
+- `KAART.html`: Karte der Niederlande mit deiner GPS-Position.
+- `ZOEK.html`: nächstes Krankenhaus, nächste Apotheke und AED in 9 Ländern.
+- `ZINNEN.html`: Sprachführer. `BIBLIOTHEEK.html`: 88 Offline-Bücher. `KLUIS.html`: verschlüsselter Dokumententresor.
+- `BIJWERKEN.html`: aktualisiert deinen USB-Stick, mit Fortschrittsbalken (Chrome oder Edge).
+- Kurze Notfallinformationen in 24 weiteren Sprachen: `TALEN.html`.
+- Die Übersetzungen sind automatisch erstellt und nicht von Muttersprachlern geprüft.
 
 ## Erste Schritte
 

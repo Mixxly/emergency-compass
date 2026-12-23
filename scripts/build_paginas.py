@@ -19,6 +19,18 @@ def bestand(c): return 'START.html' if c == 'nl' else f'START.{c}.html'
 def balk(cur):
     x = ''.join(f'<b lang="{c}">{n}</b>' if c == cur else f'<a href="{bestand(c)}" lang="{c}" hreflang="{c}">{n}</a>' for c, n in TALEN.items())
     return f'<!--talen--><nav class="talen" aria-label="Language">🌍 {x}<a href="TALEN.html">+ 24</a></nav><!--/talen-->'
+LANDEN = json.loads((ROOT/'vertaling/landen.json').read_text(encoding='utf-8'))
+LANDJS = (ROOT/'scripts/land.js').read_text(encoding='utf-8')
+def landpaneel(s, c):
+    # Landkeuze staat los van de taal: de nummers en regels horen bij het land.
+    oms = re.sub(r'<[^>]+>', '', re.search(r'</h1><p>(.*?)</p>', s, re.S)[1]).replace('"', '&quot;')
+    s = re.sub(r'(<meta name="description"[^>]*>)?<title>', lambda m: f'<meta name="description" content="{oms}"><title>', s, count=1)
+    data = {'taal': c, 'land': LANDEN['land'], 'namen': LANDEN['namen'][c], 't': LANDEN['t'][c]}
+    t = LANDEN['t'][c]
+    opt = ''.join(f'<option value="{k}">{v}</option>' for k, v in LANDEN['namen'][c].items())+f'<option value="XX">{t["ander"]}</option>'
+    s = re.sub(r'<!--land-->.*?<!--/land-->', lambda m: f'<!--land--><section id="land" class="panel"><label for="landkeus"><b>📍 {t["kies"]}</b></label><select id="landkeus">{opt}</select><div id="landinfo"></div></section><br><!--/land-->', s, flags=re.S)
+    js = LANDJS.replace('/*DATA*/', json.dumps(data, ensure_ascii=False, separators=(',', ':')))
+    return re.sub(r'<!--landjs-->.*?<!--/landjs-->', lambda m: f'<!--landjs--><script>{js}</script><!--/landjs-->', s, flags=re.S)
 def noot(c):
     t = (ROOT/'talen.txt').read_text(encoding='utf-8').split(f'## {c}|')[1].split('\n## ')[0].strip().splitlines()
     return t[15]
@@ -26,6 +38,7 @@ def noot(c):
 def bouw(nl, c):
     d = json.loads((ROOT/f'vertaling/{c}.json').read_text(encoding='utf-8'))
     s = re.sub(r'<!--talen-->.*?<!--/talen-->', '@@BALK@@', nl, flags=re.S)
+    s = re.sub(r'<!--(land|landjs)-->.*?<!--/\1-->', r'<!--\1--><!--/\1-->', s, flags=re.S)
     zin = ''.join(f'<div>{d[z]}</div><div lang="nl">{z}</div>' for z in ZINNEN)
     s, n = re.subn(r'<h4>Nederlands / Duits</h4>.*?</section>', f'@@ZIN@@</section>', s, flags=re.S); assert n == 1
     i = s.index('<script>'); kop, js = s[:i], s[i:]
@@ -75,7 +88,7 @@ def bouw(nl, c):
 
 if __name__ == '__main__':
     p = ROOT/'START.html'; nl = p.read_text(encoding='utf-8')
-    nl = re.sub(r'<!--talen-->.*?<!--/talen-->', balk('nl'), nl, flags=re.S); p.write_text(nl, encoding='utf-8')
+    nl = re.sub(r'<!--talen-->.*?<!--/talen-->', balk('nl'), nl, flags=re.S); nl = landpaneel(nl, 'nl'); p.write_text(nl, encoding='utf-8')
     for c in TALEN:
-        if c != 'nl': (ROOT/bestand(c)).write_text(bouw(nl, c), encoding='utf-8')
+        if c != 'nl': (ROOT/bestand(c)).write_text(landpaneel(bouw(nl, c), c), encoding='utf-8')
     print(len(TALEN), 'paginas')

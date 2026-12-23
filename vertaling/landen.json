@@ -1,0 +1,821 @@
+{
+ "gecontroleerd": "2026-12-23",
+ "land": {
+  "NL": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "Huisarts / huisartsenpost",
+     "",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "",
+     "0800-9009",
+     ""
+    ]
+   ],
+   "stroom": [
+    [
+     "",
+     "0800-9009",
+     ""
+    ]
+   ],
+   "alert": "NL-Alert",
+   "water": 3,
+   "site": "https://www.denkvooruit.nl/",
+   "zorg": "https://www.thuisarts.nl/"
+  },
+  "TR": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "Aile hekimi · MHRS",
+     "182",
+     ""
+    ],
+    [
+     "SABİM",
+     "184",
+     ""
+    ]
+   ],
+   "gif": [
+    [
+     "",
+     "114",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "",
+     "187",
+     ""
+    ]
+   ],
+   "stroom": [
+    [
+     "",
+     "186",
+     ""
+    ]
+   ],
+   "alert": "AFAD",
+   "water": 0,
+   "site": "https://www.afad.gov.tr/",
+   "zorg": "https://www.saglik.gov.tr/"
+  },
+  "DE": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "politie": [
+    [
+     "",
+     "110",
+     ""
+    ]
+   ],
+   "ambulance": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "brand": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "",
+     "116 117",
+     ""
+    ]
+   ],
+   "alert": "NINA",
+   "water": 2,
+   "dagen": 10,
+   "site": "https://www.bbk.bund.de/",
+   "zorg": "https://gesund.bund.de/notfallnummern"
+  },
+  "BE": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "politie": [
+    [
+     "",
+     "101",
+     ""
+    ]
+   ],
+   "ambulance": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "brand": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "",
+     "1733",
+     ""
+    ]
+   ],
+   "gif": [
+    [
+     "",
+     "070 245 245",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "Fluvius",
+     "0800 65 0 65",
+     ""
+    ],
+    [
+     "ORES",
+     "0800 87 087",
+     ""
+    ],
+    [
+     "Sibelga",
+     "0800 19 400",
+     ""
+    ]
+   ],
+   "alert": "BE-Alert",
+   "water": 0,
+   "site": "https://crisiscentrum.be/",
+   "zorg": "https://www.health.belgium.be/en/health/need-call-doctor-call-1733"
+  },
+  "FR": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "politie": [
+    [
+     "",
+     "17",
+     ""
+    ]
+   ],
+   "ambulance": [
+    [
+     "",
+     "15",
+     ""
+    ]
+   ],
+   "brand": [
+    [
+     "",
+     "18",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "",
+     "15",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "GRDF",
+     "0 800 47 33 33",
+     ""
+    ]
+   ],
+   "alert": "FR-Alert",
+   "water": 2,
+   "site": "https://www.info.gouv.fr/risques",
+   "zorg": "https://www.service-public.gouv.fr/particuliers/vosdroits/F33954"
+  },
+  "ES": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "Centro de salud",
+     "",
+     ""
+    ]
+   ],
+   "gif": [
+    [
+     "",
+     "91 562 04 20",
+     ""
+    ]
+   ],
+   "alert": "ES-Alert",
+   "water": 0,
+   "site": "https://www.proteccioncivil.es/",
+   "zorg": "https://www.sanidad.gob.es/"
+  },
+  "PL": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "politie": [
+    [
+     "",
+     "997",
+     ""
+    ]
+   ],
+   "ambulance": [
+    [
+     "",
+     "999",
+     ""
+    ]
+   ],
+   "brand": [
+    [
+     "",
+     "998",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "NFZ",
+     "800 190 590",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "",
+     "992",
+     ""
+    ]
+   ],
+   "stroom": [
+    [
+     "",
+     "991",
+     ""
+    ]
+   ],
+   "alert": "Alert RCB",
+   "water": 3,
+   "site": "https://poradnikbezpieczenstwa.gov.pl/",
+   "zorg": "https://pacjent.gov.pl/nocna-i-swiateczna-opieka-zdrowotna"
+  },
+  "UA": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "politie": [
+    [
+     "",
+     "102",
+     ""
+    ]
+   ],
+   "ambulance": [
+    [
+     "",
+     "103",
+     ""
+    ]
+   ],
+   "brand": [
+    [
+     "",
+     "101",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "НСЗУ",
+     "16-77",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "",
+     "104",
+     ""
+    ]
+   ],
+   "alert": "ДСНС",
+   "water": 0,
+   "schuil": 1,
+   "site": "https://dsns.gov.ua/",
+   "zorg": "https://moz.gov.ua/"
+  },
+  "GB": {
+   "alles": [
+    [
+     "",
+     "999",
+     ""
+    ],
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "NHS",
+     "111",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "",
+     "0800 111 999",
+     ""
+    ],
+    [
+     "Northern Ireland",
+     "0800 002 001",
+     ""
+    ]
+   ],
+   "stroom": [
+    [
+     "",
+     "105",
+     ""
+    ],
+    [
+     "Northern Ireland",
+     "03457 643643",
+     ""
+    ]
+   ],
+   "alert": "Emergency Alerts",
+   "water": 3,
+   "site": "https://prepare.campaign.gov.uk/",
+   "zorg": "https://111.nhs.uk/"
+  },
+  "AT": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "politie": [
+    [
+     "",
+     "133",
+     ""
+    ]
+   ],
+   "ambulance": [
+    [
+     "",
+     "144",
+     ""
+    ]
+   ],
+   "brand": [
+    [
+     "",
+     "122",
+     ""
+    ]
+   ],
+   "arts": [
+    [
+     "",
+     "1450",
+     ""
+    ],
+    [
+     "",
+     "141",
+     ""
+    ]
+   ],
+   "gif": [
+    [
+     "",
+     "01 406 43 43",
+     ""
+    ]
+   ],
+   "gas": [
+    [
+     "",
+     "128",
+     ""
+    ]
+   ],
+   "alert": "AT-Alert",
+   "water": 0,
+   "site": "https://www.oesterreich.gv.at/de/themen/notfaelle_unfaelle_und_kriminalitaet/katastrophenfaelle",
+   "zorg": "https://www.gesundheit.gv.at/"
+  },
+  "CH": {
+   "alles": [
+    [
+     "",
+     "112",
+     ""
+    ]
+   ],
+   "politie": [
+    [
+     "",
+     "117",
+     ""
+    ]
+   ],
+   "ambulance": [
+    [
+     "",
+     "144",
+     ""
+    ]
+   ],
+   "brand": [
+    [
+     "",
+     "118",
+     ""
+    ]
+   ],
+   "gif": [
+    [
+     "",
+     "145",
+     ""
+    ]
+   ],
+   "alert": "Alertswiss",
+   "water": 3,
+   "site": "https://www.alert.swiss/",
+   "zorg": "https://www.ch.ch/en/safety-and-justice/emergencies-and-danger"
+  }
+ },
+ "namen": {
+  "nl": {
+   "NL": "Nederland",
+   "TR": "Turkije",
+   "DE": "Duitsland",
+   "BE": "België",
+   "FR": "Frankrijk",
+   "ES": "Spanje",
+   "PL": "Polen",
+   "UA": "Oekraïne",
+   "GB": "Verenigd Koninkrijk",
+   "AT": "Oostenrijk",
+   "CH": "Zwitserland"
+  },
+  "en": {
+   "NL": "Netherlands",
+   "TR": "Türkiye",
+   "DE": "Germany",
+   "BE": "Belgium",
+   "FR": "France",
+   "ES": "Spain",
+   "PL": "Poland",
+   "UA": "Ukraine",
+   "GB": "United Kingdom",
+   "AT": "Austria",
+   "CH": "Switzerland"
+  },
+  "de": {
+   "NL": "Niederlande",
+   "TR": "Türkei",
+   "DE": "Deutschland",
+   "BE": "Belgien",
+   "FR": "Frankreich",
+   "ES": "Spanien",
+   "PL": "Polen",
+   "UA": "Ukraine",
+   "GB": "Vereinigtes Königreich",
+   "AT": "Österreich",
+   "CH": "Schweiz"
+  },
+  "fr": {
+   "NL": "Pays-Bas",
+   "TR": "Turquie",
+   "DE": "Allemagne",
+   "BE": "Belgique",
+   "FR": "France",
+   "ES": "Espagne",
+   "PL": "Pologne",
+   "UA": "Ukraine",
+   "GB": "Royaume-Uni",
+   "AT": "Autriche",
+   "CH": "Suisse"
+  },
+  "es": {
+   "NL": "Países Bajos",
+   "TR": "Turquía",
+   "DE": "Alemania",
+   "BE": "Bélgica",
+   "FR": "Francia",
+   "ES": "España",
+   "PL": "Polonia",
+   "UA": "Ucrania",
+   "GB": "Reino Unido",
+   "AT": "Austria",
+   "CH": "Suiza"
+  },
+  "pl": {
+   "NL": "Holandia",
+   "TR": "Turcja",
+   "DE": "Niemcy",
+   "BE": "Belgia",
+   "FR": "Francja",
+   "ES": "Hiszpania",
+   "PL": "Polska",
+   "UA": "Ukraina",
+   "GB": "Wielka Brytania",
+   "AT": "Austria",
+   "CH": "Szwajcaria"
+  },
+  "uk": {
+   "NL": "Нідерланди",
+   "TR": "Туреччина",
+   "DE": "Німеччина",
+   "BE": "Бельгія",
+   "FR": "Франція",
+   "ES": "Іспанія",
+   "PL": "Польща",
+   "UA": "Україна",
+   "GB": "Велика Британія",
+   "AT": "Австрія",
+   "CH": "Швейцарія"
+  },
+  "tr": {
+   "NL": "Hollanda",
+   "TR": "Türkiye",
+   "DE": "Almanya",
+   "BE": "Belçika",
+   "FR": "Fransa",
+   "ES": "İspanya",
+   "PL": "Polonya",
+   "UA": "Ukrayna",
+   "GB": "Birleşik Krallık",
+   "AT": "Avusturya",
+   "CH": "İsviçre"
+  }
+ },
+ "t": {
+  "nl": {
+   "kies": "In welk land ben je?",
+   "ander": "Ander land",
+   "alles": "Alle spoed",
+   "politie": "Politie",
+   "ambulance": "Ambulance",
+   "brand": "Brandweer",
+   "arts": "Arts of medisch advies, geen levensgevaar",
+   "gif": "Vergiftiging",
+   "gas": "Gaslucht",
+   "stroom": "Stroomstoring",
+   "alert": "Officiële waarschuwing",
+   "water": "Drinkwater",
+   "dag": "liter per persoon per dag",
+   "geenwater": "Geen officieel aantal gevonden. Reken op 3 liter per persoon per dag.",
+   "info": "Officiële noodinformatie",
+   "zorg": "Officiële zorginformatie",
+   "noot": "De situatie- en EHBO-kaarten hieronder zijn gebaseerd op Nederlandse richtlijnen. Wat de meldkamer en de overheid van jouw land zeggen, gaat altijd voor.",
+   "sirene": "Sirenes betekenen niet in elk land hetzelfde. Zoek de betekenis vooraf op.",
+   "schuil": "Luchtalarm? Ga meteen naar de dichtstbijzijnde schuilplaats. Lukt dat niet, ga dan naar een ruimte zonder ramen met minstens twee muren tussen jou en buiten.",
+   "onbekend": "Voor dit land hebben we nog geen gecontroleerde nummers. In de hele EU werkt 112. Zoek buiten de EU het alarmnummer vooraf op.",
+   "pdf": "Deze PDF volgt de Nederlandse regels en nummers. Ben je in een ander land? Kijk dan op de laatste pagina’s.",
+   "titel": "Noodnummers en zorg per land"
+  },
+  "en": {
+   "kies": "Which country are you in?",
+   "ander": "Another country",
+   "alles": "All emergencies",
+   "politie": "Police",
+   "ambulance": "Ambulance",
+   "brand": "Fire service",
+   "arts": "Doctor or medical advice, not life-threatening",
+   "gif": "Poisoning",
+   "gas": "Smell of gas",
+   "stroom": "Power cut",
+   "alert": "Official warnings",
+   "water": "Drinking water",
+   "dag": "litres per person per day",
+   "geenwater": "No official amount found. Allow 3 litres per person per day.",
+   "info": "Official emergency information",
+   "zorg": "Official health information",
+   "noot": "The situation and first-aid cards below are based on Dutch guidelines. What the emergency operator and government in your country say always comes first.",
+   "sirene": "Sirens do not mean the same thing in every country. Look up the meaning in advance.",
+   "schuil": "Air raid alarm? Go to the nearest shelter immediately. If you cannot, go to a room without windows, with at least two walls between you and the outside.",
+   "onbekend": "We do not have checked numbers for this country yet. 112 works throughout the EU. Outside the EU, look up the emergency number in advance.",
+   "pdf": "This PDF follows Dutch rules and numbers. Are you in another country? See the last pages.",
+   "titel": "Emergency numbers and care by country"
+  },
+  "de": {
+   "kies": "In welchem Land bist du?",
+   "ander": "Anderes Land",
+   "alles": "Alle Notfälle",
+   "politie": "Polizei",
+   "ambulance": "Rettungsdienst",
+   "brand": "Feuerwehr",
+   "arts": "Arzt oder medizinischer Rat, keine Lebensgefahr",
+   "gif": "Vergiftung",
+   "gas": "Gasgeruch",
+   "stroom": "Stromausfall",
+   "alert": "Offizielle Warnungen",
+   "water": "Trinkwasser",
+   "dag": "Liter pro Person und Tag",
+   "geenwater": "Keine offizielle Menge gefunden. Rechne mit 3 Litern pro Person und Tag.",
+   "info": "Offizielle Notfallinformationen",
+   "zorg": "Offizielle Gesundheitsinformationen",
+   "noot": "Die Situations- und Erste-Hilfe-Karten unten beruhen auf niederländischen Richtlinien. Anweisungen der Leitstelle und der Behörden deines Landes haben immer Vorrang.",
+   "sirene": "Sirenen bedeuten nicht in jedem Land dasselbe. Informiere dich vorher.",
+   "schuil": "Luftalarm? Geh sofort in den nächsten Schutzraum. Geht das nicht, geh in einen Raum ohne Fenster mit mindestens zwei Wänden zwischen dir und draußen.",
+   "onbekend": "Für dieses Land haben wir noch keine geprüften Nummern. In der ganzen EU gilt 112. Suche außerhalb der EU die Notrufnummer vorher heraus.",
+   "pdf": "Diese PDF folgt den niederländischen Regeln und Nummern. Bist du in einem anderen Land? Sieh auf den letzten Seiten nach.",
+   "titel": "Notrufnummern und Versorgung nach Land"
+  },
+  "fr": {
+   "kies": "Dans quel pays êtes-vous ?",
+   "ander": "Autre pays",
+   "alles": "Toutes les urgences",
+   "politie": "Police",
+   "ambulance": "Ambulance",
+   "brand": "Pompiers",
+   "arts": "Médecin ou conseil médical, sans danger de mort",
+   "gif": "Intoxication",
+   "gas": "Odeur de gaz",
+   "stroom": "Panne d'électricité",
+   "alert": "Alertes officielles",
+   "water": "Eau potable",
+   "dag": "litres par personne et par jour",
+   "geenwater": "Aucune quantité officielle trouvée. Prévoyez 3 litres par personne et par jour.",
+   "info": "Informations officielles d'urgence",
+   "zorg": "Informations officielles de santé",
+   "noot": "Les fiches de situation et de premiers secours ci-dessous reposent sur des consignes néerlandaises. Les instructions des secours et des autorités de votre pays priment toujours.",
+   "sirene": "Les sirènes n'ont pas la même signification dans tous les pays. Renseignez-vous à l'avance.",
+   "schuil": "Alerte aérienne ? Allez immédiatement à l'abri le plus proche. Si c'est impossible, allez dans une pièce sans fenêtre, avec au moins deux murs entre vous et l'extérieur.",
+   "onbekend": "Nous n'avons pas encore de numéros vérifiés pour ce pays. Le 112 fonctionne dans toute l'UE. Hors de l'UE, cherchez le numéro d'urgence à l'avance.",
+   "pdf": "Ce PDF suit les règles et numéros néerlandais. Vous êtes dans un autre pays ? Voir les dernières pages.",
+   "titel": "Numéros d'urgence et soins par pays"
+  },
+  "es": {
+   "kies": "¿En qué país estás?",
+   "ander": "Otro país",
+   "alles": "Todas las emergencias",
+   "politie": "Policía",
+   "ambulance": "Ambulancia",
+   "brand": "Bomberos",
+   "arts": "Médico o consejo médico, sin peligro de muerte",
+   "gif": "Intoxicación",
+   "gas": "Olor a gas",
+   "stroom": "Corte de luz",
+   "alert": "Avisos oficiales",
+   "water": "Agua potable",
+   "dag": "litros por persona y día",
+   "geenwater": "No hemos encontrado una cantidad oficial. Calcula 3 litros por persona y día.",
+   "info": "Información oficial de emergencias",
+   "zorg": "Información oficial de salud",
+   "noot": "Las fichas de situaciones y primeros auxilios de abajo se basan en directrices neerlandesas. Lo que digan emergencias y las autoridades de tu país siempre tiene prioridad.",
+   "sirene": "Las sirenas no significan lo mismo en todos los países. Infórmate antes.",
+   "schuil": "¿Alarma aérea? Ve de inmediato al refugio más cercano. Si no puedes, ve a una habitación sin ventanas, con al menos dos paredes entre tú y el exterior.",
+   "onbekend": "Aún no tenemos números comprobados para este país. El 112 funciona en toda la UE. Fuera de la UE, busca antes el número de emergencias.",
+   "pdf": "Este PDF sigue las normas y los números neerlandeses. ¿Estás en otro país? Mira las últimas páginas.",
+   "titel": "Números de emergencia y atención médica por país"
+  },
+  "pl": {
+   "kies": "W jakim kraju jesteś?",
+   "ander": "Inny kraj",
+   "alles": "Wszystkie nagłe wypadki",
+   "politie": "Policja",
+   "ambulance": "Pogotowie ratunkowe",
+   "brand": "Straż pożarna",
+   "arts": "Lekarz lub porada medyczna, bez zagrożenia życia",
+   "gif": "Zatrucie",
+   "gas": "Zapach gazu",
+   "stroom": "Awaria prądu",
+   "alert": "Oficjalne ostrzeżenia",
+   "water": "Woda pitna",
+   "dag": "litry na osobę dziennie",
+   "geenwater": "Nie znaleźliśmy oficjalnej ilości. Licz 3 litry na osobę dziennie.",
+   "info": "Oficjalne informacje kryzysowe",
+   "zorg": "Oficjalne informacje o opiece zdrowotnej",
+   "noot": "Poniższe karty sytuacji i pierwszej pomocy opierają się na wytycznych holenderskich. Polecenia dyspozytora i władz twojego kraju są zawsze ważniejsze.",
+   "sirene": "Syreny nie w każdym kraju oznaczają to samo. Sprawdź ich znaczenie wcześniej.",
+   "schuil": "Alarm lotniczy? Natychmiast idź do najbliższego schronu. Jeśli to niemożliwe, idź do pomieszczenia bez okien, z co najmniej dwiema ścianami między tobą a zewnątrz.",
+   "onbekend": "Nie mamy jeszcze sprawdzonych numerów dla tego kraju. W całej UE działa 112. Poza UE sprawdź numer alarmowy wcześniej.",
+   "pdf": "Ten PDF podaje holenderskie zasady i numery. Jesteś w innym kraju? Zobacz ostatnie strony.",
+   "titel": "Numery alarmowe i opieka zdrowotna według krajów"
+  },
+  "uk": {
+   "kies": "У якій ви країні?",
+   "ander": "Інша країна",
+   "alles": "Усі екстрені випадки",
+   "politie": "Поліція",
+   "ambulance": "Швидка допомога",
+   "brand": "Пожежна служба",
+   "arts": "Лікар або медична порада, без загрози життю",
+   "gif": "Отруєння",
+   "gas": "Запах газу",
+   "stroom": "Немає світла",
+   "alert": "Офіційні попередження",
+   "water": "Питна вода",
+   "dag": "літри на людину на день",
+   "geenwater": "Офіційної кількості не знайдено. Розраховуйте на 3 літри на людину на день.",
+   "info": "Офіційна інформація про надзвичайні ситуації",
+   "zorg": "Офіційна медична інформація",
+   "noot": "Картки ситуацій і першої допомоги нижче ґрунтуються на нідерландських рекомендаціях. Вказівки диспетчера та влади вашої країни завжди важливіші.",
+   "sirene": "Сирени не в кожній країні означають те саме. Дізнайтеся їх значення заздалегідь.",
+   "schuil": "Повітряна тривога? Негайно йдіть до найближчого укриття. Якщо це неможливо, перейдіть у приміщення без вікон, щоб між вами і вулицею було щонайменше дві стіни.",
+   "onbekend": "Для цієї країни ще немає перевірених номерів. У всьому ЄС працює 112. За межами ЄС дізнайтеся номер екстреної допомоги заздалегідь.",
+   "pdf": "Цей PDF містить нідерландські правила й номери. Ви в іншій країні? Дивіться останні сторінки.",
+   "titel": "Екстрені номери та медична допомога за країнами"
+  },
+  "tr": {
+   "kies": "Hangi ülkedesiniz?",
+   "ander": "Başka ülke",
+   "alles": "Tüm acil durumlar",
+   "politie": "Polis",
+   "ambulance": "Ambulans",
+   "brand": "İtfaiye",
+   "arts": "Doktor veya tıbbi danışma, hayati tehlike yok",
+   "gif": "Zehirlenme",
+   "gas": "Gaz kokusu",
+   "stroom": "Elektrik kesintisi",
+   "alert": "Resmî uyarılar",
+   "water": "İçme suyu",
+   "dag": "litre, kişi başına günlük",
+   "geenwater": "Resmî bir miktar bulunamadı. Kişi başına günde 3 litre hesaplayın.",
+   "info": "Resmî acil durum bilgileri",
+   "zorg": "Resmî sağlık bilgileri",
+   "noot": "Aşağıdaki durum ve ilk yardım kartları Hollanda kurallarına dayanır. Ülkenizdeki acil çağrı merkezinin ve resmî makamların talimatları her zaman önceliklidir.",
+   "sirene": "Sirenler her ülkede aynı anlama gelmez. Anlamını önceden öğrenin.",
+   "schuil": "Hava saldırısı alarmı mı? Hemen en yakın sığınağa gidin. Gidemiyorsanız, dışarıyla aranızda en az iki duvar bulunan penceresiz bir odaya geçin.",
+   "onbekend": "Bu ülke için henüz kontrol edilmiş numaramız yok. 112 tüm AB’de çalışır. AB dışında acil numarayı önceden öğrenin.",
+   "pdf": "Bu PDF Hollanda kurallarını ve numaralarını izler. Başka bir ülkede misiniz? Son sayfalara bakın.",
+   "titel": "Ülkelere göre acil numaralar ve sağlık hizmetleri"
+  }
+ }
+}

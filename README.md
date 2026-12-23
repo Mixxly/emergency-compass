@@ -1,11 +1,25 @@
 # Noodkompas 🧭
 
-**Nederlands** · [English](readme/README.en.md) · [Deutsch](readme/README.de.md) · [Français](readme/README.fr.md) · [Español](readme/README.es.md) · [Polski](readme/README.pl.md) · [Українська](readme/README.uk.md) · [Türkçe](readme/README.tr.md)
+| 🌍 | | |
+|---|---|---|
+| **Nederlands** | Noodgids die werkt zonder internet, op USB-stick, telefoon of computer. | [Open](https://mixxly.github.io/noodkompas/START.html) · [Uitleg](#uitleg) |
+| **English** | Emergency guide that works without internet, on a USB stick, phone or computer. | [Open](https://mixxly.github.io/noodkompas/START.en.html) · [Read more](readme/README.en.md) |
+| **Deutsch** | Notfallratgeber, der ohne Internet funktioniert: auf USB-Stick, Handy oder Computer. | [Öffnen](https://mixxly.github.io/noodkompas/START.de.html) · [Mehr lesen](readme/README.de.md) |
+| **Français** | Guide d'urgence utilisable sans internet, sur clé USB, téléphone ou ordinateur. | [Ouvrir](https://mixxly.github.io/noodkompas/START.fr.html) · [En savoir plus](readme/README.fr.md) |
+| **Español** | Guía de emergencias que funciona sin internet, en memoria USB, móvil u ordenador. | [Abrir](https://mixxly.github.io/noodkompas/START.es.html) · [Más información](readme/README.es.md) |
+| **Polski** | Poradnik kryzysowy działający bez internetu, na pendrivie, telefonie lub komputerze. | [Otwórz](https://mixxly.github.io/noodkompas/START.pl.html) · [Czytaj więcej](readme/README.pl.md) |
+| **Українська** | Посібник для надзвичайних ситуацій, що працює без інтернету: на USB, телефоні чи комп’ютері. | [Відкрити](https://mixxly.github.io/noodkompas/START.uk.html) · [Докладніше](readme/README.uk.md) |
+| **Türkçe** | İnternetsiz çalışan acil durum rehberi: USB bellekte, telefonda veya bilgisayarda. | [Aç](https://mixxly.github.io/noodkompas/START.tr.html) · [Devamını oku](readme/README.tr.md) |
 
-Een Nederlandstalig, lokaal te gebruiken noodpakket. De kern is één HTML-bestand die zonder internet, account of trackers werkt. Het is een zelfstandig open-source project, niet verbonden aan SOSStick, de Nederlandse overheid, het Rode Kruis of Kiwix.
++ 24: [TALEN / LANGUAGES](https://mixxly.github.io/noodkompas/TALEN.html)
+
+## Uitleg
+
+Een meertalig, lokaal te gebruiken noodpakket. De kern is één HTML-bestand die zonder internet, account of trackers werkt. Het is een zelfstandig open-source project, niet verbonden aan SOSStick, de Nederlandse overheid, het Rode Kruis of Kiwix.
 
 ## Wat kun je ermee?
 
+- Landkeuze, los van je taal: noodnummers, zorg, gas, stroom en waarschuwingen voor Nederland, Turkije, Duitsland, België, Frankrijk, Spanje, Polen, Oekraïne, het Verenigd Koninkrijk, Oostenrijk en Zwitserland. De situatie- en EHBO-kaarten zelf volgen Nederlandse richtlijnen.
 - 15 korte noodkaarten, van stroomuitval, koolmonoxide en brand tot hitte, storm, sirene, evacuatie en 112 onbereikbaar.
 - 15 EHBO-kaarten met eigen tekeningen, onder andere voor reanimatie, verslikking, beroerte, hartinfarct en vergiftiging.
 - Alle regionale rampenzenders met FM-frequentie.
@@ -71,6 +85,8 @@ Alleen de eigen code en documentatie vallen onder de MIT-licentie. De kaart van 
 Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scripts/build_paginas.py`, `python3 scripts/build_hulp.py`, `python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr` en altijd als laatste `python3 scripts/build_versie.py`. Verhoog bij een nieuwe uitgave het versienummer in `START.html`, `offline-worker.js` en de tests; daardoor zien gebruikers de update.
 
 ## Versie
+
+1.6.0 — 23 december 2026. Kies je land: noodnummers, zorg en waarschuwingen voor elf landen, los van de taal. Sitemap voor zoekmachines.
 
 1.5.2 — 23 december 2026. Ook bronnamen, landen en boektitels vertaald; elke bezoeker krijgt zijn eigen taal of anders Engels.
 

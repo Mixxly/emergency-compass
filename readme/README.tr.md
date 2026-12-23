@@ -4,12 +4,19 @@
 
 Hollanda için internetsiz çalışan bir acil durum rehberi. USB bellekten veya telefondan, hesap, izleyici ya da internet olmadan çalışır. Bağımsız bir açık kaynak projesidir; Hollanda hükümeti veya Kızılhaç ile bağlantısı yoktur.
 
+**[Aç: Noodkompas](https://mixxly.github.io/noodkompas/START.tr.html)**
+
 ## İçindekiler
 
-- Elektrik kesintisi, karbonmonoksit, su, yangın, sel ve 112'ye ulaşılamadığında yapılacaklar için acil durum kartları.
-- İlk yardım hatırlatmaları, 72 saatlik stok hesaplayıcı, kontrol listesi ve acil durum planı.
-- 32 başka dilde kısa acil durum bilgisi: `TALEN.html` ve `Noodkompas-talen.pdf`.
-- İnternetsiz çalışan Hollanda haritası.
+- Ülkenizi dilden bağımsız seçin: 11 ülke için acil numaralar, sağlık hizmetleri, gaz, elektrik ve uyarılar. Durum ve ilk yardım kartlarının kendisi Hollanda kurallarına dayanır.
+- Çizimli 15 acil durum kartı ve 15 ilk yardım kartı.
+- 72 saatlik stok hesaplayıcı, kontrol listesi ve acil durum planı.
+- `KAART.html`: GPS konumunuzla Hollanda haritası.
+- `ZOEK.html`: 9 ülkede en yakın hastane, eczane ve OED.
+- `ZINNEN.html`: konuşma kılavuzu. `BIBLIOTHEEK.html`: 88 çevrimdışı kitap. `KLUIS.html`: şifreli belge kasası.
+- `BIJWERKEN.html`: USB belleğinizi ilerleme çubuğuyla günceller (Chrome veya Edge).
+- 24 dilde daha kısa acil durum bilgisi: `TALEN.html`.
+- Çeviriler otomatik yapılmıştır ve ana dili konuşanlarca kontrol edilmemiştir.
 
 ## Başlarken
 

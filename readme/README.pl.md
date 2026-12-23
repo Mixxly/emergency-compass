@@ -4,12 +4,19 @@
 
 Poradnik na wypadek sytuacji kryzysowych w Holandii, działający bez internetu. Uruchomisz go z pendrive'a lub telefonu, bez konta i bez śledzenia. To niezależny projekt open source, niezwiązany z rządem Holandii ani z Czerwonym Krzyżem.
 
+**[Otwórz: Noodkompas](https://mixxly.github.io/noodkompas/START.pl.html)**
+
 ## Zawartość
 
-- Karty na wypadek braku prądu, tlenku węgla, problemów z wodą, pożaru, powodzi oraz gdy nie można połączyć się z numerem 112.
-- Przypomnienie zasad pierwszej pomocy, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny.
-- Krótkie informacje w 32 innych językach: `TALEN.html` i `Noodkompas-talen.pdf`.
-- Mapa Holandii działająca bez internetu.
+- Wybierz kraj niezależnie od języka: numery alarmowe, opieka medyczna, gaz, prąd i ostrzeżenia dla 11 krajów. Same karty sytuacji i pierwszej pomocy opierają się na wytycznych holenderskich.
+- 15 kart kryzysowych i 15 kart pierwszej pomocy z rysunkami.
+- Kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny.
+- `KAART.html`: mapa Holandii z twoją pozycją GPS.
+- `ZOEK.html`: najbliższy szpital, apteka i AED w 9 krajach.
+- `ZINNEN.html`: rozmówki. `BIBLIOTHEEK.html`: 88 książek offline. `KLUIS.html`: szyfrowany sejf na dokumenty.
+- `BIJWERKEN.html`: aktualizuje pendrive, z paskiem postępu (Chrome lub Edge).
+- Krótkie informacje alarmowe w 24 innych językach: `TALEN.html`.
+- Tłumaczenia są automatyczne i nie zostały sprawdzone przez rodzimych użytkowników języka.
 
 ## Jak zacząć
 
