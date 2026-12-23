@@ -10,7 +10,7 @@ function kies(c,zelf){taal=c;if(zelf)try{localStorage.setItem('noodkompas-taal',
  $('terug').href=c==='nl'?'START.html':'START.'+c+'.html';
  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=H.talen[c].t[e.dataset.t]);document.querySelectorAll('[data-k]').forEach(e=>e.textContent=H.talen[c].k[e.dataset.k]);
  document.querySelectorAll('[data-u]').forEach(e=>e.textContent=H.talen[c].u[e.dataset.u]);
- document.title='Noodkompas · '+$('titel').textContent;if(window.vernieuw)vernieuw()}
+ $('terug').textContent='← '+H.talen[c].n;document.title=H.talen[c].n+' · '+$('titel').textContent;if(window.vernieuw)vernieuw()}
 const T=i=>H.talen[taal].t[i],K=i=>H.talen[taal].k[i];
 addEventListener('hashchange',()=>{const c=deel()[0];if(NAAM[c]&&c!==taal)kies(c)});
 // Zoekgegevens per land laden (werkt ook vanaf een USB-stick)

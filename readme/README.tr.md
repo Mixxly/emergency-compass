@@ -1,10 +1,12 @@
-# Noodkompas 🧭
+# Acil Durum Pusulası 🧭
+
+*Noodkompas*
 
 [Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · **Türkçe**
 
 Hollanda için internetsiz çalışan bir acil durum rehberi. USB bellekten veya telefondan, hesap, izleyici ya da internet olmadan çalışır. Bağımsız bir açık kaynak projesidir; Hollanda hükümeti veya Kızılhaç ile bağlantısı yoktur.
 
-**[Aç: Noodkompas](https://mixxly.github.io/noodkompas/START.tr.html)**
+**[Aç: Acil Durum Pusulası](https://mixxly.github.io/noodkompas/START.tr.html)**
 
 ## İçindekiler
 

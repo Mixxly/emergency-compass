@@ -1,0 +1,19 @@
+{
+  "name": "Kompas kryzysowy",
+  "short_name": "Kompas kryzysowy",
+  "lang": "pl",
+  "start_url": "./START.pl.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf2f2",
+  "theme_color": "#102e32",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "./START.pl.html"
+}

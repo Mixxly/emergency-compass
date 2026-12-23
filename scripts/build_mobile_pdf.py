@@ -26,6 +26,8 @@ if len(sys.argv) > 2:
     sys.exit()
 TAAL = sys.argv[1] if len(sys.argv) > 1 else 'nl'
 NL = TAAL == 'nl'
+import json
+NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))[TAAL]
 doc = html.fromstring((ROOT/('START.html' if NL else f'START.{TAAL}.html')).read_text(encoding='utf-8'))
 kop = lambda id: doc.get_element_by_id(id).text_content()
 menu = [a.text_content() for a in doc.xpath('//nav[not(@class)]/a')]
@@ -83,8 +85,8 @@ def tekening(svgs):
     story.append(Table([im], hAlign='LEFT', style=[('LEFTPADDING', (0,0), (-1,-1), 0)]))
 def after(id):
     return doc.get_element_by_id(id).getnext()
-p('NOODKOMPAS','title')
-p('Offline noodgids • Nederland • 1.7.0' if NL else safe(doc.xpath('//title')[0].text)+' • 1.7.0','source')
+p(escape(NAAM),'title')
+p('Offline noodgids • Nederland • 1.7.1' if NL else safe(doc.xpath('//title')[0].text)+' • 1.7.1','source')
 if NL: p('Bewaar dit PDF-bestand in de lokale opslag van je telefoon of op je USB-stick. Test vóór een noodsituatie of het in vliegtuigstand opent.','body')
 else:
     p('<b>'+safe(doc.xpath('//*[contains(@class,"vertaalnoot")]')[0].text_content())+'</b>')
@@ -168,6 +170,6 @@ def footer(c,d):
     c.line(12*mm,12*mm,w-12*mm,12*mm)
     c.setFont('DV',8)
     c.setFillColor(brand)
-    c.drawString(12*mm,8*mm,'Noodkompas · offline')
+    c.drawString(12*mm,8*mm,NAAM+' · offline')
     c.drawRightString(w-12*mm,8*mm,str(d.page))
-SimpleDocTemplate(str(ROOT/('Noodkompas.pdf' if NL else f'Noodkompas.{TAAL}.pdf')),pagesize=A5,rightMargin=12*mm,leftMargin=12*mm,topMargin=10*mm,bottomMargin=16*mm,title='Noodkompas - '+menu[0], lang=TAAL,author='Noodkompas contributors').build(story,onFirstPage=footer,onLaterPages=footer)
+SimpleDocTemplate(str(ROOT/('Noodkompas.pdf' if NL else f'Noodkompas.{TAAL}.pdf')),pagesize=A5,rightMargin=12*mm,leftMargin=12*mm,topMargin=10*mm,bottomMargin=16*mm,title=NAAM+' - '+menu[0], lang=TAAL,author='Noodkompas contributors').build(story,onFirstPage=footer,onLaterPages=footer)

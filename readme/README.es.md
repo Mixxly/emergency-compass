@@ -1,10 +1,12 @@
-# Noodkompas 🧭
+# Brújula de emergencia 🧭
+
+*Noodkompas*
 
 [Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · **Español** · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
 Una guía de emergencia sin conexión para los Países Bajos. Funciona desde una memoria USB o un teléfono, sin cuenta, rastreadores ni internet. Es un proyecto independiente de código abierto, sin relación con el Gobierno neerlandés ni con la Cruz Roja.
 
-**[Abrir: Noodkompas](https://mixxly.github.io/noodkompas/START.es.html)**
+**[Abrir: Brújula de emergencia](https://mixxly.github.io/noodkompas/START.es.html)**
 
 ## Contenido
 

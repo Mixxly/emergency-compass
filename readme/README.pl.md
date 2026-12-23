@@ -1,10 +1,12 @@
-# Noodkompas 🧭
+# Kompas kryzysowy 🧭
+
+*Noodkompas*
 
 [Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **Polski** · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
 Poradnik na wypadek sytuacji kryzysowych w Holandii, działający bez internetu. Uruchomisz go z pendrive'a lub telefonu, bez konta i bez śledzenia. To niezależny projekt open source, niezwiązany z rządem Holandii ani z Czerwonym Krzyżem.
 
-**[Otwórz: Noodkompas](https://mixxly.github.io/noodkompas/START.pl.html)**
+**[Otwórz: Kompas kryzysowy](https://mixxly.github.io/noodkompas/START.pl.html)**
 
 ## Zawartość
 

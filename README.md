@@ -3,13 +3,13 @@
 | 🌍 | | |
 |---|---|---|
 | **Nederlands** | Noodgids die werkt zonder internet, op USB-stick, telefoon of computer. | [Open](https://mixxly.github.io/noodkompas/START.html) · [Uitleg](#uitleg) |
-| **English** | Emergency guide that works without internet, on a USB stick, phone or computer. | [Open](https://mixxly.github.io/noodkompas/START.en.html) · [Read more](readme/README.en.md) |
-| **Deutsch** | Notfallratgeber, der ohne Internet funktioniert: auf USB-Stick, Handy oder Computer. | [Öffnen](https://mixxly.github.io/noodkompas/START.de.html) · [Mehr lesen](readme/README.de.md) |
-| **Français** | Guide d'urgence utilisable sans internet, sur clé USB, téléphone ou ordinateur. | [Ouvrir](https://mixxly.github.io/noodkompas/START.fr.html) · [En savoir plus](readme/README.fr.md) |
-| **Español** | Guía de emergencias que funciona sin internet, en memoria USB, móvil u ordenador. | [Abrir](https://mixxly.github.io/noodkompas/START.es.html) · [Más información](readme/README.es.md) |
-| **Polski** | Poradnik kryzysowy działający bez internetu, na pendrivie, telefonie lub komputerze. | [Otwórz](https://mixxly.github.io/noodkompas/START.pl.html) · [Czytaj więcej](readme/README.pl.md) |
-| **Українська** | Посібник для надзвичайних ситуацій, що працює без інтернету: на USB, телефоні чи комп’ютері. | [Відкрити](https://mixxly.github.io/noodkompas/START.uk.html) · [Докладніше](readme/README.uk.md) |
-| **Türkçe** | İnternetsiz çalışan acil durum rehberi: USB bellekte, telefonda veya bilgisayarda. | [Aç](https://mixxly.github.io/noodkompas/START.tr.html) · [Devamını oku](readme/README.tr.md) |
+| **English** · Emergency Compass | Emergency guide that works without internet, on a USB stick, phone or computer. | [Open](https://mixxly.github.io/noodkompas/START.en.html) · [Read more](readme/README.en.md) |
+| **Deutsch** · Notfallkompass | Notfallratgeber, der ohne Internet funktioniert: auf USB-Stick, Handy oder Computer. | [Öffnen](https://mixxly.github.io/noodkompas/START.de.html) · [Mehr lesen](readme/README.de.md) |
+| **Français** · Boussole d'urgence | Guide d'urgence utilisable sans internet, sur clé USB, téléphone ou ordinateur. | [Ouvrir](https://mixxly.github.io/noodkompas/START.fr.html) · [En savoir plus](readme/README.fr.md) |
+| **Español** · Brújula de emergencia | Guía de emergencias que funciona sin internet, en memoria USB, móvil u ordenador. | [Abrir](https://mixxly.github.io/noodkompas/START.es.html) · [Más información](readme/README.es.md) |
+| **Polski** · Kompas kryzysowy | Poradnik kryzysowy działający bez internetu, na pendrivie, telefonie lub komputerze. | [Otwórz](https://mixxly.github.io/noodkompas/START.pl.html) · [Czytaj więcej](readme/README.pl.md) |
+| **Українська** · Аварійний компас | Посібник для надзвичайних ситуацій, що працює без інтернету: на USB, телефоні чи комп’ютері. | [Відкрити](https://mixxly.github.io/noodkompas/START.uk.html) · [Докладніше](readme/README.uk.md) |
+| **Türkçe** · Acil Durum Pusulası | İnternetsiz çalışan acil durum rehberi: USB bellekte, telefonda veya bilgisayarda. | [Aç](https://mixxly.github.io/noodkompas/START.tr.html) · [Devamını oku](readme/README.tr.md) |
 
 + 24: [TALEN / LANGUAGES](https://mixxly.github.io/noodkompas/TALEN.html)
 
@@ -85,6 +85,8 @@ Alleen de eigen code en documentatie vallen onder de MIT-licentie. De kaart van 
 Pagina's en PDF's opnieuw maken: `python3 scripts/build_talen.py`, `python3 scripts/build_paginas.py`, `python3 scripts/build_hulp.py`, `python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr` en altijd als laatste `python3 scripts/build_versie.py`. Verhoog bij een nieuwe uitgave het versienummer in `START.html`, `offline-worker.js` en de tests; daardoor zien gebruikers de update.
 
 ## Versie
+
+1.7.1 — 23 december 2026. De naam Noodkompas is in elke taal vertaald (`vertaling/naam.json`).
 
 1.7.0 — 23 december 2026. Eigen nood- en EHBO-kaarten per land. Per kaart staat erbij of die met een bron uit dat land is gecontroleerd.
 

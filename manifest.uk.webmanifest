@@ -1,0 +1,19 @@
+{
+  "name": "Аварійний компас",
+  "short_name": "Аварійний компас",
+  "lang": "uk",
+  "start_url": "./START.uk.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf2f2",
+  "theme_color": "#102e32",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "./START.uk.html"
+}

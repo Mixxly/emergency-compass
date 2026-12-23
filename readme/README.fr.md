@@ -1,10 +1,12 @@
-# Noodkompas 🧭
+# Boussole d'urgence 🧭
+
+*Noodkompas*
 
 [Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · **Français** · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
 Un guide d'urgence hors ligne pour les Pays-Bas. Il fonctionne depuis une clé USB ou un téléphone, sans compte, traceur ni internet. C'est un projet open source indépendant, sans lien avec le gouvernement néerlandais ni la Croix-Rouge.
 
-**[Ouvrir: Noodkompas](https://mixxly.github.io/noodkompas/START.fr.html)**
+**[Ouvrir: Boussole d'urgence](https://mixxly.github.io/noodkompas/START.fr.html)**
 
 ## Contenu
 

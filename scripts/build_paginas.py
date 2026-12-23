@@ -10,6 +10,7 @@ ZINNEN = ['Ik heb hulp nodig.', 'Bel een ambulance.', 'Waar is het ziekenhuis?',
 # Namen van (Nederlandse) bronnen en vaste namen blijven zoals ze zijn.
 VAST = re.compile(r'^(NOODKOMPAS /|Noodkompas$|© CC-BY|\[1\](Denk vooruit|Rode Kruis|Kiwix Reader|Organic Maps /))')
 
+NAAM = json.loads((ROOT/'vertaling/naam.json').read_text(encoding='utf-8'))
 BR = json.loads((ROOT/'vertaling/bronnen.json').read_text(encoding='utf-8'))
 EIND = {'[1]Denk vooruit – samenstellen noodpakket[2]': ('Denk vooruit', 'Noodpakket'), '[1]Denk vooruit – origineel informatieboekje[2]': ('Denk vooruit', '📗 Officiële noodgids'), '[1]Rode Kruis – officiële EHBO-bronnen[2]': ('Rode Kruis', 'EHBO')}
 def uitgever(t, c):
@@ -46,7 +47,8 @@ def bouw(nl, c):
     mist = []
     def f(m):
         t, tags = pak_in(m[4])
-        if t.startswith('NOODKOMPAS /'): return m[1]+m[4].replace('NEDERLAND', BR[c][2])+m[5]
+        if t.startswith('NOODKOMPAS /'): return m[1]+m[4].replace('NEDERLAND', BR[c][2]).replace('NOODKOMPAS', NAAM[c].replace('i', 'İ').replace('ı', 'I').upper() if c == 'tr' else NAAM[c].upper())+m[5]
+        if t == 'Noodkompas': return m[1]+NAAM[c]+m[5]
         if t in EIND: return m[1]+pak_uit('[1]'+uitgever(EIND[t][0], c)+' – '+re.sub(r'^\W+', '', d[EIND[t][1]])+'[2]', tags)+m[5]
         if not re.search(r'[A-Za-z]{2}', t) or '@@' in t or VAST.match(t): return m[0]
         b = re.match(r'(Bron|Bronnen): ', t)
@@ -76,7 +78,7 @@ def bouw(nl, c):
     geld = re.match(r'\[1\](.*?)\[2\]', d['[1]Contant geld[2][3]€70[4]Richtbedrag'])[1]
     q = lambda t: json.dumps(t, ensure_ascii=False)
     for a, b in {"' liter'":' '+d['liter'], "' onderdeel gevonden'":' '+d['onderdeel gevonden'], "' onderdelen gevonden'":' '+d['onderdelen gevonden'],
-                 "'Alle vinkjes wissen?'":d['Alle vinkjes wissen?'], "'Noodkompas - noodpakket 72 uur'":'Noodkompas - '+d['Noodpakket · 72 uur'], "'nl-NL'":c,
+                 "'Alle vinkjes wissen?'":d['Alle vinkjes wissen?'], "'Noodkompas - noodpakket 72 uur'":NAAM[c]+' - '+d['Noodpakket · 72 uur'], "'nl-NL'":c,
                  "'Water: '":d['Water']+': ', "'Contant geld: '":geld+': ', "'Noodplan'":d['Noodplan']}.items():
         assert js.count(a) == 1, (a, js.count(a)); js = js.replace(a, q(b))
     for a in [k for k in d if k.startswith(('Offline kopie wordt', 'De online versie', 'Offline opslag'))]:
@@ -85,6 +87,9 @@ def bouw(nl, c):
     for x in ("href=\"Noodkompas.pdf\"", "'Noodkompas.pdf'", "'START.html','"):
         assert x in s, x
     s = s.replace('.html#nl"', f'.html#{c}"')
+    m = json.loads((ROOT/'manifest.webmanifest').read_text(encoding='utf-8')); m.update(name=NAAM[c], short_name=NAAM[c], lang=c, id=f'./{bestand(c)}', start_url=f'./{bestand(c)}')
+    (ROOT/f'manifest.{c}.webmanifest').write_text(json.dumps(m, ensure_ascii=False, indent=2)+'\n', encoding='utf-8')
+    assert 'href="manifest.webmanifest"' in s; s = s.replace('href="manifest.webmanifest"', f'href="manifest.{c}.webmanifest"')
     return s.replace('href="Noodkompas.pdf"', f'href="Noodkompas.{c}.pdf"').replace("'Noodkompas.pdf'", f"'Noodkompas.{c}.pdf'").replace("'START.html','", f"'START.{c}.html','")
 
 if __name__ == '__main__':

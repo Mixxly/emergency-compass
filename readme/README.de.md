@@ -1,10 +1,12 @@
-# Noodkompas 🧭
+# Notfallkompass 🧭
+
+*Noodkompas*
 
 [Nederlands](../README.md) · [English](README.en.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
 Ein Offline-Notfallratgeber für die Niederlande. Er läuft von einem USB-Stick oder Handy, ohne Konto, Tracker oder Internet. Dies ist ein unabhängiges Open-Source-Projekt ohne Verbindung zur niederländischen Regierung oder zum Roten Kreuz.
 
-**[Öffnen: Noodkompas](https://mixxly.github.io/noodkompas/START.de.html)**
+**[Öffnen: Notfallkompass](https://mixxly.github.io/noodkompas/START.de.html)**
 
 ## Inhalt
 

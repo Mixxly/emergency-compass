@@ -1,0 +1,19 @@
+{
+  "name": "Acil Durum Pusulası",
+  "short_name": "Acil Durum Pusulası",
+  "lang": "tr",
+  "start_url": "./START.tr.html",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#edf2f2",
+  "theme_color": "#102e32",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ],
+  "id": "./START.tr.html"
+}

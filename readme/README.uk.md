@@ -1,10 +1,12 @@
-# Noodkompas 🧭
+# Аварійний компас 🧭
+
+*Noodkompas*
 
 [Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · **Українська** · [Türkçe](README.tr.md)
 
 Посібник на випадок надзвичайних ситуацій у Нідерландах, який працює без інтернету. Його можна відкрити з USB-флешки або телефону, без облікового запису та стеження. Це незалежний проєкт із відкритим кодом, не пов'язаний з урядом Нідерландів чи Червоним Хрестом.
 
-**[Відкрити: Noodkompas](https://mixxly.github.io/noodkompas/START.uk.html)**
+**[Відкрити: Аварійний компас](https://mixxly.github.io/noodkompas/START.uk.html)**
 
 ## Що всередині
 

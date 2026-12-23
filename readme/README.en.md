@@ -1,10 +1,12 @@
-# Noodkompas 🧭
+# Emergency Compass 🧭
+
+*Noodkompas*
 
 [Nederlands](../README.md) · **English** · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
 An offline emergency guide for the Netherlands. It runs from a USB stick or phone, without an account, trackers or internet. This is an independent open-source project, not affiliated with the Dutch government or the Red Cross.
 
-**[Open: Noodkompas](https://mixxly.github.io/noodkompas/START.en.html)**
+**[Open: Emergency Compass](https://mixxly.github.io/noodkompas/START.en.html)**
 
 ## What is in it
 
