@@ -1,0 +1,32 @@
+name: "Device test"
+description: "Report how Noodkompas works on a real device"
+title: "Device test: "
+body:
+  - type: markdown
+    attributes:
+      value: "You may write in any language. Issues are public: do not share personal or medical data."
+  - type: input
+    id: f0
+    attributes:
+      label: "Device, operating system and browser"
+      description: "For example: Samsung A54, Android 16, Chrome"
+    validations:
+      required: true
+  - type: checkboxes
+    id: f1
+    attributes:
+      label: "What worked?"
+      options:
+        - label: "START.html opens from a USB stick or local storage"
+        - label: "The website opens in airplane mode after one visit"
+        - label: "The PDF opens in airplane mode"
+        - label: "KAART.html shows my GPS position"
+        - label: "ZOEK.html finds a hospital"
+        - label: "KLUIS.html creates and reopens a vault"
+        - label: "BIJWERKEN.html updates the USB stick (Chrome or Edge on a computer)"
+  - type: textarea
+    id: f2
+    attributes:
+      label: "What went wrong or was unclear?"
+    validations:
+      required: true

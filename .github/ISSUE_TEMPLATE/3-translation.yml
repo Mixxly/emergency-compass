@@ -1,0 +1,25 @@
+name: "Translation correction"
+description: "For native speakers"
+title: "Translation: "
+body:
+  - type: markdown
+    attributes:
+      value: "You may write in any language. Issues are public: do not share personal or medical data."
+  - type: input
+    id: f0
+    attributes:
+      label: "Language and page"
+    validations:
+      required: true
+  - type: textarea
+    id: f1
+    attributes:
+      label: "Current text"
+    validations:
+      required: true
+  - type: textarea
+    id: f2
+    attributes:
+      label: "Better text"
+    validations:
+      required: true

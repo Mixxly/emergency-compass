@@ -1,0 +1,33 @@
+name: "First-aid review"
+description: "For people with a valid first-aid certificate, instructors and clinicians"
+title: "First-aid review: "
+body:
+  - type: markdown
+    attributes:
+      value: "You may write in any language. Issues are public: do not share personal or medical data."
+  - type: input
+    id: f0
+    attributes:
+      label: "Your qualification"
+      description: "For example: first-aid instructor. No certificate number needed."
+    validations:
+      required: true
+  - type: input
+    id: f1
+    attributes:
+      label: "Which card and which country?"
+    validations:
+      required: true
+  - type: textarea
+    id: f2
+    attributes:
+      label: "What is wrong, missing or unclear?"
+    validations:
+      required: true
+  - type: input
+    id: f3
+    attributes:
+      label: "Source for the correction"
+      description: "Link to an official guideline"
+    validations:
+      required: true

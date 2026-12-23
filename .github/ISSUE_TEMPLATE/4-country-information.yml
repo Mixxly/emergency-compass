@@ -1,0 +1,27 @@
+name: "Country information"
+description: "Correct or add emergency numbers and care for a country"
+title: "Country: "
+body:
+  - type: markdown
+    attributes:
+      value: "You may write in any language. Issues are public: do not share personal or medical data."
+  - type: input
+    id: f0
+    attributes:
+      label: "Country"
+    validations:
+      required: true
+  - type: textarea
+    id: f1
+    attributes:
+      label: "What should change or be added?"
+      description: "Emergency numbers, doctor, poisoning, gas, power cut, warnings, water"
+    validations:
+      required: true
+  - type: input
+    id: f2
+    attributes:
+      label: "Official source"
+      description: "Link to a government website"
+    validations:
+      required: true
