@@ -2,38 +2,88 @@
 
 *Noodkompas*
 
-[Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · **Français** · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
+[English](../README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · **Français** · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
-Un guide d'urgence hors ligne pour les Pays-Bas. Il fonctionne depuis une clé USB ou un téléphone, sans compte, traceur ni internet. C'est un projet open source indépendant, sans lien avec le gouvernement néerlandais ni la Croix-Rouge.
+Un guide d'urgence en plusieurs langues que vous gardez vous-même. Il fonctionne sans internet, sans compte et sans traceur. C'est un projet open source indépendant, sans lien avec SOSStick, un gouvernement, la Croix-Rouge ou Kiwix.
 
 **[Ouvrir: Boussole d'urgence](https://mixxly.github.io/noodkompas/START.fr.html)**
 
-## Contenu
+## Que contient-il ?
 
-- Choisissez votre pays, indépendamment de la langue : numéros d'urgence, soins, gaz, électricité et alertes pour 11 pays. Les fiches ✓ suivent les consignes du pays ; les fiches ⚠ ne sont pas encore vérifiées et suivent les consignes néerlandaises.
-- 15 fiches d'urgence et 15 fiches de premiers secours avec dessins.
-- Calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence.
-- `KAART.html` : carte des Pays-Bas avec votre position GPS.
-- `ZOEK.html` : hôpital, pharmacie et DAE les plus proches dans 9 pays.
-- `ZINNEN.html` : guide de conversation. `BIBLIOTHEEK.html` : 88 ouvrages hors ligne. `KLUIS.html` : coffre-fort chiffré.
-- `BIJWERKEN.html` : met à jour votre clé USB, avec barre de progression (Chrome ou Edge).
-- Informations d'urgence courtes dans 24 autres langues : `TALEN.html`.
-- Les traductions sont automatiques et n'ont pas été vérifiées par des locuteurs natifs.
+- **Choisissez votre pays, indépendamment de la langue :** numéros d'urgence, soins, gaz, électricité et alertes pour 11 pays : Pays-Bas, Turquie, Allemagne, Belgique, France, Espagne, Pologne, Ukraine, Royaume-Uni, Autriche et Suisse. Les fiches ✓ ont été comparées à une source du pays. Les fiches ⚠ ne sont pas encore vérifiées et suivent la consigne néerlandaise.
+- 15 fiches d'urgence : panne d'électricité, monoxyde de carbone, incendie, tempête, sirène, évacuation, 112 injoignable, etc.
+- 15 fiches de premiers secours, dont 10 avec dessins : réanimation, étouffement, AVC, intoxication, etc.
+- Recherche, calculateur de réserves pour 72 heures, liste de contrôle et plan d'urgence à remplir. Pour les Pays-Bas, aussi les radios d'urgence avec leur fréquence FM.
+- Le guide complet avec PDF en 8 langues, et des informations d'urgence courtes dans 24 autres (`TALEN.html`).
+- `KAART.html` : carte des Pays-Bas avec votre position GPS. Des [zips séparés](https://github.com/Mixxly/noodkompas/tree/kaarten) ajoutent le détail des rues.
+- `ZOEK.html` : hôpital, pharmacie ou DAE le plus proche aux Pays-Bas, en Belgique, en Allemagne, au Luxembourg, en France, en Espagne, en Pologne, au Danemark et en Suède.
+- `ZINNEN.html` : guide de conversation avec 20 phrases en 8 langues et 2 phrases d'urgence dans 24 autres.
+- `BIBLIOTHEEK.html` : 88 ouvrages à télécharger à l'avance et à lire hors ligne avec Kiwix.
+- `KLUIS.html` : coffre-fort chiffré pour documents (AES-256-GCM, PBKDF2 avec 600 000 itérations).
+- `BIJWERKEN.html` : met à jour votre clé USB, avec barre de progression (Chrome ou Edge sur ordinateur). Via le site web, cela peut aussi se faire tout seul dès que vous branchez la clé.
+- Avec internet, la page d'accueil vérifie sur GitHub s'il existe une nouvelle version. Aucune donnée personnelle n'est envoyée.
 
 ## Pour commencer
 
-1. [Téléchargez le ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip) et décompressez-le entièrement, par exemple sur une clé USB.
-2. Ouvrez `START.fr.html`. Vous pouvez changer de langue en haut. 24 autres langues se trouvent dans `TALEN.html`.
-3. Sur téléphone : enregistrez [Noodkompas.fr.pdf](../Noodkompas.fr.pdf) et testez-le en mode avion.
+**[Tout télécharger en ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** ou **[télécharger seulement le PDF](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.fr.pdf)**.
+
+1. Décompressez tout le ZIP, par exemple sur une clé USB.
+2. Ouvrez `START.fr.html` depuis la clé. Vous n'avez rien à installer.
+3. **Téléphone :** enregistrez `Noodkompas.fr.pdf` sur l'appareil et testez-le en mode avion. Le calculateur et les cases à cocher ne fonctionnent que dans la page HTML.
+4. **Site web :** ouvrez [Boussole d'urgence](https://mixxly.github.io/noodkompas/START.fr.html) une fois avec internet et attendez le message indiquant que la copie hors ligne est prête. Un navigateur peut effacer cette copie, gardez donc aussi le PDF.
+
+## Ressources supplémentaires
+
+Ces téléchargements sont facultatifs mais utiles. Ils se trouvent aussi sur la page d'accueil, sous Bibliothèque.
+
+- Brochure d'urgence du gouvernement néerlandais (en néerlandais) : [brochure](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) et [liste de contrôle](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/05/20/een-noodpakket-samenstellen/een-noodpakket-samenstellen.pdf). Les [traductions](https://www.denkvooruit.nl/vertalingen) sont sur le site du gouvernement.
+- [Kiwix 2.5.1 pour Windows](https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64_2.5.1.zip) ou [Kiwix pour d'autres appareils](https://kiwix.org/en/downloads/).
+- [Sélection de la Wikipédia néerlandaise, octobre 2026](https://download.kiwix.org/zim/wikipedia/wikipedia_nl_top_nopic_2026-10.zim). D'autres langues sont dans le [catalogue Kiwix](https://browse.library.kiwix.org/).
+
+Ces codes SHA-256 permettent de vérifier un téléchargement :
+
+| Fichier | SHA-256 |
+|---|---|
+| Kiwix 2.5.1 (Windows) | `56ad5b3a86010c2c74db63a717d087cfbdcdbe71a0d7fca0655f90ef1d80593f` |
+| Wikipedia (nl) | `4093c57f427fe085fff75d11c252a8d90c86d2fcc7b216c66e73609542845367` |
+
+Testez tout avant de vous y fier. Pour des raisons de sécurité, une clé USB ne démarre pas toute seule ; vous ouvrez le fichier vous-même.
 
 ## Sécurité
 
-Ceci est une aide à la préparation, pas un système d'alerte officiel ni un avis médical certifié. En cas de danger immédiat, appelez le **112** et suivez les services de secours.
+Ceci est une aide à la préparation, pas un système d'alerte officiel ni un avis médical certifié. En cas de danger immédiat, appelez le **112** ou le numéro d'urgence de votre pays et suivez les consignes. Suivez une formation aux premiers secours et gardez aussi des informations sur papier.
+
+Ne mettez jamais de documents personnels dans ce dépôt. `KLUIS.html` n'envoie rien, mais n'a pas été vérifié par un expert indépendant. Sans la phrase secrète, le contenu est définitivement perdu. Faites au moins deux copies et vérifiez tout tous les six mois.
 
 ## Traductions
 
-Les traductions sont automatiques et n'ont pas été vérifiées par des locuteurs natifs. La version néerlandaise fait foi. Les corrections de `vertaling/fr.json` ou de cette page sont bienvenues.
+La version néerlandaise est la source. Les traductions sont automatiques et n'ont pas encore été vérifiées par des locuteurs natifs. [Améliorer une traduction](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
 
-## Licence
+## Sources et licences
 
-Code et documentation : MIT. Carte : CC-BY Kadaster, 2026 (CC BY 4.0). Détails dans le [README néerlandais](../README.md).
+- Informations d'urgence et premiers secours pour les Pays-Bas : [Denk vooruit](https://www.denkvooruit.nl/) et [Croix-Rouge néerlandaise](https://www.rodekruis.nl/ehbo/), en bref et reformulées. Les sources par pays figurent sur les fiches.
+- Carte des Pays-Bas : CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), via [PDOK](https://www.pdok.nl/).
+- `zoekdata/` : © contributeurs [OpenStreetMap](https://www.openstreetmap.org/copyright), décembre 2026, ODbL. La liste n'est pas complète.
+- [Kiwix](https://kiwix.org/) et les livres ont leurs propres licences.
+- Notre code et notre documentation : [MIT](../LICENSE).
+
+Pas encore fait : tests sur de vrais appareils, vérification des fiches de premiers secours par un spécialiste et vérification des traductions. Voir la [feuille de route](../ROADMAP.md).
+
+## Pour les développeurs
+
+Testez avec `node tests/test.mjs` (Node.js 18 ou plus récent).
+
+Recréez les fichiers dans cet ordre :
+
+```sh
+python3 scripts/build_readme.py
+python3 scripts/build_talen.py
+python3 scripts/build_paginas.py
+python3 scripts/build_hulp.py
+python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr
+python3 scripts/build_versie.py
+```
+
+## Versions
+
+Toutes les modifications sont dans le [journal des modifications](../CHANGELOG.md).

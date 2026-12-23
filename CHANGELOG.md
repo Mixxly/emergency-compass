@@ -1,0 +1,43 @@
+# Changelog
+
+[English](#english) · [Nederlands](#nederlands)
+
+## English
+
+1.7.1 — 23 December 2026. The product name is translated in every language (`vertaling/naam.json`).
+
+1.7.0 — 23 December 2026. Country-specific emergency and first-aid cards. Each card shows whether it was checked against a source from that country.
+
+1.6.0 — 23 December 2026. Choose your country: emergency numbers, care and warnings for eleven countries, separate from language. Sitemap for search engines.
+
+1.5.2 — 23 December 2026. Source names, countries and book titles translated; visitors get their own language, or English.
+
+1.5.1 — 23 December 2026. Progress bar during updates.
+
+1.5.0 — 23 December 2026. Automatic updates for a plugged-in USB stick through the website or app.
+
+1.4.0 — 23 December 2026. Seven new emergency cards, seven new first-aid cards, drawings, emergency radio stations, map with GPS, search, library, phrasebook, document vault and one-button updates.
+
+1.3.0 — 22 December 2026. The complete page and PDF in 8 languages, with language selection.
+
+1.2.0 — 22 December 2026. New emergency cards (carbon monoxide, 112 unreachable), more first aid, a fill-in emergency plan, 32 languages and the map of the Netherlands included. All cmd and PowerShell files replaced by ordinary download links.
+
+## Nederlands
+
+1.7.1 — 23 december 2026. De naam Noodkompas is in elke taal vertaald (`vertaling/naam.json`).
+
+1.7.0 — 23 december 2026. Eigen nood- en EHBO-kaarten per land. Per kaart staat erbij of die met een bron uit dat land is gecontroleerd.
+
+1.6.0 — 23 december 2026. Kies je land: noodnummers, zorg en waarschuwingen voor elf landen, los van de taal. Sitemap voor zoekmachines.
+
+1.5.2 — 23 december 2026. Ook bronnamen, landen en boektitels vertaald; elke bezoeker krijgt zijn eigen taal of anders Engels.
+
+1.5.1 — 23 december 2026. Voortgangsbalk tijdens het bijwerken.
+
+1.5.0 — 23 december 2026. Een ingestoken USB-stick automatisch bijwerken via de website of app.
+
+1.4.0 — 23 december 2026. Zeven nieuwe noodkaarten, zeven nieuwe EHBO-kaarten, tekeningen, rampenzenders, kaart met GPS, zoeker, bibliotheek, zinnenboek, documentenkluis en bijwerken met één knop.
+
+1.3.0 — 22 december 2026. De hele pagina en de PDF in 8 talen, met taalkeuze.
+
+1.2.0 — 22 december 2026. Nieuwe noodkaarten (koolmonoxide, 112 onbereikbaar), meer EHBO, invulbaar noodplan, 32 talen en de kaart van Nederland standaard erbij. Alle cmd- en PowerShell-bestanden zijn vervangen door gewone downloadlinks.

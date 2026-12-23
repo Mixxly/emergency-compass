@@ -2,38 +2,88 @@
 
 *Noodkompas*
 
-[Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **Polski** · [Українська](README.uk.md) · [Türkçe](README.tr.md)
+[English](../README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · **Polski** · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
-Poradnik na wypadek sytuacji kryzysowych w Holandii, działający bez internetu. Uruchomisz go z pendrive'a lub telefonu, bez konta i bez śledzenia. To niezależny projekt open source, niezwiązany z rządem Holandii ani z Czerwonym Krzyżem.
+Poradnik kryzysowy w wielu językach, który przechowujesz u siebie. Działa bez internetu, konta i śledzenia. To niezależny projekt open source, niezwiązany z SOSStick, żadnym rządem, Czerwonym Krzyżem ani Kiwix.
 
 **[Otwórz: Kompas kryzysowy](https://mixxly.github.io/noodkompas/START.pl.html)**
 
-## Zawartość
+## Co zawiera?
 
-- Wybierz kraj niezależnie od języka: numery alarmowe, opieka medyczna, gaz, prąd i ostrzeżenia dla 11 krajów. Karty z ✓ są zgodne z wytycznymi danego kraju; karty z ⚠ nie są jeszcze sprawdzone i podają wytyczne holenderskie.
-- 15 kart kryzysowych i 15 kart pierwszej pomocy z rysunkami.
-- Kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny.
-- `KAART.html`: mapa Holandii z twoją pozycją GPS.
-- `ZOEK.html`: najbliższy szpital, apteka i AED w 9 krajach.
-- `ZINNEN.html`: rozmówki. `BIBLIOTHEEK.html`: 88 książek offline. `KLUIS.html`: szyfrowany sejf na dokumenty.
-- `BIJWERKEN.html`: aktualizuje pendrive, z paskiem postępu (Chrome lub Edge).
-- Krótkie informacje alarmowe w 24 innych językach: `TALEN.html`.
-- Tłumaczenia są automatyczne i nie zostały sprawdzone przez rodzimych użytkowników języka.
+- **Wybierz kraj niezależnie od języka:** numery alarmowe, opieka medyczna, gaz, prąd i ostrzeżenia dla 11 krajów: Holandii, Turcji, Niemiec, Belgii, Francji, Hiszpanii, Polski, Ukrainy, Wielkiej Brytanii, Austrii i Szwajcarii. Karty z ✓ porównano ze źródłem z danego kraju. Karty z ⚠ nie zostały jeszcze sprawdzone i podają wytyczne holenderskie.
+- 15 kart kryzysowych: awaria prądu, tlenek węgla, pożar, burza, syrena, ewakuacja, brak połączenia z 112 i inne.
+- 15 kart pierwszej pomocy, w tym 10 z rysunkami: resuscytacja, zadławienie, udar, zatrucie i inne.
+- Wyszukiwarka, kalkulator zapasów na 72 godziny, lista kontrolna i plan awaryjny do wypełnienia. Dla Holandii także stacje radiowe nadające w razie katastrofy, z częstotliwością FM.
+- Cały poradnik z PDF w 8 językach oraz krótkie informacje alarmowe w 24 innych (`TALEN.html`).
+- `KAART.html`: mapa Holandii z twoją pozycją GPS. Szczegóły ulic są w [osobnych plikach zip](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `ZOEK.html`: najbliższy szpital, apteka lub AED w Holandii, Belgii, Niemczech, Luksemburgu, Francji, Hiszpanii, Polsce, Danii i Szwecji.
+- `ZINNEN.html`: rozmówki z 20 zdaniami w 8 językach i 2 zdaniami alarmowymi w 24 innych.
+- `BIBLIOTHEEK.html`: 88 publikacji do pobrania wcześniej i czytania offline w Kiwix.
+- `KLUIS.html`: szyfrowany sejf na dokumenty (AES-256-GCM, PBKDF2 z 600 000 iteracji).
+- `BIJWERKEN.html`: aktualizuje pendrive, z paskiem postępu (Chrome lub Edge na komputerze). Przez stronę internetową może się to dziać samo po podłączeniu pendrive'a.
+- Z internetem strona startowa sprawdza na GitHubie, czy jest nowa wersja. Żadne dane osobowe nie są wysyłane.
 
-## Jak zacząć
+## Szybki start
 
-1. [Pobierz plik ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip) i rozpakuj go w całości, na przykład na pendrive.
-2. Otwórz `START.pl.html`. Język zmienisz u góry strony. Kolejne 24 języki są w `TALEN.html`.
-3. W telefonie: zapisz [Noodkompas.pl.pdf](../Noodkompas.pl.pdf) i sprawdź go w trybie samolotowym.
+**[Pobierz wszystko jako ZIP](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** lub **[pobierz tylko PDF](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.pl.pdf)**.
+
+1. Rozpakuj cały plik ZIP, na przykład na pendrive.
+2. Otwórz `START.pl.html` z pendrive'a. Niczego nie trzeba instalować.
+3. **Telefon:** zapisz `Noodkompas.pl.pdf` w urządzeniu i sprawdź w trybie samolotowym. Kalkulator i pola wyboru działają tylko na stronie HTML.
+4. **Strona internetowa:** otwórz [Kompas kryzysowy](https://mixxly.github.io/noodkompas/START.pl.html) raz z internetem i poczekaj na komunikat, że kopia offline jest gotowa. Przeglądarka może usunąć tę kopię, więc zachowaj też PDF.
+
+## Dodatkowe materiały
+
+Te pliki nie są konieczne, ale przydatne. Znajdziesz je też na stronie startowej w dziale Biblioteka.
+
+- Broszura kryzysowa rządu Holandii (po niderlandzku): [broszura](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) i [lista kontrolna](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/05/20/een-noodpakket-samenstellen/een-noodpakket-samenstellen.pdf). [Tłumaczenia](https://www.denkvooruit.nl/vertalingen) są na stronie rządowej.
+- [Kiwix 2.5.1 dla Windows](https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64_2.5.1.zip) lub [Kiwix dla innych urządzeń](https://kiwix.org/en/downloads/).
+- [Wybór z niderlandzkiej Wikipedii, październik 2026](https://download.kiwix.org/zim/wikipedia/wikipedia_nl_top_nopic_2026-10.zim). Inne języki są w [katalogu Kiwix](https://browse.library.kiwix.org/).
+
+Tymi kodami SHA-256 sprawdzisz pobrany plik:
+
+| Plik | SHA-256 |
+|---|---|
+| Kiwix 2.5.1 (Windows) | `56ad5b3a86010c2c74db63a717d087cfbdcdbe71a0d7fca0655f90ef1d80593f` |
+| Wikipedia (nl) | `4093c57f427fe085fff75d11c252a8d90c86d2fcc7b216c66e73609542845367` |
+
+Sprawdź wszystko, zanim na tym polegniesz. Ze względów bezpieczeństwa pendrive nie uruchamia się sam; plik otwierasz samodzielnie.
 
 ## Bezpieczeństwo
 
-To pomoc w przygotowaniach, a nie oficjalny system ostrzegania ani certyfikowana porada medyczna. W bezpośrednim niebezpieczeństwie zadzwoń pod **112** i stosuj się do poleceń służb ratunkowych.
+To pomoc w przygotowaniach, a nie oficjalny system ostrzegania ani certyfikowana porada medyczna. W bezpośrednim zagrożeniu dzwoń pod **112** lub numer alarmowy swojego kraju i słuchaj dyspozytora. Zapisz się na kurs pierwszej pomocy i trzymaj informacje także na papierze.
+
+Nigdy nie umieszczaj dokumentów osobistych w tym repozytorium. `KLUIS.html` niczego nie wysyła, ale nie sprawdził go niezależny ekspert. Bez hasła zawartość przepada na zawsze. Zrób co najmniej dwie kopie i sprawdzaj wszystko co pół roku.
 
 ## Tłumaczenia
 
-Tłumaczenia powstały automatycznie i nie zostały sprawdzone przez rodzimych użytkowników języka. Rozstrzygająca jest wersja niderlandzka. Poprawki do `vertaling/pl.json` lub tej strony są mile widziane.
+Źródłem jest wersja niderlandzka. Tłumaczenia są automatyczne i nie zostały jeszcze sprawdzone przez rodzimych użytkowników języka. [Popraw tłumaczenie](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
 
-## Licencja
+## Źródła i licencje
 
-Kod i dokumentacja: MIT. Mapa: CC-BY Kadaster, 2026 (CC BY 4.0). Szczegóły w [niderlandzkim README](../README.md).
+- Informacje kryzysowe i pierwsza pomoc dla Holandii: [Denk vooruit](https://www.denkvooruit.nl/) i [Holenderski Czerwony Krzyż](https://www.rodekruis.nl/ehbo/), krótko i własnymi słowami. Źródła dla poszczególnych krajów są na kartach.
+- Mapa Holandii: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), przez [PDOK](https://www.pdok.nl/).
+- `zoekdata/`: © współtwórcy [OpenStreetMap](https://www.openstreetmap.org/copyright), grudzień 2026, ODbL. Lista nie jest pełna.
+- [Kiwix](https://kiwix.org/) i książki mają własne licencje.
+- Własny kod i dokumentacja: [MIT](../LICENSE).
+
+Jeszcze niezrobione: testy na prawdziwych urządzeniach, sprawdzenie kart pierwszej pomocy przez specjalistę i sprawdzenie tłumaczeń. Zobacz [plan rozwoju](../ROADMAP.md).
+
+## Dla programistów
+
+Testuj poleceniem `node tests/test.mjs` (Node.js 18 lub nowszy).
+
+Odtwórz pliki w tej kolejności:
+
+```sh
+python3 scripts/build_readme.py
+python3 scripts/build_talen.py
+python3 scripts/build_paginas.py
+python3 scripts/build_hulp.py
+python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr
+python3 scripts/build_versie.py
+```
+
+## Wersje
+
+Wszystkie zmiany są w [dzienniku zmian](../CHANGELOG.md).

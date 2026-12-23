@@ -2,38 +2,88 @@
 
 *Noodkompas*
 
-[Nederlands](../README.md) · [English](README.en.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · **Türkçe**
+[English](../README.md) · [Nederlands](README.nl.md) · [Deutsch](README.de.md) · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · **Türkçe**
 
-Hollanda için internetsiz çalışan bir acil durum rehberi. USB bellekten veya telefondan, hesap, izleyici ya da internet olmadan çalışır. Bağımsız bir açık kaynak projesidir; Hollanda hükümeti veya Kızılhaç ile bağlantısı yoktur.
+Kendiniz sakladığınız, birden çok dilde bir acil durum rehberi. İnternet, hesap veya izleyici olmadan çalışır. Bu bağımsız bir açık kaynak projesidir; SOSStick, herhangi bir hükümet, Kızılhaç veya Kiwix ile bağlantısı yoktur.
 
 **[Aç: Acil Durum Pusulası](https://mixxly.github.io/noodkompas/START.tr.html)**
 
-## İçindekiler
+## İçinde neler var?
 
-- Ülkenizi dilden bağımsız seçin: 11 ülke için acil numaralar, sağlık hizmetleri, gaz, elektrik ve uyarılar. ✓ işaretli kartlar o ülkenin kurallarına uyar; ⚠ işaretli kartlar henüz kontrol edilmedi ve Hollanda kurallarına dayanır.
-- Çizimli 15 acil durum kartı ve 15 ilk yardım kartı.
-- 72 saatlik stok hesaplayıcı, kontrol listesi ve acil durum planı.
-- `KAART.html`: GPS konumunuzla Hollanda haritası.
-- `ZOEK.html`: 9 ülkede en yakın hastane, eczane ve OED.
-- `ZINNEN.html`: konuşma kılavuzu. `BIBLIOTHEEK.html`: 88 çevrimdışı kitap. `KLUIS.html`: şifreli belge kasası.
-- `BIJWERKEN.html`: USB belleğinizi ilerleme çubuğuyla günceller (Chrome veya Edge).
-- 24 dilde daha kısa acil durum bilgisi: `TALEN.html`.
-- Çeviriler otomatik yapılmıştır ve ana dili konuşanlarca kontrol edilmemiştir.
+- **Ülkenizi dilden bağımsız seçin:** 11 ülke için acil numaralar, sağlık hizmetleri, gaz, elektrik ve uyarılar: Hollanda, Türkiye, Almanya, Belçika, Fransa, İspanya, Polonya, Ukrayna, Birleşik Krallık, Avusturya ve İsviçre. ✓ işaretli kartlar o ülkeden bir kaynakla karşılaştırıldı. ⚠ işaretli kartlar henüz kontrol edilmedi ve Hollanda kuralına dayanır.
+- 15 acil durum kartı: elektrik kesintisi, karbonmonoksit, yangın, fırtına, siren, tahliye, 112'ye ulaşılamaması ve diğerleri.
+- 15 ilk yardım kartı, 10'u çizimli: canlandırma, solunum yolu tıkanması, inme, zehirlenme ve diğerleri.
+- Arama, 72 saatlik stok hesaplayıcı, kontrol listesi ve kendinizin doldurduğu bir acil durum planı. Hollanda için ayrıca FM frekanslarıyla afet radyoları.
+- PDF dahil tüm rehber 8 dilde, kısa acil durum bilgisi 24 dilde daha (`TALEN.html`).
+- `KAART.html`: GPS konumunuzla Hollanda haritası. Sokak ayrıntıları için [ayrı zip dosyaları](https://github.com/Mixxly/noodkompas/tree/kaarten) vardır.
+- `ZOEK.html`: Hollanda, Belçika, Almanya, Lüksemburg, Fransa, İspanya, Polonya, Danimarka ve İsveç'te en yakın hastane, eczane veya OED.
+- `ZINNEN.html`: 8 dilde 20 cümle ve 24 dilde 2 acil durum cümlesi içeren konuşma kılavuzu.
+- `BIBLIOTHEEK.html`: önceden indirip Kiwix ile çevrimdışı okuyabileceğiniz 88 başvuru kaynağı.
+- `KLUIS.html`: şifreli belge kasası (AES-256-GCM, 600.000 turlu PBKDF2).
+- `BIJWERKEN.html`: USB belleğinizi ilerleme çubuğuyla günceller (bilgisayarda Chrome veya Edge). Web sitesi üzerinden, belleği taktığınızda kendiliğinden de olabilir.
+- İnternet varken başlangıç sayfası GitHub'da yeni sürüm olup olmadığına bakar. Kişisel veri gönderilmez.
 
 ## Başlarken
 
-1. [ZIP dosyasını indirin](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip) ve tamamını çıkarın, örneğin bir USB belleğe.
-2. `START.tr.html` dosyasını açın. Dili üstten değiştirebilirsiniz. 24 dil daha `TALEN.html` dosyasındadır.
-3. Telefonda: [Noodkompas.tr.pdf](../Noodkompas.tr.pdf) dosyasını kaydedin ve uçak modunda deneyin.
+**[Hepsini ZIP olarak indirin](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** veya **[yalnızca PDF'yi indirin](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.tr.pdf)**.
+
+1. ZIP dosyasının tamamını çıkarın, örneğin bir USB belleğe.
+2. Bellekten `START.tr.html` dosyasını açın. Hiçbir şey kurmanız gerekmez.
+3. **Telefon:** `Noodkompas.tr.pdf` dosyasını cihazınıza kaydedin ve uçak modunda deneyin. Hesaplayıcı ve işaret kutuları yalnızca HTML sayfasında çalışır.
+4. **Web sitesi:** [Acil Durum Pusulası](https://mixxly.github.io/noodkompas/START.tr.html) sayfasını internet varken bir kez açın ve çevrimdışı kopyanın hazır olduğu mesajını bekleyin. Tarayıcı bu kopyayı silebilir; bu yüzden PDF'yi de saklayın.
+
+## Ek kaynaklar
+
+Bu indirmeler gerekli değildir ama yararlıdır. Başlangıç sayfasında Kütüphane bölümünde de bulunur.
+
+- Hollanda hükümetinin acil durum kitapçığı (Felemenkçe): [kitapçık](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) ve [kontrol listesi](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/05/20/een-noodpakket-samenstellen/een-noodpakket-samenstellen.pdf). [Çeviriler](https://www.denkvooruit.nl/vertalingen) hükümetin sitesindedir.
+- [Windows için Kiwix 2.5.1](https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64_2.5.1.zip) veya [diğer cihazlar için Kiwix](https://kiwix.org/en/downloads/).
+- [Felemenkçe Vikipedi seçkisi, Ekim 2026](https://download.kiwix.org/zim/wikipedia/wikipedia_nl_top_nopic_2026-10.zim). Diğer diller [Kiwix kataloğunda](https://browse.library.kiwix.org/).
+
+İndirilen dosyayı bu SHA-256 kodlarıyla kontrol edebilirsiniz:
+
+| Dosya | SHA-256 |
+|---|---|
+| Kiwix 2.5.1 (Windows) | `56ad5b3a86010c2c74db63a717d087cfbdcdbe71a0d7fca0655f90ef1d80593f` |
+| Wikipedia (nl) | `4093c57f427fe085fff75d11c252a8d90c86d2fcc7b216c66e73609542845367` |
+
+Güvenmeden önce her şeyi deneyin. Güvenlik nedeniyle USB bellek kendiliğinden başlamaz; dosyayı siz açarsınız.
 
 ## Güvenlik
 
-Bu bir hazırlık yardımcısıdır; resmî bir uyarı sistemi veya onaylı tıbbi tavsiye değildir. Acil tehlikede **112**'yi arayın ve acil servislerin talimatlarına uyun.
+Bu bir hazırlık yardımcısıdır; resmî bir uyarı sistemi veya onaylı tıbbi tavsiye değildir. Acil tehlikede **112**'yi veya ülkenizin acil numarasını arayın ve görevlinin talimatlarına uyun. İlk yardım kursuna gidin ve bilgileri kâğıt üzerinde de saklayın.
+
+Kişisel belgeleri asla bu depoya koymayın. `KLUIS.html` hiçbir şey göndermez, ancak bağımsız bir uzman tarafından kontrol edilmemiştir. Parola cümlesi olmadan içerik kalıcı olarak kaybolur. En az iki kopya yapın ve her şeyi altı ayda bir kontrol edin.
 
 ## Çeviriler
 
-Çeviriler otomatik yapılmıştır ve ana dili konuşurları tarafından kontrol edilmemiştir. Felemenkçe sürüm esastır. `vertaling/tr.json` veya bu sayfa için düzeltmeler memnuniyetle karşılanır.
+Kaynak, Felemenkçe sürümdür. Çeviriler otomatik yapılmıştır ve henüz ana dili konuşanlarca kontrol edilmemiştir. [Bir çeviriyi düzeltin](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
 
-## Lisans
+## Kaynaklar ve lisanslar
 
-Kod ve belgeler: MIT. Harita: CC-BY Kadaster, 2026 (CC BY 4.0). Ayrıntılar [Felemenkçe README](../README.md) dosyasındadır.
+- Hollanda için acil durum bilgisi ve ilk yardım: [Denk vooruit](https://www.denkvooruit.nl/) ve [Hollanda Kızılhaçı](https://www.rodekruis.nl/ehbo/), kısaca ve kendi sözlerimizle. Ülke kaynakları kartların üzerindedir.
+- Hollanda haritası: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), [PDOK](https://www.pdok.nl/) üzerinden.
+- `zoekdata/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright) katkıcıları, Aralık 2026, ODbL. Liste eksiksiz değildir.
+- [Kiwix](https://kiwix.org/) ve kitapların kendi lisansları vardır.
+- Kendi kodumuz ve belgelerimiz: [MIT](../LICENSE).
+
+Henüz yapılmadı: gerçek cihazlarda denemeler, ilk yardım kartlarının bir uzman tarafından ve çevirilerin kontrolü. [Yol haritasına](../ROADMAP.md) bakın.
+
+## Geliştiriciler için
+
+`node tests/test.mjs` ile test edin (Node.js 18 veya daha yeni).
+
+Dosyaları şu sırayla yeniden oluşturun:
+
+```sh
+python3 scripts/build_readme.py
+python3 scripts/build_talen.py
+python3 scripts/build_paginas.py
+python3 scripts/build_hulp.py
+python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr
+python3 scripts/build_versie.py
+```
+
+## Sürümler
+
+Tüm değişiklikler [değişiklik günlüğündedir](../CHANGELOG.md).

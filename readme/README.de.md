@@ -2,38 +2,88 @@
 
 *Noodkompas*
 
-[Nederlands](../README.md) · [English](README.en.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
+[English](../README.md) · [Nederlands](README.nl.md) · **Deutsch** · [Français](README.fr.md) · [Español](README.es.md) · [Polski](README.pl.md) · [Українська](README.uk.md) · [Türkçe](README.tr.md)
 
-Ein Offline-Notfallratgeber für die Niederlande. Er läuft von einem USB-Stick oder Handy, ohne Konto, Tracker oder Internet. Dies ist ein unabhängiges Open-Source-Projekt ohne Verbindung zur niederländischen Regierung oder zum Roten Kreuz.
+Ein Notfallratgeber in mehreren Sprachen, den Sie selbst aufbewahren. Er funktioniert ohne Internet, Konto oder Tracker. Dies ist ein unabhängiges Open-Source-Projekt ohne Verbindung zu SOSStick, einer Regierung, dem Roten Kreuz oder Kiwix.
 
 **[Öffnen: Notfallkompass](https://mixxly.github.io/noodkompas/START.de.html)**
 
-## Inhalt
+## Was ist enthalten?
 
-- Wähle dein Land unabhängig von der Sprache: Notrufnummern, medizinische Hilfe, Gas, Strom und Warnungen für 11 Länder. Karten mit ✓ folgen der Richtlinie des Landes; Karten mit ⚠ sind noch nicht geprüft und folgen der niederländischen.
-- 15 Notfallkarten und 15 Erste-Hilfe-Karten mit Zeichnungen.
-- Vorratsrechner für 72 Stunden, Checkliste und Notfallplan.
-- `KAART.html`: Karte der Niederlande mit deiner GPS-Position.
-- `ZOEK.html`: nächstes Krankenhaus, nächste Apotheke und AED in 9 Ländern.
-- `ZINNEN.html`: Sprachführer. `BIBLIOTHEEK.html`: 88 Offline-Bücher. `KLUIS.html`: verschlüsselter Dokumententresor.
-- `BIJWERKEN.html`: aktualisiert deinen USB-Stick, mit Fortschrittsbalken (Chrome oder Edge).
-- Kurze Notfallinformationen in 24 weiteren Sprachen: `TALEN.html`.
-- Die Übersetzungen sind automatisch erstellt und nicht von Muttersprachlern geprüft.
+- **Land unabhängig von der Sprache wählen:** Notrufnummern, medizinische Hilfe, Gas, Strom und Warnungen für 11 Länder: Niederlande, Türkei, Deutschland, Belgien, Frankreich, Spanien, Polen, Ukraine, Vereinigtes Königreich, Österreich und Schweiz. Karten mit ✓ wurden mit einer Quelle aus dem Land verglichen. Karten mit ⚠ sind noch nicht geprüft und folgen der niederländischen Richtlinie.
+- 15 Notfallkarten, von Stromausfall, Kohlenmonoxid und Brand bis Sturm, Sirene, Evakuierung und nicht erreichbarem Notruf 112.
+- 15 Erste-Hilfe-Karten, 10 davon mit Zeichnungen, unter anderem zu Wiederbelebung, Verschlucken, Schlaganfall und Vergiftung.
+- Suche, Vorratsrechner für 72 Stunden, Checkliste und ein Notfallplan zum Ausfüllen. Für die Niederlande auch die Katastrophensender mit UKW-Frequenz.
+- Der ganze Ratgeber mit PDF in 8 Sprachen und kurze Notfallinformationen in 24 weiteren (`TALEN.html`).
+- `KAART.html`: Karte der Niederlande mit Ihrer GPS-Position. Straßendetails gibt es als [einzelne ZIPs](https://github.com/Mixxly/noodkompas/tree/kaarten).
+- `ZOEK.html`: nächstes Krankenhaus, nächste Apotheke oder AED in den Niederlanden, Belgien, Deutschland, Luxemburg, Frankreich, Spanien, Polen, Dänemark und Schweden.
+- `ZINNEN.html`: Sprachführer mit 20 Sätzen in 8 Sprachen und 2 Notfallsätzen in 24 weiteren.
+- `BIBLIOTHEEK.html`: 88 Nachschlagewerke, die Sie vorab herunterladen und mit Kiwix offline lesen.
+- `KLUIS.html`: verschlüsselter Tresor für Dokumente (AES-256-GCM, PBKDF2 mit 600.000 Runden).
+- `BIJWERKEN.html`: aktualisiert Ihren USB-Stick, mit Fortschrittsbalken (Chrome oder Edge am Computer). Über die Website geht das auch von selbst, sobald Sie den Stick einstecken.
+- Mit Internet prüft die Startseite auf GitHub, ob es eine neue Version gibt. Es werden keine persönlichen Daten gesendet.
 
-## Erste Schritte
+## Schnellstart
 
-1. [ZIP herunterladen](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip) und vollständig entpacken, zum Beispiel auf einen USB-Stick.
-2. `START.de.html` öffnen. Oben können Sie die Sprache wechseln. 24 weitere Sprachen stehen in `TALEN.html`.
-3. Auf dem Handy: [Noodkompas.de.pdf](../Noodkompas.de.pdf) speichern und im Flugmodus testen.
+**[Alles als ZIP herunterladen](https://github.com/Mixxly/noodkompas/archive/refs/heads/main.zip)** oder **[nur die PDF herunterladen](https://github.com/Mixxly/noodkompas/raw/refs/heads/main/Noodkompas.de.pdf)**.
+
+1. Entpacken Sie die ZIP vollständig, zum Beispiel auf einen USB-Stick.
+2. Öffnen Sie `START.de.html` vom Stick. Sie müssen nichts installieren.
+3. **Handy:** Speichern Sie `Noodkompas.de.pdf` auf dem Gerät und testen Sie die Datei im Flugmodus. Rechner und Häkchen funktionieren nur in der HTML-Seite.
+4. **Website:** Öffnen Sie [Notfallkompass](https://mixxly.github.io/noodkompas/START.de.html) einmal mit Internet und warten Sie auf die Meldung, dass die Offline-Kopie bereit ist. Ein Browser kann diese Kopie löschen, bewahren Sie also auch die PDF auf.
+
+## Weitere Quellen
+
+Diese Downloads sind nicht nötig, aber nützlich. Sie finden sie auch auf der Startseite unter Bibliothek.
+
+- Notfallbroschüre der niederländischen Regierung (auf Niederländisch): [Broschüre](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/11/17/informatieboekje-bereid-je-voor-op-een-noodsituatie/informatieboekje-bereid-je-voor-op-een-noodsituatie.pdf) und [Checkliste](https://www.denkvooruit.nl/site/binaries/site-content/collections/documents/2025/05/20/een-noodpakket-samenstellen/een-noodpakket-samenstellen.pdf). [Übersetzungen](https://www.denkvooruit.nl/vertalingen) stehen auf der Website der Regierung.
+- [Kiwix 2.5.1 für Windows](https://download.kiwix.org/release/kiwix-desktop/kiwix-desktop_windows_x64_2.5.1.zip) oder [Kiwix für andere Geräte](https://kiwix.org/en/downloads/).
+- [Auswahl der niederländischen Wikipedia, Oktober 2026](https://download.kiwix.org/zim/wikipedia/wikipedia_nl_top_nopic_2026-10.zim). Andere Sprachen stehen im [Kiwix-Katalog](https://browse.library.kiwix.org/).
+
+Mit diesen SHA-256-Codes prüfen Sie einen Download:
+
+| Datei | SHA-256 |
+|---|---|
+| Kiwix 2.5.1 (Windows) | `56ad5b3a86010c2c74db63a717d087cfbdcdbe71a0d7fca0655f90ef1d80593f` |
+| Wikipedia (nl) | `4093c57f427fe085fff75d11c252a8d90c86d2fcc7b216c66e73609542845367` |
+
+Testen Sie alles, bevor Sie sich darauf verlassen. Ein USB-Stick startet aus Sicherheitsgründen nicht von selbst; Sie öffnen die Datei selbst.
 
 ## Sicherheit
 
-Dies ist eine Hilfe zur Vorbereitung, kein amtliches Warnsystem und keine zertifizierte medizinische Beratung. Rufen Sie bei unmittelbarer Gefahr **112** an und folgen Sie den Rettungsdiensten.
+Dies ist eine Hilfe zur Vorbereitung, kein offizielles Warnsystem und kein zertifizierter medizinischer Rat. Rufen Sie bei unmittelbarer Gefahr **112** oder die Notrufnummer Ihres Landes an und folgen Sie der Leitstelle. Besuchen Sie einen Erste-Hilfe-Kurs und bewahren Sie Informationen auch auf Papier auf.
+
+Legen Sie nie persönliche Dokumente in dieses Repository. `KLUIS.html` sendet nichts, wurde aber nicht von einer unabhängigen Fachperson geprüft. Ohne Passphrase ist der Inhalt endgültig verloren. Machen Sie mindestens zwei Kopien und prüfen Sie alles jedes halbe Jahr.
 
 ## Übersetzungen
 
-Die Übersetzungen wurden automatisch erstellt und nicht von Muttersprachlern geprüft. Maßgeblich ist die niederländische Fassung. Korrekturen an `vertaling/de.json` oder dieser Seite sind willkommen.
+Die niederländische Version ist die Quelle. Die Übersetzungen wurden automatisch erstellt und noch nicht von Muttersprachlern geprüft. [Übersetzung verbessern](https://github.com/Mixxly/noodkompas/issues/new?template=3-translation.yml).
 
-## Lizenz
+## Quellen und Lizenzen
 
-Code und Dokumentation: MIT. Karte: CC-BY Kadaster, 2026 (CC BY 4.0). Einzelheiten stehen in der [niederländischen README](../README.md).
+- Notfallinformationen und Erste Hilfe für die Niederlande: [Denk vooruit](https://www.denkvooruit.nl/) und [Niederländisches Rotes Kreuz](https://www.rodekruis.nl/ehbo/), kurz und in eigenen Worten. Die Quellen je Land stehen auf den Karten.
+- Karte der Niederlande: CC-BY Kadaster, 2026 ([CC BY 4.0](https://creativecommons.org/licenses/by/4.0/)), über [PDOK](https://www.pdok.nl/).
+- `zoekdata/`: © [OpenStreetMap](https://www.openstreetmap.org/copyright)-Mitwirkende, Dezember 2026, ODbL. Die Liste ist nicht vollständig.
+- [Kiwix](https://kiwix.org/) und die Bücher haben eigene Lizenzen.
+- Eigener Code und Dokumentation: [MIT](../LICENSE).
+
+Noch nicht erledigt: Tests auf echten Geräten, Prüfung der Erste-Hilfe-Karten durch eine Fachperson und Prüfung der Übersetzungen. Siehe [Roadmap](../ROADMAP.md).
+
+## Für Entwickler
+
+Testen mit `node tests/test.mjs` (Node.js 18 oder neuer).
+
+Erstellen Sie die Dateien in dieser Reihenfolge neu:
+
+```sh
+python3 scripts/build_readme.py
+python3 scripts/build_talen.py
+python3 scripts/build_paginas.py
+python3 scripts/build_hulp.py
+python3 scripts/build_mobile_pdf.py nl en de fr es pl uk tr
+python3 scripts/build_versie.py
+```
+
+## Versionen
+
+Alle Änderungen stehen im [Changelog](../CHANGELOG.md).
